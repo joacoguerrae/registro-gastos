@@ -3865,19 +3865,19 @@ e1760d25a3b8,2026-11,2026-11-22,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/D
 1d86e27ad1e2,2026-11,2026-11-24,Casa & hogar,Cuenta Casa,Yova,joaco y lu,casa,mail,UYU,1700.00,1700.00,0.5761,979.29
 95f46f1e643f,2026-11,2026-11-24,Compras personales,Itaú Infinite,AMAZON MKTPLACE PMTS Amzn.,AMAZON MKTPLACE PMTS Amzn.,personal,mail,USD,163.91,6610.49,1.0000,6610.49
 e3df84d9d91c,2026-11,2026-11-24,Comer afuera / Delivery,Itaú UYU,LA ROTISERIA V VIS3,LA ROTISERIA V,personal,mail,UYU,468.51,468.51,1.0000,468.51
-3a5b01b10dde,2026-11,2026-11-25,(sin categoria),Itaú Infinite,MERPAGO*ESCARAMUZA MONTE,MERPAGO*ESCARAMUZA MONTE,personal,mail,UYU,682.01,682.01,1.0000,682.01
-c56377eff5b6,2026-11,2026-11-25,(sin categoria),Cuenta Casa,MONTEVIDEO/MERPAGO*MUNDOCANINO VIS3,MERPAGO*MUNDOCANINO,casa,mail,UYU,540.00,540.00,0.5761,311.07
+3a5b01b10dde,2026-11,2026-11-25,Compras personales,Itaú Infinite,MERPAGO*ESCARAMUZA MONTE,MERPAGO*ESCARAMUZA MONTE,personal,mail,UYU,682.01,682.01,1.0000,682.01
+c56377eff5b6,2026-11,2026-11-25,Croqueta,Cuenta Casa,MONTEVIDEO/MERPAGO*MUNDOCANINO VIS3,MERPAGO*MUNDOCANINO,casa,mail,UYU,540.00,540.00,0.5761,311.07
 b4ab486b8682,2026-11,2026-11-26,Comer afuera / Delivery,Itaú UYU,DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,personal,mail,UYU,35.00,35.00,1.0000,35.00
 f514c67a6ffc,2026-11,2026-11-26,Comer afuera / Delivery,Itaú UYU,DLO*PedidosYa La FactVIS3,DLO*PedidosYa La Fact,personal,mail,UYU,509.43,509.43,1.0000,509.43
-180c84bda387,2026-11,2026-11-27,(sin categoria),Cuenta Casa,Lea Betancor,torta joaco guerra,personal,mail,UYU,900.00,900.00,1.0000,900.00
-2804653c8895,2026-11,2026-11-27,(sin categoria),Santander Platinum,AIRBNB,AIRBNB,personal,mail,USD,1.00,40.33,1.0000,40.33
+180c84bda387,2026-11,2026-11-27,Super,Cuenta Casa,Lea Betancor,torta joaco guerra,casa,mail,UYU,900.00,900.00,0.5761,518.45
+2804653c8895,2026-11,2026-11-27,Viajes,Santander Platinum,AIRBNB,AIRBNB,personal,mail,USD,1.00,40.33,1.0000,40.33
 3f476b1487df,2026-11,2026-11-27,Super,Cuenta Casa,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,UYU,691.54,691.54,0.5761,398.36
-50c1d110a3c6,2026-11,2026-11-27,(sin categoria),Santander Platinum,AIRBNB,Reintegro AIRBNB (revierte 2804653c8895),personal,mail,USD,-1.00,-40.33,1.0000,-40.33
+50c1d110a3c6,2026-11,2026-11-27,Viajes,Santander Platinum,AIRBNB,Reintegro AIRBNB (revierte 2804653c8895),personal,mail,USD,-1.00,-40.33,1.0000,-40.33
 6e7c938006d5,2026-11,2026-11-27,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/REST CHEZ PINEYRO VIS3,REST CHEZ PINEYRO,casa,mail,UYU,696.89,696.89,0.5761,401.45
-823353a2fc04,2026-11,2026-11-27,(sin categoria),Itaú Infinite,EVO*globalcloths Hong,EVO*globalcloths Hong,personal,mail,USD,26.33,1061.89,1.0000,1061.89
-a45613ef1d44,2026-11,2026-11-27,(sin categoria),Itaú USD,cuenta 7868300 (Itau),a cuenta 7868300 Itau,personal,mail,USD,50.00,2016.50,1.0000,2016.50
-307db087607a,2026-11,2026-11-28,(sin categoria),Cuenta Casa,MONTEVIDEO/REDTICKET VIS3,REDTICKET,casa,mail,UYU,442.62,442.62,0.5761,254.97
-73613c0b27b2,2026-11,2026-11-28,(sin categoria),Cuenta Casa,MONTEVIDEO/REDTICKET VIS3,REDTICKET,casa,mail,UYU,245.90,245.90,0.5761,141.65
-320d0bd9be67,2026-11,2026-11-29,(sin categoria),Cuenta Casa,MONTEVIDEO/LA GIRALDITA MOZO 1 VIS3,LA GIRALDITA MOZO 1,casa,mail,UYU,1867.74,1867.74,0.5761,1075.92
+823353a2fc04,2026-11,2026-11-27,Otros,Itaú Infinite,EVO*globalcloths Hong,EVO*globalcloths Hong,personal,mail,USD,26.33,1061.89,1.0000,1061.89
+a45613ef1d44,2026-11,2026-11-27,Salidas & ocio,Itaú USD,cuenta 7868300 (Itau),a cuenta 7868300 Itau,personal,mail,USD,50.00,2016.50,1.0000,2016.50
+307db087607a,2026-11,2026-11-28,Salidas & ocio,Cuenta Casa,MONTEVIDEO/REDTICKET VIS3,REDTICKET,casa,mail,UYU,442.62,442.62,0.5761,254.97
+73613c0b27b2,2026-11,2026-11-28,Salidas & ocio,Cuenta Casa,MONTEVIDEO/REDTICKET VIS3,REDTICKET,casa,mail,UYU,245.90,245.90,0.5761,141.65
+320d0bd9be67,2026-11,2026-11-29,Salidas & ocio,Cuenta Casa,MONTEVIDEO/LA GIRALDITA MOZO 1 VIS3,LA GIRALDITA MOZO 1,casa,mail,UYU,1867.74,1867.74,0.5761,1075.92
 173c3e27a00d,2026-12,2026-12-09,Salud,Itaú Infinite,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 2/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,UYU,3433.33,3433.33,1.0000,3433.33
 8e242553a9b3,2027-01,2027-01-09,Salud,Itaú Infinite,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 3/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,UYU,3433.34,3433.34,1.0000,3433.34

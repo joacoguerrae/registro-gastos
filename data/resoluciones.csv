@@ -1475,3 +1475,28 @@ a3aaa59339d6,motivo_resuelto,tc_estimado,Joaco 24/11: estimacion aceptada; el im
 a9d50682afb7,motivo_resuelto,tc_estimado,"Joaco 24/11: estimacion aceptada; debito en USD de Itau USD, el tc solo afecta el analisis",2026-11-24
 6427998c9d53,motivo_resuelto,tc_estimado,"Joaco 24/11: estimacion aceptada; debito en USD de Itau USD, el tc solo afecta el analisis",2026-11-24
 832dbe3b387b,motivo_resuelto,tc_estimado,"Joaco 24/11: estimacion aceptada; debito en USD de Itau USD, el tc solo afecta el analisis",2026-11-24
+c56377eff5b6,categoria,Croqueta,Mundo Canino es petshop de Croqueta - Joaco 29/11,2026-11-29
+c56377eff5b6,motivo_resuelto,sin_categoria,Mundo Canino es petshop de Croqueta - Joaco 29/11,2026-11-29
+3a5b01b10dde,categoria,Compras personales,Escaramuza: Compras personales - Joaco 29/11,2026-11-29
+3a5b01b10dde,motivo_resuelto,sin_categoria,Escaramuza: Compras personales - Joaco 29/11,2026-11-29
+180c84bda387,categoria,Super,"torta a Lea Betancor: Super, casa - Joaco 29/11",2026-11-29
+180c84bda387,ambito,casa,"torta a Lea Betancor: Super, casa - Joaco 29/11",2026-11-29
+180c84bda387,motivo_resuelto,transferencia_a_clasificar,"torta a Lea Betancor: Super, casa - Joaco 29/11",2026-11-29
+a45613ef1d44,categoria,Salidas & ocio,"USD 50 a cuenta Itau 7868300: Salidas, personales - Joaco 29/11",2026-11-29
+a45613ef1d44,motivo_resuelto,transferencia_a_clasificar,"USD 50 a cuenta Itau 7868300: Salidas, personales - Joaco 29/11",2026-11-29
+a45613ef1d44,motivo_resuelto,tc_estimado,"debito en USD de Itau USD, el tc solo afecta el analisis",2026-11-29
+823353a2fc04,categoria,Otros,"globalcloths: era un regalo pero es una estafa, Joaco va a pedir reembolso; queda en Otros hasta que se resuelva - Joaco 29/11",2026-11-29
+823353a2fc04,motivo_resuelto,sin_categoria,"globalcloths: era un regalo pero es una estafa, Joaco va a pedir reembolso; queda en Otros hasta que se resuelva - Joaco 29/11",2026-11-29
+823353a2fc04,motivo_resuelto,tc_estimado,estimacion aceptada; el importe real en pesos llega con el estado de la tarjeta,2026-11-29
+320d0bd9be67,categoria,Salidas & ocio,"La Giraldita: Salidas & ocio, casa - Joaco 29/11",2026-11-29
+320d0bd9be67,motivo_resuelto,sin_categoria,"La Giraldita: Salidas & ocio, casa - Joaco 29/11",2026-11-29
+307db087607a,categoria,Salidas & ocio,"RedTicket: Salidas, casa - Joaco 29/11",2026-11-29
+307db087607a,motivo_resuelto,sin_categoria,"RedTicket: Salidas, casa - Joaco 29/11",2026-11-29
+73613c0b27b2,categoria,Salidas & ocio,"RedTicket: Salidas, casa - Joaco 29/11",2026-11-29
+73613c0b27b2,motivo_resuelto,sin_categoria,"RedTicket: Salidas, casa - Joaco 29/11",2026-11-29
+2804653c8895,categoria,Viajes,"verificacion de tarjeta de Airbnb USD 1, se revierte con 50c1d110a3c6 - Joaco 29/11",2026-11-29
+2804653c8895,motivo_resuelto,sin_categoria,"verificacion de tarjeta de Airbnb USD 1, se revierte con 50c1d110a3c6 - Joaco 29/11",2026-11-29
+2804653c8895,motivo_resuelto,tc_estimado,neteado por el reintegro 50c1d110a3c6,2026-11-29
+50c1d110a3c6,categoria,Viajes,reintegro de la verificacion de Airbnb 2804653c8895 - Joaco 29/11,2026-11-29
+50c1d110a3c6,motivo_resuelto,sin_categoria,reintegro de la verificacion de Airbnb 2804653c8895 - Joaco 29/11,2026-11-29
+50c1d110a3c6,motivo_resuelto,tc_estimado,neteado con el cargo 2804653c8895,2026-11-29
