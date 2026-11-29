@@ -5232,7 +5232,7 @@ dd099ec8ae24,2026-11-02,2026-11,gasto,536.00,UYU,536.00,Santander Platinum,,Supe
 6e6660efc2a6,2026-11-03,2026-11,transferencia,148.32,USD,5981.75,Itaú USD,Santander Platinum,,,,Pago estado Platinum (USD) desde Itau (TCSANTOL),interno,manual,confirmado,0,transf-2026-11-03-148.32-pago-estado-platinum-usd-des
 71517b0861fd,2026-11-03,2026-11,transferencia,3557.64,UYU,3557.64,Itaú UYU,Itaú Infinite,,,,Pago estado Itaú Infinite (UYU),interno,mail,confirmado,0,1a1a3dcc4becafe9
 72fe94538ca3,2026-11-03,2026-10,gasto,28874.00,UYU,28874.00,Itaú UYU,,Educación,,ORT,"ORT cuota de octubre, pagada el 1/11 (factura 1478071; extracto Itau)",personal,manual,confirmado,1,gasto-2026-11-03-28874.00-ort-cuota-de-octubre-pagada
-7561fdbfffd7,2026-11-03,2026-11,gasto,1316.42,UYU,1316.42,Santander Platinum,,Salud,,MER,MER,personal,mail,confirmado,1,1a1a44d1aa636aad
+7561fdbfffd7,2026-11-03,2026-11,gasto,1316.42,UYU,1316.42,Santander Platinum,,Croqueta,,MER,MER,casa,mail,confirmado,1,1a1a44d1aa636aad
 75f435542f93,2026-11-03,2026-11,gasto,5560.00,UYU,5560.00,Itaú UYU,,Club,,Club (via Lu),bigua,personal,mail,confirmado,1,1a1a3d5365b8c216
 7c12ffac7784,2026-11-03,2026-11,transferencia,353.53,USD,14257.86,Itaú USD,Itaú Infinite,,,,Pago estado Itaú Infinite (USD),interno,mail,confirmado,0,1a1a3dcc4becafe9
 906b60765bc0,2026-11-03,2026-11,transferencia,3304.14,UYU,3304.14,Itaú UYU,BBVA Crédito,,,,Pago tarjeta BBVA desde Itau (TCBBVAVI),interno,manual,confirmado,0,transf-2026-11-03-3304.14-pago-tarjeta-bbva-desde-itau
