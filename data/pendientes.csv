@@ -338,3 +338,6 @@ a45613ef1d44,tc_estimado,USD 50.00 x tc 40.33 = 2016.50 UYU (corrige Fase 3),202
 50c1d110a3c6,tc_estimado,reintegro USD 1.00 x tc 40.33 (corrige Fase 3),2026-11-28,
 50c1d110a3c6,sin_categoria,reintegro 'AIRBNB' sin regla ni cargo original,2026-11-28,
 180c84bda387,transferencia_a_clasificar,"a 'Lea Betancor', concepto 'torta joaco guerra', UYU 900.00: sin categoria",2026-11-28,
+307db087607a,sin_categoria,establecimiento 'MONTEVIDEO/REDTICKET VIS3' sin regla,2026-11-29,
+73613c0b27b2,sin_categoria,establecimiento 'MONTEVIDEO/REDTICKET VIS3' sin regla,2026-11-29,
+320d0bd9be67,sin_categoria,establecimiento 'MONTEVIDEO/LA GIRALDITA MOZO 1 VIS3' sin regla,2026-11-29,
