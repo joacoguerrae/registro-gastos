@@ -38,6 +38,7 @@ BANCOS = [
 INVERSIONES = [
     ("Interactive Brokers", "USD", "Interactive Brokers", "ibkr"),
     ("Etoro",               "USD", "eToro",               "etoro"),
+    ("Itaú Asset",          "UYU", "Itaú Asset",          "itau"),
 ]   # Gletir salio el 22/11/2026: retiro total el 28/10, saldo 0 (Joaco)
 
 
@@ -134,8 +135,18 @@ def calcular_inversiones(ledger):
     out = []
     for (c, mon, et, logo) in INVERSIONES:
         if (c, mon) not in ultimo:
-            out.append({"cuenta": et, "moneda": mon, "saldo": None, "base_fecha": "",
-                        "aportes_desde": 0.0, "logo": logo_uri(logo)})
+            # Sin saldo cargado en la planilla: si hay giros, se muestra lo girado
+            # (entradas - retiros) desde el primero. Caso Itau Asset (alta 27/11/2026).
+            giros = [r for r in ledger if r["moneda"] == mon and r["tipo"] == "transferencia"
+                     and c in (r["cuenta"], r["cuenta_destino"])]
+            if not giros:
+                out.append({"cuenta": et, "moneda": mon, "saldo": None, "base_fecha": "",
+                            "aportes_desde": 0.0, "logo": logo_uri(logo)})
+                continue
+            neto = sum(num(r["monto"]) if r["cuenta_destino"] == c else -num(r["monto"]) for r in giros)
+            out.append({"cuenta": et, "moneda": mon, "saldo": round(neto, 2),
+                        "base_fecha": min(r["fecha"] for r in giros), "aportes_desde": 0.0,
+                        "solo_giros": True, "logo": logo_uri(logo)})
             continue
         fecha, saldo = ultimo[(c, mon)]
         aportes = 0.0
@@ -221,6 +232,7 @@ def armar_data():
         "personal": personal, "presupuesto": presup,
         "casa": {k: v for k, v in casa.items()}, "casa_cierre": casa_cierre,
         "saldos": calcular_saldos(ledger), "inversiones": calcular_inversiones(ledger),
+        "tc_usd_uyu": json.load(open(P("config", "parametros.json"), encoding="utf-8"))["tc_usd_uyu"],
         "generado": dt.datetime.now().strftime("%d/%m/%Y %H:%M"),
     }
 
@@ -561,10 +573,10 @@ function renderCat(){
   const il=el("div","inv"); let itot=0, ihay=false;
   (D.inversiones||[]).forEach(s=>{
     if(s.saldo==null){ il.appendChild(el("div","acct",`<div class="body"><div class="n">${logoImg(s)}${s.cuenta}</div><div class="cur">sin saldo cargado · cargalo en la planilla, pestaña Saldos</div></div>`)); return; }
-    itot+=s.saldo; ihay=true;
+    itot+=s.moneda==="UYU"?s.saldo/(D.tc_usd_uyu||40):s.saldo; ihay=true;
     const ap=Math.abs(s.aportes_desde)>=0.01?` · ${s.aportes_desde>0?'+':'−'} ${fmtc(Math.abs(s.aportes_desde),s.moneda)} girados después`:"";
-    il.appendChild(el("div","acct",`<div class="body"><div class="n">${logoImg(s)}${s.cuenta}</div><div class="s tnum">${fmtc(s.saldo,s.moneda)}</div><div class="cur">saldo al ${fechaCorta(s.base_fecha)}${ap}</div></div>`)); });
-  if(ihay) il.appendChild(el("div","inv-tot",`<span>Total</span><b class="tnum">${fmtc(itot,"USD")}</b>`));
+    il.appendChild(el("div","acct",`<div class="body"><div class="n">${logoImg(s)}${s.cuenta}</div><div class="s tnum">${fmtc(s.saldo,s.moneda)}</div><div class="cur">${s.solo_giros?'girado desde el '+fechaCorta(s.base_fecha)+' · sin saldo cargado en la planilla':'saldo al '+fechaCorta(s.base_fecha)+ap}</div></div>`)); });
+  if(ihay) il.appendChild(el("div","inv-tot",`<span>Total${(D.inversiones||[]).some(x=>x.moneda==="UYU"&&x.saldo!=null)?' <span class="f">(pesos a USD a '+(D.tc_usd_uyu||40)+')</span>':''}</span><b class="tnum">${fmtc(itot,"USD")}</b>`));
   ic.appendChild(il); mrow.appendChild(ic);
   w.appendChild(mrow);
 

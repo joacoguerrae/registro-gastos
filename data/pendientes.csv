@@ -341,3 +341,49 @@ a45613ef1d44,tc_estimado,USD 50.00 x tc 40.33 = 2016.50 UYU (corrige Fase 3),202
 307db087607a,sin_categoria,establecimiento 'MONTEVIDEO/REDTICKET VIS3' sin regla,2026-11-29,1
 73613c0b27b2,sin_categoria,establecimiento 'MONTEVIDEO/REDTICKET VIS3' sin regla,2026-11-29,1
 320d0bd9be67,sin_categoria,establecimiento 'MONTEVIDEO/LA GIRALDITA MOZO 1 VIS3' sin regla,2026-11-29,1
+8d143d416121,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-09-23 UYU 243.98 DLOUBERRIDES) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
+6d61cce2e43b,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-09-28 UYU 27.17 SEGURO SALDO DEUDOR) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
+672a671b527d,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-10-08 UYU 3794.00 BANCO DE SEGURO) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
+6e77a541f119,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-10-22 USD 9.45 APPLE.COM/BILL) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
+557f4eec08f4,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-10-28 USD 0.44 SEGURO SALDO DEUDOR) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
+fe838c8a63ff,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-10-28 UYU 3128.00 MERCADO PAGO) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
+0689b9817166,sin_categoria,estado_cuenta Santander Mastercard 2026-11: 'CUOTA ANUAL           03 03' sin regla,2026-12-01,1
+6080cc74de00,sin_categoria,"estado_cuenta BBVA Crédito 2026-10: 'SEGURO VIDA 2,5X1000' sin regla",2026-12-01,1
+629ee8334ea9,sin_categoria,estado_cuenta BBVA Crédito 2026-10: 'COM RENOV ANUAL 1/3' sin regla,2026-12-01,1
+e82506494e37,sin_categoria,estado_cuenta BBVA Crédito 2026-10: 'TIJUANA' sin regla,2026-12-01,1
+cfa662b663df,sin_categoria,estado_cuenta BBVA Crédito 2026-11: 'COM RENOV ANUAL 2/3' sin regla,2026-12-01,1
+6b4f03955a26,sin_categoria,estado_cuenta BBVA Crédito 2026-11: 'MERPAGO*ELPLANDELAMARI' sin regla,2026-12-01,1
+0896d14a9b9f,split_a_cargar,"Splitwise sw:x8277948f71 'Super' UYU 2266.00 (2026-11-07): yo pague 2266.00, mi parte 377.66 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,
+5c36c21a24eb,split_a_cargar,"Splitwise sw:x6d87f9930c 'Estadia' UYU 9266.00 (2026-11-07): yo pague 9266.00, mi parte 1544.33 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,
+ab682dfab787,sin_categoria,gasto Splitwise 'Leña' (Caqui Tapa) sin regla,2026-12-01,1
+18e4ab6023f8,sin_categoria,gasto Splitwise 'Super' (Caqui Tapa) sin regla,2026-12-01,1
+4eb687393989,sin_categoria,gasto Splitwise 'Carne' (Caqui Tapa) sin regla,2026-12-01,1
+ddbddd042656,sin_categoria,gasto Splitwise 'Alcohol' (Caqui Tapa) sin regla,2026-12-01,1
+c9fb08aa8d44,sin_categoria,gasto Splitwise 'Almuerzo domingo' (Caqui Tapa) sin regla,2026-12-01,1
+fb0844c3bf53,sin_categoria,gasto Splitwise 'Leña' (Caqui Tapa) sin regla,2026-12-01,1
+783ec8640810,sin_categoria,gasto Splitwise 'Macro' (Caqui Tapa) sin regla,2026-12-01,1
+278e9f39175c,sin_categoria,gasto Splitwise 'Valderrama' (Caqui Tapa) sin regla,2026-12-01,1
+be41b7424359,sin_categoria,gasto Splitwise 'Hielo y nafanjas' (Caqui Tapa) sin regla,2026-12-01,1
+e6273258cb45,sin_categoria,gasto Splitwise 'Ditos' (Caqui Tapa) sin regla,2026-12-01,1
+89e6a0d07335,sin_categoria,gasto Splitwise 'Coca criolla carbon postre' (Caqui Tapa) sin regla,2026-12-01,1
+f01ac5547658,sin_categoria,gasto Splitwise 'Provaca' (Caqui Tapa) sin regla,2026-12-01,1
+77a2fe7ec9f2,sin_categoria,gasto Splitwise 'Pasivazo' (Caqui Tapa) sin regla,2026-12-01,1
+011583c4e7a4,sin_categoria,gasto Splitwise 'Qatar2027' (Caqui Tapa) sin regla,2026-12-01,
+0cc9af610bda,sin_categoria,gasto Splitwise 'La bajada' (Caqui Tapa) sin regla,2026-12-01,1
+7737dbdd66ee,sin_categoria,gasto Splitwise 'Piriapolis' (Caqui Tapa) sin regla,2026-12-01,1
+ef49c205f393,split_a_cargar,"Splitwise sw:x37307cc2bb 'Empanadas' UYU 954.00 (2026-11-29): yo pague 954.00, mi parte 477.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
+72e8b927edf4,split_a_cargar,"Splitwise sw:x9bf377f380 'Coca y picada' UYU 417.00 (2026-11-30): yo pague 417.00, mi parte 208.50 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
+0eadbc80476b,sin_categoria,gasto Splitwise 'Raviole' (Hermanos De Agus Y Marian) sin regla,2026-12-01,1
+ac269bbdb1fe,transferencia_a_clasificar,"pago Splitwise recibido USD 17.34 (2026-11-24, Rodrigo Guerra): confirmar a que cuenta entro",2026-12-01,1
+320d0bd9be67,split_a_cargar,"Splitwise sw:x04da59d2b0 'Tigo' UYU 1878.00 (2026-11-27): yo pague 1878.00, mi parte 939.00 -> ajustar cargo 320d0bd9be67 y crear fila hermana -split",2026-12-01,1
+050dd20865ff,split_a_cargar,"Splitwise sw:x06d0c0ddb0 'Pasaje Chile' USD 359.87 (2026-11-22): yo pague 359.87, mi parte 0.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
+b4a0b7525ec5,split_a_cargar,"Splitwise sw:x8e48edceff 'Amazon' USD 31.20 (2026-11-23): yo pague 31.20, mi parte 0.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
+1834e0fd126b,sin_categoria,"Cuenta Casa COMISION EDC CTA.CTE. (del extracto, sin aviso por mail)",2026-12-01,1
+51f3181d4821,ingreso_a_clasificar,"Cuenta Casa 2026-11-13 4.87 UYU: EXTORNO COMPRA CON VISA DEBITO DEV,DLO.PEDIDOSYA MARKET, FEC -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?",2026-12-01,1
+c0fd11c1bc58,ingreso_a_clasificar,Cuenta Casa 2026-11-13 1954.44 UYU: CREDITO POR DIVERSOS MOTIVOS -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
+acd28148e6e0,ingreso_a_clasificar,"Cuenta Casa 2026-11-12 5.93 UYU: EXTORNO COMPRA CON VISA DEBITO DEV,DLO.PEDIDOSYA TATA ROD, F -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?",2026-12-01,1
+3adb4f0ed63b,ingreso_a_clasificar,Cuenta Casa 2026-11-06 35000.00 UYU: TRANSFERENCIA RECIBIDA 525961TT RECIBIDA /DECAUX TAROCO LUCI -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
+b876a9aed669,sin_categoria,"Santander UYU CARGO POR TRASPASO CTA.COMBINADA TRASPASO CON LA CUENTA N. 0 (del extracto, sin aviso por mail)",2026-12-01,1
+fdb352ffb77e,ingreso_a_clasificar,Santander UYU 2026-11-09 200.00 UYU: CREDITO OPERACION EN BANCA DIGITAL T--/ESMITE RODRIGUEZ ALEJ -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
+a676c6a665cd,sin_categoria,"Santander USD COMPRA CON TARJETA DEBITO MERPAGO.MELI, MONTEVIDEO TARJ: ### (del extracto, sin aviso por mail)",2026-12-01,1
+6322b2d9d9d0,ingreso_a_clasificar,Santander USD 2026-11-09 0.05 USD: ABONO POR TRASPASO CTA.COMBINADA TRASPASO CON LA CUENTA N. 0 -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1

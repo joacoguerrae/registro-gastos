@@ -1509,3 +1509,119 @@ e5cee4539c83,descripcion,costo de publicacion en Mercado Libre,"Joaco 29/11: cos
 0c5769f3bf26,motivo_resuelto,split_a_cargar,split: tu parte 258.74 + Deudas 417.00 = 675.74 UYU,2026-11-30
 0c5769f3bf26,ambito,casa,"Joaco 30/11: 417 a medias con un amigo por Splitwise, el resto es gasto de casa pagado con su tarjeta",2026-11-30
 ec4d8288b2a4,ambito,casa,"Joaco 30/11: propina del pedido Market, gasto de casa pagado con su tarjeta",2026-11-30
+672a671b527d,motivo_resuelto,sin_respaldo_estado,el estado la trae con fecha 2/10; se borro la linea insertada 7978a800f273,2026-12-01
+6e77a541f119,motivo_resuelto,sin_respaldo_estado,"split: el estado trae el total 26,78 USD; se borro la linea insertada dc742d6d3d6c",2026-12-01
+557f4eec08f4,motivo_resuelto,sin_respaldo_estado,el estado la trae el 23/10; se borro la linea insertada d1d9e72cb596,2026-12-01
+8d143d416121,motivo_resuelto,sin_respaldo_estado,anterior al periodo del estado de octubre (corresponde al de setiembre),2026-12-01
+6d61cce2e43b,motivo_resuelto,sin_respaldo_estado,anterior al periodo del estado de octubre (corresponde al de setiembre),2026-12-01
+fe838c8a63ff,motivo_resuelto,sin_respaldo_estado,cargo del dia del corte (28/10): entra en el estado de noviembre,2026-12-01
+0689b9817166,categoria,Servicios,"cuota anual Mastercard 3/3, compensada por la devolucion de 4.806 (452ae715b031)",2026-12-01
+0689b9817166,motivo_resuelto,sin_categoria,"cuota anual Mastercard 3/3, compensada por la devolucion de 4.806 (452ae715b031)",2026-12-01
+6080cc74de00,categoria,Servicios,"seguro de vida de la BBVA, como los anteriores",2026-12-01
+6080cc74de00,motivo_resuelto,sin_categoria,"seguro de vida de la BBVA, como los anteriores",2026-12-01
+629ee8334ea9,categoria,Servicios,"comision de renovacion anual BBVA, cuota 1/3",2026-12-01
+629ee8334ea9,motivo_resuelto,sin_categoria,"comision de renovacion anual BBVA, cuota 1/3",2026-12-01
+cfa662b663df,categoria,Servicios,"comision de renovacion anual BBVA, cuota 2/3",2026-12-01
+cfa662b663df,motivo_resuelto,sin_categoria,"comision de renovacion anual BBVA, cuota 2/3",2026-12-01
+e82506494e37,categoria,Regalos,"Joaco 1/12: Tijuana es de octubre, regalo",2026-12-01
+e82506494e37,motivo_resuelto,sin_categoria,"Joaco 1/12: Tijuana es de octubre, regalo",2026-12-01
+6b4f03955a26,categoria,Salidas & ocio,"Joaco 1/12: El plan de la Mari es una salida, pago el con la BBVA pero es de la casa",2026-12-01
+6b4f03955a26,ambito,casa,"Joaco 1/12: El plan de la Mari es una salida, pago el con la BBVA pero es de la casa",2026-12-01
+6b4f03955a26,motivo_resuelto,sin_categoria,"Joaco 1/12: El plan de la Mari es una salida, pago el con la BBVA pero es de la casa",2026-12-01
+b7da1e428aaa,mes,2026-11,descuento que aparece en el estado de la Platinum de noviembre; octubre ya esta cerrado,2026-12-01
+abb6f4ead0ad,monto,2.05,importe del estado de noviembre (recargo 3% sobre USD),2026-12-01
+abb6f4ead0ad,monto_uyu,82.68,importe del estado de noviembre (recargo 3% sobre USD),2026-12-01
+49998fc03c30,monto,41.55,importe del estado de noviembre (recargo 3% sobre USD),2026-12-01
+49998fc03c30,monto_uyu,1675.71,importe del estado de noviembre (recargo 3% sobre USD),2026-12-01
+fa2cc0f6f7de,monto,103.05,importe del estado de noviembre (recargo 3% sobre USD),2026-12-01
+fa2cc0f6f7de,monto_uyu,4156.01,importe del estado de noviembre (recargo 3% sobre USD),2026-12-01
+266bcd618e79,monto,9.45,"estado: 26,78 USD = 9,45 propio + 4,33 A cobrar + 13,00 Deudas; la parte propia absorbe el recargo",2026-12-01
+266bcd618e79,monto_uyu,381.12,"estado: 26,78 USD = 9,45 propio + 4,33 A cobrar + 13,00 Deudas; la parte propia absorbe el recargo",2026-12-01
+9a067d407081,monto,908.21,split: tu parte 908.21 + Deudas 939.00 = 1847.21 UYU,2026-12-01
+9a067d407081,monto_uyu,908.21,split: 908.21 de 1847.21 UYU,2026-12-01
+9a067d407081,motivo_resuelto,split_a_cargar,split: tu parte 908.21 + Deudas 939.00 = 1847.21 UYU,2026-12-01
+320d0bd9be67,motivo_resuelto,split_a_cargar,"el Tigo de Splitwise (1.878) es la factura de Movistar 9a067d407081, no La Giraldita",2026-12-01
+4e0fe298c89e,cuenta_destino,Deudas,"Joaco lo cargo en Splitwise (grupo Osuly con Lu): va a Deudas, no a A cobrar",2026-12-01
+4e0fe298c89e,motivo_resuelto,split_a_cargar,"Joaco lo cargo en Splitwise (grupo Osuly con Lu): va a Deudas, no a A cobrar",2026-12-01
+b4a0b7525ec5,motivo_resuelto,split_a_cargar,Amazon de Lu ya dividido en 95f46f1e643f + 4e0fe298c89e,2026-12-01
+050dd20865ff,motivo_resuelto,split_a_cargar,"Pasaje Chile de Lu ya cargado: LATAM 35ff302e6004 a Deudas (Splitwise lo fecha 22/11, el cargo es del 5/11)",2026-12-01
+ac269bbdb1fe,motivo_resuelto,transferencia_a_clasificar,pago de Rodrigo por YouTube: entro a Santander USD el 24/11 (extracto),2026-12-01
+54a2671dbd67,fecha,2026-11-03,el extracto de la Cuenta Casa la postea el lunes 3/11 (consumo del finde),2026-12-01
+f47b92f789b0,fecha,2026-11-03,el extracto de la Cuenta Casa la postea el lunes 3/11 (consumo del finde),2026-12-01
+e4c0bff10b10,categoria,Comer afuera / Delivery,"Joaco 1/12, cierre de noviembre: Viejo Molino, comer afuera de la casa",2026-12-01
+1834e0fd126b,categoria,Servicios,comision mensual de la cuenta corriente de la casa,2026-12-01
+1834e0fd126b,motivo_resuelto,sin_categoria,comision mensual de la cuenta corriente de la casa,2026-12-01
+51f3181d4821,categoria,Devoluciones & cashback,"extorno de PedidosYa, como los anteriores",2026-12-01
+51f3181d4821,motivo_resuelto,ingreso_a_clasificar,"extorno de PedidosYa, como los anteriores",2026-12-01
+acd28148e6e0,categoria,Devoluciones & cashback,"extorno de PedidosYa, como los anteriores",2026-12-01
+acd28148e6e0,motivo_resuelto,ingreso_a_clasificar,"extorno de PedidosYa, como los anteriores",2026-12-01
+c0fd11c1bc58,tipo,gasto,"Joaco 1/12, cierre de noviembre: el banco devolvio una cuota de la tarjeta que se habia pagado y despues se cancelo; entrada de la casa prorrateada por ingresos",2026-12-01
+c0fd11c1bc58,monto,-1954.44,"Joaco 1/12, cierre de noviembre: el banco devolvio una cuota de la tarjeta que se habia pagado y despues se cancelo; entrada de la casa prorrateada por ingresos",2026-12-01
+c0fd11c1bc58,monto_uyu,-1954.44,"Joaco 1/12, cierre de noviembre: el banco devolvio una cuota de la tarjeta que se habia pagado y despues se cancelo; entrada de la casa prorrateada por ingresos",2026-12-01
+c0fd11c1bc58,categoria,Servicios,"Joaco 1/12, cierre de noviembre: el banco devolvio una cuota de la tarjeta que se habia pagado y despues se cancelo; entrada de la casa prorrateada por ingresos",2026-12-01
+c0fd11c1bc58,motivo_resuelto,ingreso_a_clasificar,"Joaco 1/12, cierre de noviembre: el banco devolvio una cuota de la tarjeta que se habia pagado y despues se cancelo; entrada de la casa prorrateada por ingresos",2026-12-01
+3adb4f0ed63b,categoria,Otros ingresos,aporte de Lu ya contado desde la planilla (fila 5),2026-12-01
+3adb4f0ed63b,en_analisis,0,aporte de Lu ya contado desde la planilla (fila 5),2026-12-01
+3adb4f0ed63b,descripcion,Aporte de Lu 35.000 (6/11) - cuenta por la planilla Carga manual,aporte de Lu ya contado desde la planilla (fila 5),2026-12-01
+3adb4f0ed63b,motivo_resuelto,ingreso_a_clasificar,aporte de Lu ya contado desde la planilla (fila 5),2026-12-01
+b876a9aed669,en_analisis,0,traspaso interno entre cajas de Santander,2026-12-01
+b876a9aed669,descripcion,Traspaso cuenta combinada: cubre el sobregiro de Santander USD,traspaso interno entre cajas de Santander,2026-12-01
+b876a9aed669,motivo_resuelto,sin_categoria,traspaso interno entre cajas de Santander,2026-12-01
+6322b2d9d9d0,en_analisis,0,traspaso interno entre cajas de Santander,2026-12-01
+6322b2d9d9d0,descripcion,Traspaso cuenta combinada desde Santander UYU,traspaso interno entre cajas de Santander,2026-12-01
+6322b2d9d9d0,motivo_resuelto,ingreso_a_clasificar,traspaso interno entre cajas de Santander,2026-12-01
+fdb352ffb77e,categoria,Devoluciones & cashback,"Joaco 1/12, cierre de noviembre: los 200 de la madre, como los meses anteriores",2026-12-01
+fdb352ffb77e,motivo_resuelto,ingreso_a_clasificar,"Joaco 1/12, cierre de noviembre: los 200 de la madre, como los meses anteriores",2026-12-01
+a676c6a665cd,categoria,Suscripciones,"Joaco 1/12, cierre de noviembre: Mercado Libre Plus",2026-12-01
+a676c6a665cd,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: Mercado Libre Plus",2026-12-01
+ab682dfab787,categoria,Viajes,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+ab682dfab787,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+18e4ab6023f8,categoria,Viajes,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+18e4ab6023f8,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+4eb687393989,categoria,Viajes,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+4eb687393989,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+ddbddd042656,categoria,Viajes,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+ddbddd042656,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+c9fb08aa8d44,categoria,Viajes,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+c9fb08aa8d44,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+fb0844c3bf53,categoria,Viajes,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+fb0844c3bf53,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+783ec8640810,categoria,Viajes,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+783ec8640810,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+278e9f39175c,categoria,Viajes,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+278e9f39175c,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: finde 7-8/11 con Caqui Tapa",2026-12-01
+7737dbdd66ee,categoria,Viajes,"Joaco 1/12, cierre de noviembre: Piriapolis va a viajes",2026-12-01
+7737dbdd66ee,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: Piriapolis va a viajes",2026-12-01
+be41b7424359,categoria,Comer afuera / Delivery,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+be41b7424359,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+e6273258cb45,categoria,Comer afuera / Delivery,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+e6273258cb45,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+89e6a0d07335,categoria,Comer afuera / Delivery,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+89e6a0d07335,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+f01ac5547658,categoria,Comer afuera / Delivery,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+f01ac5547658,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+77a2fe7ec9f2,categoria,Comer afuera / Delivery,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+77a2fe7ec9f2,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+0eadbc80476b,categoria,Comer afuera / Delivery,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+0eadbc80476b,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: comer afuera",2026-12-01
+0cc9af610bda,categoria,Salidas & ocio,"Joaco 1/12, cierre de noviembre: La bajada, salida",2026-12-01
+0cc9af610bda,motivo_resuelto,sin_categoria,"Joaco 1/12, cierre de noviembre: La bajada, salida",2026-12-01
+c59a8edbbe99,monto,676.05,"Joaco 1/12, cierre de noviembre: los amigos pagaron 592 c/u (4 x 592 = 2.368); la parte propia absorbe la diferencia de 67,24",2026-12-01
+c59a8edbbe99,monto_uyu,676.05,"Joaco 1/12, cierre de noviembre: los amigos pagaron 592 c/u (4 x 592 = 2.368); la parte propia absorbe la diferencia de 67,24",2026-12-01
+d8646f5b5c20,monto,2368.00,"Joaco 1/12, cierre de noviembre: Rudy no fue por Splitwise, los amigos pagaron por transferencia a Itau",2026-12-01
+d8646f5b5c20,monto_uyu,2368.00,"Joaco 1/12, cierre de noviembre: Rudy no fue por Splitwise, los amigos pagaron por transferencia a Itau",2026-12-01
+d8646f5b5c20,cuenta_destino,A cobrar,"Joaco 1/12, cierre de noviembre: Rudy no fue por Splitwise, los amigos pagaron por transferencia a Itau",2026-12-01
+327f2dc662e6,cuenta_destino,A cobrar,"Joaco 1/12, cierre de noviembre: la cena de Buenos Aires la pago el equipo por transferencia (6 x 410 hasta el 23/11), no por Splitwise",2026-12-01
+29f3a81275d4,monto,4280.00,"Joaco 1/12, cierre de noviembre: el regalo queda en 0 con el reintegro del 26/11",2026-12-01
+29f3a81275d4,monto_uyu,4280.00,"Joaco 1/12, cierre de noviembre: el regalo queda en 0 con el reintegro del 26/11",2026-12-01
+29f3a81275d4,descripcion,"Entradas Nito Mestre, regalo de cumple del padre (REDTICK LINK 4.280; se las compraron el 26/11)","Joaco 1/12, cierre de noviembre: el regalo queda en 0 con el reintegro del 26/11",2026-12-01
+5cc166d050e3,monto,369.57,split: tu parte 369.57 + Deudas 477.00 = 846.57 UYU,2026-12-01
+5cc166d050e3,monto_uyu,369.57,split: 369.57 de 846.57 UYU,2026-12-01
+5cc166d050e3,motivo_resuelto,split_a_cargar,split: tu parte 369.57 + Deudas 477.00 = 846.57 UYU,2026-12-01
+ef49c205f393,motivo_resuelto,split_a_cargar,"Joaco 1/12, cierre de noviembre: Empanadas partido en 5cc166d050e3 (369,57 propio + 477 Deudas, segun Splitwise)",2026-12-01
+c6d8fbee9a2a,monto,208.50,"Joaco 1/12, cierre de noviembre: Splitwise dice 417 a medias: el amigo debe 208,50",2026-12-01
+c6d8fbee9a2a,monto_uyu,208.50,"Joaco 1/12, cierre de noviembre: Splitwise dice 417 a medias: el amigo debe 208,50",2026-12-01
+72e8b927edf4,motivo_resuelto,split_a_cargar,"Joaco 1/12, cierre de noviembre: PedidosYa Market 675,74 = 258,74 casa + 208,50 propio + 208,50 Deudas",2026-12-01
+f4ed2f4627ee,categoria,Comer afuera / Delivery,Joaco 1/12: Viejo Molino es comer afuera de la casa,2026-12-01
+7f1dababde03,monto,-11.39,"cierre de noviembre 1/12: el estado de la Itau no trae ni el cargo de 11,39 ni su reintegro: netean 0",2026-12-01
+7f1dababde03,monto_uyu,-459.36,"cierre de noviembre 1/12: el estado de la Itau no trae ni el cargo de 11,39 ni su reintegro: netean 0",2026-12-01
