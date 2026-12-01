@@ -1504,3 +1504,8 @@ a45613ef1d44,motivo_resuelto,tc_estimado,"debito en USD de Itau USD, el tc solo 
 7561fdbfffd7,ambito,casa,"Joaco 29/11: era un juguete para Croqueta, gasto de la casa; pagado con la Platinum cuenta como aporte suyo",2026-11-29
 e5cee4539c83,categoria,Casa & hogar,"Joaco 29/11: costo de una publicacion en Mercado Libre, gasto de la casa (la nota de tiras nasales del 13/11 era de VENTY 9ea8b7bd9def)",2026-11-29
 e5cee4539c83,descripcion,costo de publicacion en Mercado Libre,"Joaco 29/11: costo de una publicacion en Mercado Libre, gasto de la casa (la nota de tiras nasales del 13/11 era de VENTY 9ea8b7bd9def)",2026-11-29
+0c5769f3bf26,monto,258.74,split: tu parte 258.74 + Deudas 417.00 = 675.74 UYU,2026-11-30
+0c5769f3bf26,monto_uyu,258.74,split: 258.74 de 675.74 UYU,2026-11-30
+0c5769f3bf26,motivo_resuelto,split_a_cargar,split: tu parte 258.74 + Deudas 417.00 = 675.74 UYU,2026-11-30
+0c5769f3bf26,ambito,casa,"Joaco 30/11: 417 a medias con un amigo por Splitwise, el resto es gasto de casa pagado con su tarjeta",2026-11-30
+ec4d8288b2a4,ambito,casa,"Joaco 30/11: propina del pedido Market, gasto de casa pagado con su tarjeta",2026-11-30

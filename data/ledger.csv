@@ -5377,11 +5377,12 @@ f514c67a6ffc,2026-11-26,2026-11,gasto,509.43,UYU,509.43,Itaú UYU,,Comer afuera 
 a45613ef1d44,2026-11-27,2026-11,gasto,50.00,USD,2016.50,Itaú USD,,Salidas & ocio,,cuenta 7868300 (Itau),a cuenta 7868300 Itau,personal,mail,confirmado,1,1a21e5b6f39c21f1
 307db087607a,2026-11-28,2026-11,gasto,442.62,UYU,442.62,Cuenta Casa,,Salidas & ocio,,MONTEVIDEO/REDTICKET VIS3,REDTICKET,casa,mail,confirmado,1,1a22484eb92a555a
 73613c0b27b2,2026-11-28,2026-11,gasto,245.90,UYU,245.90,Cuenta Casa,,Salidas & ocio,,MONTEVIDEO/REDTICKET VIS3,REDTICKET,casa,mail,confirmado,1,1a2248565246de7f
-0c5769f3bf26,2026-11-29,2026-11,gasto,675.74,UYU,675.74,Itaú UYU,,Super,,DLO*PedidosYa Market VIS3,DLO*PedidosYa Market,personal,mail,confirmado,1,1a229882dbe87e11
+0c5769f3bf26,2026-11-29,2026-11,gasto,258.74,UYU,258.74,Itaú UYU,,Super,,DLO*PedidosYa Market VIS3,DLO*PedidosYa Market,casa,mail,confirmado,1,1a229882dbe87e11
 320d0bd9be67,2026-11-29,2026-11,gasto,1867.74,UYU,1867.74,Cuenta Casa,,Salidas & ocio,,MONTEVIDEO/LA GIRALDITA MOZO 1 VIS3,LA GIRALDITA MOZO 1,casa,mail,confirmado,1,1a2254fda3d5bf55
 5cc166d050e3,2026-11-29,2026-11,gasto,846.57,UYU,846.57,Itaú UYU,,Comer afuera / Delivery,,DLO*PedidosYa EmpanadVIS3,DLO*PedidosYa Empanad,personal,mail,confirmado,1,1a229fc975d4ba85
 76d82fe9f917,2026-11-29,2026-11,gasto,663.16,UYU,663.16,Cuenta Casa,,Super,,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,confirmado,1,1a227f76a73196bd
+c6d8fbee9a2a,2026-11-29,2026-11,transferencia,417.00,UYU,417.00,Itaú UYU,Deudas,,,,DLO*PedidosYa Market VIS3 29/11: parte ajena -> Deudas,interno,manual,confirmado,0,0c5769f3bf26-split
 d70a34a0d8d2,2026-11-29,2026-11,gasto,40.00,UYU,40.00,Itaú UYU,,Comer afuera / Delivery,,DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,personal,mail,confirmado,1,1a22a1684c3fc823
-ec4d8288b2a4,2026-11-29,2026-11,gasto,25.00,UYU,25.00,Itaú UYU,,Super,,DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,personal,mail,confirmado,1,1a229aa31daf39e0
+ec4d8288b2a4,2026-11-29,2026-11,gasto,25.00,UYU,25.00,Itaú UYU,,Super,,DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,casa,mail,confirmado,1,1a229aa31daf39e0
 173c3e27a00d,2026-12-09,2026-12,gasto,3433.33,UYU,3433.33,Itaú Infinite,,Salud,,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 2/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,confirmado,1,gasto-2026-12-09-3433.33-ortopedia-biohealth-cuota-2
 8e242553a9b3,2027-01-09,2027-01,gasto,3433.34,UYU,3433.34,Itaú Infinite,,Salud,,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 3/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,confirmado,1,gasto-2027-01-09-3433.34-ortopedia-biohealth-cuota-3
