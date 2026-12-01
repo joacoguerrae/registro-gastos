@@ -681,3 +681,4 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a22d417ba7569de,2026-11-30T16:19:51Z,aviso_tarjeta,insertado,b6b4d62bdff8,8261 UYU 1729.18 MONTEVIDEO/POROTINO PETSHOP VIS3 -> Cuenta Casa/casa/Croqueta,8261||1729.18||MONTEVIDEO/POROTINO PETSHOP VIS3||2026-11-30T13:19:49,2026-12-01T01:16:15+00:00
 1a22d477b3ca01c7,2026-11-30T16:26:28Z,aviso_tarjeta,insertado,c9132abe9fad,6136 UYU 244.92 DEVOTO EXPRESS VIS3 -> Itaú UYU/personal/Super,6136||244.92||DEVOTO EXPRESS VIS3||2026-11-30T13:26:28,2026-12-01T01:16:15+00:00
 1a22e0754c23a296,2026-11-30T19:56:01Z,ignorado,ignorado,,"comunicaciones@itau.com.uy | ¡Hasta el 1 de diciembre, pedí tu depósito a plazo fijo a mejor tasa!",,2026-12-01T01:16:15+00:00
+1a22f6a0f2de501d,2026-12-01T02:22:56Z,ignorado,estado_cuenta_pendiente_f3,,bbvanetnotificacionesp@grupobbva.com.uy | Estado de Cuenta de su Tarjeta de Crédito Visa BBVA,,2026-12-01T02:28:50+00:00
