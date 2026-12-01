@@ -119,3 +119,4 @@ Series de cuotas vivas a ago-2026: **ORT** cuota 18/24 en agosto → quedan 6 (h
 
 **Un aviso del fin de semana + la línea del extracto del lunes = duplicado** (Viejo Molino 513,44: aviso 31/10, extracto 3/11). Antes de `--insertar`, mover la `fecha` del aviso o borrar después la insertada.
 
+**Presupuesto de la casa del mes siguiente** (desde dic-2026): al cerrar, proponerle a Joaco el gasto esperado por rubro (fijos de `config/gastos_fijos.csv` + variable del mes) y cargarlo en `config/presupuesto_casa.csv` como TOTAL de la casa. Es aparte de `data/presupuesto.csv`, que es la parte de Joaco. Diciembre 2026: 79.000, con topes de 10.000 en Croqueta y en Comer afuera puestos por Joaco.

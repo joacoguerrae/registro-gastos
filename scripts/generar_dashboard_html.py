@@ -185,6 +185,11 @@ def armar_data():
         m["total"] = round(m["total"], 2); m["lu"] = round(m["lu"], 2); m["joaco"] = round(m["joaco"], 2)
         m["cats"].sort(key=lambda c: -c["total"])
 
+    # presupuesto de la casa (TOTAL de cada rubro, no la parte de Joaco): config/presupuesto_casa.csv
+    presup_casa = defaultdict(dict)
+    for r in leer_opt(P("config", "presupuesto_casa.csv")):
+        presup_casa[r["mes"]][r["categoria"]] = round(presup_casa[r["mes"]].get(r["categoria"], 0) + num(r["presupuesto"]), 2)
+
     # cierre de casa por mes: aportes + posicion
     casa_cierre = {}
     for r in leer_opt(P("data", "cierre_casa.csv")):
@@ -231,6 +236,7 @@ def armar_data():
         "cat_tipo": {c: tipos.get(c, "Variable") for c in cats},
         "personal": personal, "presupuesto": presup,
         "casa": {k: v for k, v in casa.items()}, "casa_cierre": casa_cierre,
+        "presupuesto_casa": presup_casa,
         "saldos": calcular_saldos(ledger), "inversiones": calcular_inversiones(ledger),
         "tc_usd_uyu": json.load(open(P("config", "parametros.json"), encoding="utf-8"))["tc_usd_uyu"],
         "generado": dt.datetime.now().strftime("%d/%m/%Y %H:%M"),
@@ -637,6 +643,22 @@ function renderCasa(){
   kp.appendChild(el("div","kpi",`<div class="lab">Tu parte</div><div class="val tnum">${fmt(joaco)}</div><div class="sub" style="margin:6px 0 0">${total>0?(joaco/total*100).toFixed(0):0}% del total</div>`));
   kp.appendChild(el("div","kpi",`<div class="lab">Parte de Lu</div><div class="val tnum">${fmt(lu)}</div><div class="sub" style="margin:6px 0 0">${total>0?(lu/total*100).toFixed(0):0}% del total</div>`));
   w.appendChild(kp);
+
+  // presupuesto de la casa (total del rubro, config/presupuesto_casa.csv)
+  const pcm=selMeses.filter(m=>D.presupuesto_casa&&D.presupuesto_casa[m]);
+  if(pcm.length){
+    const pp={}; pcm.forEach(m=>Object.entries(D.presupuesto_casa[m]).forEach(([c,v])=>{ if(catOk(c)) pp[c]=(pp[c]||0)+v; }));
+    const rl={}; pcm.forEach(m=>{const c=D.casa[m]; if(c) c.cats.forEach(x=>{ if(catOk(x.cat)) rl[x.cat]=(rl[x.cat]||0)+x.total; });});
+    const list=[...new Set([...Object.keys(pp),...Object.keys(rl)])].map(c=>({cat:c,ppto:pp[c]||0,real:rl[c]||0})).filter(x=>x.ppto>0||Math.abs(x.real)>=1);
+    list.forEach(x=>{x.dif=x.real-x.ppto; x.pct=x.ppto>0?x.real/x.ppto*100:(x.real>0?999:null);});
+    const tp=list.reduce((t,x)=>t+x.ppto,0), tr=list.reduce((t,x)=>t+x.real,0), td=tr-tp, tpct=tp>0?tr/tp*100:null, tc=devColor(tpct);
+    const falta=selMeses.length-pcm.length;
+    const pcard=el("div","card"); pcard.appendChild(el("div",null,`<h3>Presupuesto de la casa</h3><div class="sub">Total de cada rubro (los dos juntos) · ${pcm.map(mesLabel).join(", ")}${falta?` · ${falta} mes(es) del período sin presupuesto`:''}</div>${cursoNote()}`));
+    const rows=list.sort((a,b)=>b.ppto-a.ppto||b.real-a.real).map(x=>{const c=devColor(x.pct);
+      return `<tr><td>${x.cat}</td><td>${fmt(x.ppto)}</td><td>${fmt(x.real)}</td><td><span class="chip" style="background:${c.bg};color:${c.fg}">${x.dif>0?'+':''}${fmt0(x.dif)}</span></td><td style="color:${c.fg};font-weight:700">${x.pct==null?'—':x.pct>=999?'sin ppto':x.pct.toFixed(0)+'%'}</td></tr>`;}).join("");
+    pcard.appendChild(el("div",null,`<div class="tscroll"><table><thead><tr><th>Rubro</th><th>Presupuesto</th><th>Real</th><th>Diferencia</th><th>% usado</th></tr></thead><tbody>${rows}<tr class="total"><td>Total</td><td>${fmt(tp)}</td><td>${fmt(tr)}</td><td style="color:${tc.fg}">${td>0?'+':''}${fmt0(td)}</td><td style="color:${tc.fg}">${tpct!=null?tpct.toFixed(1)+'%':'—'}</td></tr></tbody></table></div>`));
+    w.appendChild(pcard);
+  }
 
   // aportes del período (feature nueva)
   const ac=el("div","card"); ac.appendChild(el("div",null,`<h3>Aportes del período</h3><div class="sub">Lo que puso cada uno a la cuenta casa en ${periodLabel()} (transferencias + gastos de casa pagados de su bolsillo)</div>`));
