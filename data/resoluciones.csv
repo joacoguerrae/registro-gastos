@@ -1625,3 +1625,36 @@ c6d8fbee9a2a,monto_uyu,208.50,"Joaco 1/12, cierre de noviembre: Splitwise dice 4
 f4ed2f4627ee,categoria,Comer afuera / Delivery,Joaco 1/12: Viejo Molino es comer afuera de la casa,2026-12-01
 7f1dababde03,monto,-11.39,"cierre de noviembre 1/12: el estado de la Itau no trae ni el cargo de 11,39 ni su reintegro: netean 0",2026-12-01
 7f1dababde03,monto_uyu,-459.36,"cierre de noviembre 1/12: el estado de la Itau no trae ni el cargo de 11,39 ni su reintegro: netean 0",2026-12-01
+69a6ad8859eb,tipo,gasto,"Joaco 1/12: los USD 240 fueron la estadia (Splitwise 9.266, mi parte 1.544,33), no una inversion en IBKR",2026-12-01
+69a6ad8859eb,categoria,Viajes,"Joaco 1/12: los USD 240 fueron la estadia (Splitwise 9.266, mi parte 1.544,33), no una inversion en IBKR",2026-12-01
+69a6ad8859eb,ambito,personal,"Joaco 1/12: los USD 240 fueron la estadia (Splitwise 9.266, mi parte 1.544,33), no una inversion en IBKR",2026-12-01
+69a6ad8859eb,en_analisis,1,"Joaco 1/12: los USD 240 fueron la estadia (Splitwise 9.266, mi parte 1.544,33), no una inversion en IBKR",2026-12-01
+69a6ad8859eb,cuenta_destino,,"Joaco 1/12: los USD 240 fueron la estadia (Splitwise 9.266, mi parte 1.544,33), no una inversion en IBKR",2026-12-01
+69a6ad8859eb,monto_uyu,9266.00,"Joaco 1/12: los USD 240 fueron la estadia (Splitwise 9.266, mi parte 1.544,33), no una inversion en IBKR",2026-12-01
+69a6ad8859eb,descripcion,Estadia del finde 7-8/11 con Caqui Tapa (USD 240 por transferencia via BROU),"Joaco 1/12: los USD 240 fueron la estadia (Splitwise 9.266, mi parte 1.544,33), no una inversion en IBKR",2026-12-01
+42700450ac40,categoria,Viajes,Joaco 1/12: la transferencia de 240 fue la estadia,2026-12-01
+42700450ac40,descripcion,Comision de la transferencia de la estadia (USD 240 via BROU),Joaco 1/12: la transferencia de 240 fue la estadia,2026-12-01
+5c36c21a24eb,motivo_resuelto,split_a_cargar,Joaco 1/12: la Estadia se pago con USD 240 desde Itau USD: 69a6ad8859eb (40 propio + 200 Deudas),2026-12-01
+bc8e48024782,monto,236.68,Joaco 1/12: Don Guzman y Almacen son el Super de 2.266 del finde en Splitwise; mi parte es 1/6,2026-12-01
+bc8e48024782,monto_uyu,236.68,Joaco 1/12: Don Guzman y Almacen son el Super de 2.266 del finde en Splitwise; mi parte es 1/6,2026-12-01
+bc8e48024782,categoria,Viajes,Joaco 1/12: Don Guzman y Almacen son el Super de 2.266 del finde en Splitwise; mi parte es 1/6,2026-12-01
+11c058f033a6,monto,1183.40,Joaco 1/12: 5/6 de Don Guzman (Super del finde en Splitwise),2026-12-01
+11c058f033a6,monto_uyu,1183.40,Joaco 1/12: 5/6 de Don Guzman (Super del finde en Splitwise),2026-12-01
+511ab24ec044,monto,140.98,split: tu parte 140.98 + Deudas 704.92 = 845.90 UYU,2026-12-01
+511ab24ec044,monto_uyu,140.98,split: 140.98 de 845.90 UYU,2026-12-01
+511ab24ec044,motivo_resuelto,split_a_cargar,split: tu parte 140.98 + Deudas 704.92 = 845.90 UYU,2026-12-01
+511ab24ec044,categoria,Viajes,Joaco 1/12: Almacen El Ru es parte del Super de 2.266 del finde en Splitwise; mi parte 1/6,2026-12-01
+0896d14a9b9f,motivo_resuelto,split_a_cargar,"Joaco 1/12: Super 2.266 = Almacen El Ru 845,90 + Don Guzman 1.420,08; propio 377,66, Deudas 1.888,32",2026-12-01
+011583c4e7a4,categoria,Regalos,Joaco 1/12: Qatar2027 es un regalo,2026-12-01
+011583c4e7a4,motivo_resuelto,sin_categoria,Joaco 1/12: Qatar2027 es un regalo,2026-12-01
+474cbf4fc487,tipo,gasto,Joaco 1/12: devolucion por el pago de la estadia,2026-12-01
+474cbf4fc487,monto,-14.00,Joaco 1/12: devolucion por el pago de la estadia,2026-12-01
+474cbf4fc487,monto_uyu,-564.62,Joaco 1/12: devolucion por el pago de la estadia,2026-12-01
+474cbf4fc487,categoria,Viajes,Joaco 1/12: devolucion por el pago de la estadia,2026-12-01
+474cbf4fc487,descripcion,Devolucion de USD 14 por el pago de la estadia del finde (CRE. CAMBIOS TOLC29628059),Joaco 1/12: devolucion por el pago de la estadia,2026-12-01
+f5cd085ae372,monto,2.05,"Google One se factura 2,05 en la Platinum (recargo 3%, como en noviembre)",2026-12-01
+f5cd085ae372,monto_uyu,82.68,"Google One se factura 2,05 en la Platinum (recargo 3%, como en noviembre)",2026-12-01
+f5cd085ae372,motivo_resuelto,tc_estimado,"Google One se factura 2,05 en la Platinum (recargo 3%, como en noviembre)",2026-12-01
+69a6ad8859eb,monto,40.00,split: tu parte 40.00 + Deudas 200.00 = 240.00 USD,2026-12-01
+69a6ad8859eb,monto_uyu,1544.33,split: 1544.33 de 9266.00 UYU,2026-12-01
+69a6ad8859eb,motivo_resuelto,split_a_cargar,split: tu parte 40.00 + Deudas 200.00 = 240.00 USD,2026-12-01

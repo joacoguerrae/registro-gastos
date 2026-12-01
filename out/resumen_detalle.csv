@@ -3783,16 +3783,17 @@ b185ec79154e,2026-11,2026-11-05,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/D
 fa2cc0f6f7de,2026-11,2026-11-05,Suscripciones,Santander Platinum,ANTHROPIC,ANTHROPIC,personal,mail,USD,103.05,4156.01,1.0000,4156.01
 2e054cf2131a,2026-11,2026-11-06,Viajes,Itaú Infinite,LA LATAM XP LIMA,LA LATAM XP LIMA,personal,mail,USD,60.04,2421.41,1.0000,2421.41
 3d09db492d37,2026-11,2026-11-06,Otros,Itaú USD,Itau,Comision transferencia a IBKR (USD 500 via FUCEREP),personal,manual,USD,1.00,40.33,1.0000,40.33
-42700450ac40,2026-11,2026-11-06,Otros,Itaú USD,Itau,Comision transferencia a IBKR (USD 240 via BROU),personal,manual,USD,1.00,40.33,1.0000,40.33
+42700450ac40,2026-11,2026-11-06,Viajes,Itaú USD,Itau,Comision de la transferencia de la estadia (USD 240 via BROU),personal,manual,USD,1.00,40.33,1.0000,40.33
+69a6ad8859eb,2026-11,2026-11-06,Viajes,Itaú USD,cuenta 11092453300001,Estadia del finde 7-8/11 con Caqui Tapa (USD 240 por transferencia via BROU),personal,mail,USD,40.00,1544.33,1.0000,1544.33
 0beb385a728c,2026-11,2026-11-07,Transporte,Santander Platinum,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 934e0d4fedca),personal,mail,UYU,-7160.00,-7160.00,1.0000,-7160.00
 18e4ab6023f8,2026-11,2026-11-07,Viajes,Deudas,,Super,split,splitwise,UYU,200.00,200.00,1.0000,200.00
 4eb687393989,2026-11,2026-11-07,Viajes,Deudas,,Carne,split,splitwise,UYU,2000.00,2000.00,1.0000,2000.00
-511ab24ec044,2026-11,2026-11-07,Super,Itaú UYU,Almacen el Ru*HANDY*0VIS3,Almacen el Ru*HANDY*0,personal,mail,UYU,845.90,845.90,1.0000,845.90
+511ab24ec044,2026-11,2026-11-07,Viajes,Itaú UYU,Almacen el Ru*HANDY*0VIS3,Almacen el Ru*HANDY*0,personal,mail,UYU,140.98,140.98,1.0000,140.98
 55202f0567c1,2026-11,2026-11-07,Super,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,casa,mail,UYU,35.00,35.00,0.5761,20.16
 934e0d4fedca,2026-11,2026-11-07,Transporte,Santander Platinum,DLOUBERRIDES,DLOUBERRIDES,personal,mail,UYU,7160.00,7160.00,1.0000,7160.00
 99c3b0d7d9a0,2026-11,2026-11-07,Auto,Cuenta Casa,MONTEVIDEO/MERPAGO*EONE VIS3,MERPAGO*EONE,casa,mail,UYU,491.80,491.80,0.5761,283.30
 ab682dfab787,2026-11,2026-11-07,Viajes,Deudas,,Leña,split,splitwise,UYU,191.66,191.66,1.0000,191.66
-bc8e48024782,2026-11,2026-11-07,Comer afuera / Delivery,Itaú UYU,DON GUZMAN *HANDY*0VIS3,DON GUZMAN *HANDY*0,personal,mail,UYU,284.02,284.02,1.0000,284.02
+bc8e48024782,2026-11,2026-11-07,Viajes,Itaú UYU,DON GUZMAN *HANDY*0VIS3,DON GUZMAN *HANDY*0,personal,mail,UYU,236.68,236.68,1.0000,236.68
 da16dd25b64d,2026-11,2026-11-07,Super,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa Market VIS3,DLO*PedidosYa Market,casa,mail,UYU,88.52,88.52,0.5761,50.99
 dd2b6bf9b904,2026-11,2026-11-07,Auto,Cuenta Casa,MONTEVIDEO/MERPAGO*EONE VIS3,MERPAGO*EONE,casa,mail,UYU,169.70,169.70,0.5761,97.76
 ddbddd042656,2026-11,2026-11-07,Viajes,Deudas,,Alcohol,split,splitwise,UYU,1183.34,1183.34,1.0000,1183.34
@@ -3811,6 +3812,7 @@ fb0844c3bf53,2026-11,2026-11-08,Viajes,Deudas,,Leña,split,splitwise,UYU,207.15,
 25f3b6b5eed1,2026-11,2026-11-09,Croqueta,Cuenta Casa,Lu Mercado Pago,Juguetes Croqueta (via Lu),casa,mail,UYU,100.00,100.00,0.5761,57.61
 2b6c207d5b01,2026-11,2026-11-09,Suscripciones,Itaú Infinite,CANVA* PAAAAHNGZLQZW7I +1737,Reintegro CANVA* PAAAAHNGZLQZW7I +1737 (revierte 7066a99d757b),personal,mail,UYU,-40.00,-40.00,1.0000,-40.00
 3822be9fb23d,2026-11,2026-11-09,Salud,Itaú Infinite,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 1/3 (10.300 en 3 cuotas),personal,mail,UYU,3433.33,3433.33,1.0000,3433.33
+474cbf4fc487,2026-11,2026-11-09,Viajes,Itaú USD,CRE. CAMBIOS TOLC29628059,Devolucion de USD 14 por el pago de la estadia del finde (CRE. CAMBIOS TOLC29628059),personal,manual,USD,-14.00,-564.62,1.0000,-564.62
 4ba0842107c2,2026-11,2026-11-09,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,casa,mail,UYU,45.00,45.00,0.5761,25.92
 67c8ba154cc9,2026-11,2026-11-09,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa Tata RoVIS3,DLO*PedidosYa Tata Ro,casa,mail,UYU,513.71,513.71,0.5761,295.92
 7066a99d757b,2026-11,2026-11-09,Suscripciones,Itaú Infinite,CANVA* PAAAAHNGZLQZW7I +1737,CANVA* PAAAAHNGZLQZW7I +1737,personal,mail,UYU,40.00,40.00,1.0000,40.00
@@ -3884,7 +3886,7 @@ dfa00f037822,2026-11,2026-11-21,Super,Cuenta Casa,MONTEVIDEO/DEVOTO EXPRESS VIS3
 9e6369d310ad,2026-11,2026-11-22,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa Bbc BurVIS3,DLO*PedidosYa Bbc Bur,casa,mail,UYU,1259.67,1259.67,0.5761,725.64
 dd401ee6bd38,2026-11,2026-11-22,Super,Itaú UYU,DLO*PedidosYa Market VIS3,DLO*PedidosYa Market,personal,mail,UYU,130.82,130.82,1.0000,130.82
 e1760d25a3b8,2026-11,2026-11-22,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,casa,mail,UYU,45.00,45.00,0.5761,25.92
-011583c4e7a4,2026-11,2026-11-23,(sin categoria),Deudas,,Qatar2027,split,splitwise,UYU,1860.00,1860.00,1.0000,1860.00
+011583c4e7a4,2026-11,2026-11-23,Regalos,Deudas,,Qatar2027,split,splitwise,UYU,1860.00,1860.00,1.0000,1860.00
 0eadbc80476b,2026-11,2026-11-23,Comer afuera / Delivery,Deudas,,Raviole,split,splitwise,UYU,609.50,609.50,1.0000,609.50
 540a5e0ff0f9,2026-11,2026-11-23,Croqueta,Cuenta Casa,Babau,babs pollo joaquin guerra,casa,mail,UYU,350.00,350.00,0.5761,201.62
 7b868e79e73a,2026-11,2026-11-23,Casa & hogar,Cuenta Casa,MONTEVIDOE/FERRETERIA FERRO 21 VIS3,MONTEVIDOE/FERRETERIA FERRO 21,casa,mail,UYU,147.54,147.54,0.5761,84.99
@@ -3932,6 +3934,6 @@ b6b4d62bdff8,2026-11,2026-11-30,Croqueta,Cuenta Casa,MONTEVIDEO/POROTINO PETSHOP
 c9132abe9fad,2026-11,2026-11-30,Super,Itaú UYU,DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,personal,mail,UYU,244.92,244.92,1.0000,244.92
 f32450955180,2026-11,2026-11-30,Servicios,Itaú UYU,DEV.PAQUETE,"Devolucion del paquete bancario Itau (782,84 + IVA 67,17 - REDIVA 6,10; extracto Itau)",personal,manual,UYU,-843.91,-843.91,1.0000,-843.91
 932731a4dad6,2026-12,2026-12-01,Salud,Itaú UYU,MEDICINA PERSONALIZADVIS3,MEDICINA PERSONALIZAD,personal,mail,UYU,4360.00,4360.00,1.0000,4360.00
-f5cd085ae372,2026-12,2026-12-01,Suscripciones,Santander Platinum,GOOGLE,GOOGLE,personal,mail,USD,1.99,80.26,1.0000,80.26
+f5cd085ae372,2026-12,2026-12-01,Suscripciones,Santander Platinum,GOOGLE,GOOGLE,personal,mail,USD,2.05,82.68,1.0000,82.68
 173c3e27a00d,2026-12,2026-12-09,Salud,Itaú Infinite,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 2/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,UYU,3433.33,3433.33,1.0000,3433.33
 8e242553a9b3,2027-01,2027-01-09,Salud,Itaú Infinite,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 3/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,UYU,3433.34,3433.34,1.0000,3433.34

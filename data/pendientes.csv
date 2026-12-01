@@ -353,8 +353,8 @@ fe838c8a63ff,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (20
 e82506494e37,sin_categoria,estado_cuenta BBVA Crédito 2026-10: 'TIJUANA' sin regla,2026-12-01,1
 cfa662b663df,sin_categoria,estado_cuenta BBVA Crédito 2026-11: 'COM RENOV ANUAL 2/3' sin regla,2026-12-01,1
 6b4f03955a26,sin_categoria,estado_cuenta BBVA Crédito 2026-11: 'MERPAGO*ELPLANDELAMARI' sin regla,2026-12-01,1
-0896d14a9b9f,split_a_cargar,"Splitwise sw:x8277948f71 'Super' UYU 2266.00 (2026-11-07): yo pague 2266.00, mi parte 377.66 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,
-5c36c21a24eb,split_a_cargar,"Splitwise sw:x6d87f9930c 'Estadia' UYU 9266.00 (2026-11-07): yo pague 9266.00, mi parte 1544.33 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,
+0896d14a9b9f,split_a_cargar,"Splitwise sw:x8277948f71 'Super' UYU 2266.00 (2026-11-07): yo pague 2266.00, mi parte 377.66 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
+5c36c21a24eb,split_a_cargar,"Splitwise sw:x6d87f9930c 'Estadia' UYU 9266.00 (2026-11-07): yo pague 9266.00, mi parte 1544.33 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
 ab682dfab787,sin_categoria,gasto Splitwise 'Leña' (Caqui Tapa) sin regla,2026-12-01,1
 18e4ab6023f8,sin_categoria,gasto Splitwise 'Super' (Caqui Tapa) sin regla,2026-12-01,1
 4eb687393989,sin_categoria,gasto Splitwise 'Carne' (Caqui Tapa) sin regla,2026-12-01,1
@@ -368,7 +368,7 @@ e6273258cb45,sin_categoria,gasto Splitwise 'Ditos' (Caqui Tapa) sin regla,2026-1
 89e6a0d07335,sin_categoria,gasto Splitwise 'Coca criolla carbon postre' (Caqui Tapa) sin regla,2026-12-01,1
 f01ac5547658,sin_categoria,gasto Splitwise 'Provaca' (Caqui Tapa) sin regla,2026-12-01,1
 77a2fe7ec9f2,sin_categoria,gasto Splitwise 'Pasivazo' (Caqui Tapa) sin regla,2026-12-01,1
-011583c4e7a4,sin_categoria,gasto Splitwise 'Qatar2027' (Caqui Tapa) sin regla,2026-12-01,
+011583c4e7a4,sin_categoria,gasto Splitwise 'Qatar2027' (Caqui Tapa) sin regla,2026-12-01,1
 0cc9af610bda,sin_categoria,gasto Splitwise 'La bajada' (Caqui Tapa) sin regla,2026-12-01,1
 7737dbdd66ee,sin_categoria,gasto Splitwise 'Piriapolis' (Caqui Tapa) sin regla,2026-12-01,1
 ef49c205f393,split_a_cargar,"Splitwise sw:x37307cc2bb 'Empanadas' UYU 954.00 (2026-11-29): yo pague 954.00, mi parte 477.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
@@ -387,4 +387,4 @@ b876a9aed669,sin_categoria,"Santander UYU CARGO POR TRASPASO CTA.COMBINADA TRASP
 fdb352ffb77e,ingreso_a_clasificar,Santander UYU 2026-11-09 200.00 UYU: CREDITO OPERACION EN BANCA DIGITAL T--/ESMITE RODRIGUEZ ALEJ -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
 a676c6a665cd,sin_categoria,"Santander USD COMPRA CON TARJETA DEBITO MERPAGO.MELI, MONTEVIDEO TARJ: ### (del extracto, sin aviso por mail)",2026-12-01,1
 6322b2d9d9d0,ingreso_a_clasificar,Santander USD 2026-11-09 0.05 USD: ABONO POR TRASPASO CTA.COMBINADA TRASPASO CON LA CUENTA N. 0 -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
-f5cd085ae372,tc_estimado,USD 1.99 x tc 40.33 = 80.26 UYU (corrige Fase 3),2026-12-01,
+f5cd085ae372,tc_estimado,USD 1.99 x tc 40.33 = 80.26 UYU (corrige Fase 3),2026-12-01,1
