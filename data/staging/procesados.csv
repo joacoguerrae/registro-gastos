@@ -682,3 +682,7 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a22d477b3ca01c7,2026-11-30T16:26:28Z,aviso_tarjeta,insertado,c9132abe9fad,6136 UYU 244.92 DEVOTO EXPRESS VIS3 -> Itaú UYU/personal/Super,6136||244.92||DEVOTO EXPRESS VIS3||2026-11-30T13:26:28,2026-12-01T01:16:15+00:00
 1a22e0754c23a296,2026-11-30T19:56:01Z,ignorado,ignorado,,"comunicaciones@itau.com.uy | ¡Hasta el 1 de diciembre, pedí tu depósito a plazo fijo a mejor tasa!",,2026-12-01T01:16:15+00:00
 1a22f6a0f2de501d,2026-12-01T02:22:56Z,ignorado,estado_cuenta_pendiente_f3,,bbvanetnotificacionesp@grupobbva.com.uy | Estado de Cuenta de su Tarjeta de Crédito Visa BBVA,,2026-12-01T02:28:50+00:00
+1a23175ec052ae17,2026-12-01T11:55:41Z,aviso_tarjeta,insertado,932731a4dad6,6136 UYU 4360.00 MEDICINA PERSONALIZADVIS3 -> Itaú UYU/personal/Salud,6136||4360.00||MEDICINA PERSONALIZADVIS3||2026-12-01T08:55:41,2026-12-01T14:17:31+00:00
+1a231f6604e483f0,2026-12-01T14:11:36Z,aviso_tarjeta,insertado,f5cd085ae372,6427 USD 1.99 GOOGLE -> Santander Platinum/personal/Suscripciones,6427||1.99||GOOGLE||2026-12-01T11:11:32,2026-12-01T14:17:31+00:00
+1a22fed96c4b1286,2026-12-01T04:47:01Z,ignorado,ignorado,,info-mail@itau.com.uy | Envio de estado de cuenta Visa Itau,,2026-12-01T14:17:31+00:00
+1a2314e9d7e38404,2026-12-01T11:12:40Z,ignorado,ignorado,,notificaciones@santander.com.uy | Tu tarjeta ha sido eliminada in Apple Pay.,,2026-12-01T14:17:31+00:00
