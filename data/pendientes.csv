@@ -388,3 +388,6 @@ fdb352ffb77e,ingreso_a_clasificar,Santander UYU 2026-11-09 200.00 UYU: CREDITO O
 a676c6a665cd,sin_categoria,"Santander USD COMPRA CON TARJETA DEBITO MERPAGO.MELI, MONTEVIDEO TARJ: ### (del extracto, sin aviso por mail)",2026-12-01,1
 6322b2d9d9d0,ingreso_a_clasificar,Santander USD 2026-11-09 0.05 USD: ABONO POR TRASPASO CTA.COMBINADA TRASPASO CON LA CUENTA N. 0 -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
 f5cd085ae372,tc_estimado,USD 1.99 x tc 40.33 = 80.26 UYU (corrige Fase 3),2026-12-01,1
+ca3bac6e4171,sin_categoria,establecimiento 'MERPAGO*WIKIMSCULOS VIS3' sin regla,2026-12-02,
+a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-02,
+daa1c45380ba,formato_nuevo,comunicaciones@itau.com.uy | 'Aviso de pago de tarjeta de credito' -> KeyError: '5049',2026-12-02,
