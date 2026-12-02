@@ -391,3 +391,5 @@ f5cd085ae372,tc_estimado,USD 1.99 x tc 40.33 = 80.26 UYU (corrige Fase 3),2026-1
 ca3bac6e4171,sin_categoria,establecimiento 'MERPAGO*WIKIMSCULOS VIS3' sin regla,2026-12-02,
 a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-02,
 daa1c45380ba,formato_nuevo,comunicaciones@itau.com.uy | 'Aviso de pago de tarjeta de credito' -> KeyError: '5049',2026-12-02,
+96f30014d9eb,tc_estimado,USD 1.99 x tc 40.33,2026-12-02,
+96f30014d9eb,recibo_sin_matchear,Google Play – 100 GB (Google One) USD 1.99 2026-12-02: sin aviso de tarjeta que matchee (posible pago con saldo MP),2026-12-02,

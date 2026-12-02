@@ -693,3 +693,6 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a232992ef78e627,2026-12-01T17:13:49Z,transferencia_itau,insertado,8305bc0b251d,4405 UYU 5400.00 -> 75738100001 BROU -> Itaú UYU/gasto/personal/Salud,,2026-12-02T10:58:08+00:00
 1a234616b353ba40,2026-12-02T01:32:08Z,transferencia_itau,insertado,a7352197a66f,4405 USD 837.68 -> 4174411 Itaú -> Itaú UYU/transferencia/interno/(sin categoria),,2026-12-02T10:58:08+00:00
 1a2329a9b0873815,2026-12-01T17:15:18Z,pago_tarjeta_itau,formato_nuevo,daa1c45380ba,comunicaciones@itau.com.uy | 'Aviso de pago de tarjeta de credito' -> KeyError: '5049',,2026-12-02T10:58:08+00:00
+1a2367c0ce6b59a3,2026-12-02T11:20:28Z,recibo,ignorado,,recibo no parseable,,2026-12-02T21:40:32+00:00
+1a23718b530476e5,2026-12-02T14:11:35Z,recibo,insertado_pendiente,96f30014d9eb,Google Play – 100 GB (Google One) USD 1.99 sin match,,2026-12-02T21:40:32+00:00
+1a2389b49b8107f1,2026-12-02T21:13:41Z,ignorado,estado_cuenta_pendiente_f3,,envio@tuestadodecuenta.santander.com.uy | Estado de Cuenta Santander VISA,,2026-12-02T21:40:32+00:00
