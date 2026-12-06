@@ -60,6 +60,8 @@ import os
 import re
 from collections import defaultdict
 
+import fuentes
+
 BASE = os.environ.get("GASTOS_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(BASE, *a)
 
@@ -146,7 +148,9 @@ def categorizar(texto, reglas):
     return "", "", False
 
 
-def ambito_de_cuenta(cuenta):
+def ambito_de_cuenta(cuenta, fecha=""):
+    if cuenta not in AMBITO_POR_CUENTA and fuentes.es_cuenta_casa(cuenta, fecha):
+        return "casa"   # tarjeta que paso a ser de la casa (parametros.json > cuentas_casa_desde)
     return AMBITO_POR_CUENTA.get(cuenta, "personal")
 
 
@@ -432,7 +436,7 @@ def _fila_nueva(linea, estado, reglas):
         f"{estado['cuenta']}|{linea['fecha']}|{linea['moneda']}|"
         f"{fmt(linea['monto'])}|{linea['descripcion']}".encode()).hexdigest()[:16]
     categoria, amb_override, _ = categorizar(linea["descripcion"], reglas)
-    ambito = amb_override or ambito_de_cuenta(estado["cuenta"])
+    ambito = amb_override or ambito_de_cuenta(estado["cuenta"], linea["fecha"])
     r = {c: "" for c in COLUMNS}
     r.update(id=hid("estado_cuenta", fuente_id), fecha=linea["fecha"],
              mes=linea["fecha"][:7], tipo="gasto", monto=fmt(linea["monto"]),

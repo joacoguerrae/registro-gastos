@@ -680,6 +680,8 @@ def main():
 
         cuenta, ambito = tarjetas.get(tarjeta, ("", "personal"))
         cuenta = cuenta_en_moneda(cuenta, moneda, cuentas_validas)
+        if cuenta and fuentes.es_cuenta_casa(cuenta, fecha):
+            ambito = "casa"   # tarjeta que paso a ser de la casa (cuentas_casa_desde)
         if not cuenta:
             log_proc(mail, "aviso_tarjeta", "ignorado",
                      detalle=f"tarjeta desconocida {tarjeta}")
@@ -767,6 +769,8 @@ def main():
 
         cuenta, ambito = tarjetas.get(tarjeta, ("", "personal"))
         cuenta = cuenta_en_moneda(cuenta, moneda, cuentas_validas)
+        if cuenta and fuentes.es_cuenta_casa(cuenta, fecha):
+            ambito = "casa"   # tarjeta que paso a ser de la casa (cuentas_casa_desde)
         if not cuenta:
             log_proc(mail, "devolucion", "ignorado", detalle=f"tarjeta desconocida {tarjeta}")
             continue

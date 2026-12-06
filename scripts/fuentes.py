@@ -72,6 +72,31 @@ def cuenta_personal_uyu(fecha):
     return c["cuenta"] if (fecha or "") >= c["desde"] else c["antes"]
 
 
+# Cuentas que son plata DE LA CASA. Las fijas siempre; las de
+# parametros.json > cuentas_casa_desde, solo desde su fecha (la Platinum pasa a
+# ser la tarjeta de la casa el 28/11/2026: antes era de Joaco y sus gastos de
+# casa eran aporte implicito suyo). Por fecha para no mudar el historico.
+CUENTAS_CASA_FIJAS = {"Cuenta Casa", "Santander Mastercard", "Mercado Pago"}
+_casa_desde = None
+
+
+def cuentas_casa_desde():
+    global _casa_desde
+    if _casa_desde is None:
+        with open(P("config", "parametros.json"), encoding="utf-8") as f:
+            c = json.load(f).get("cuentas_casa_desde") or {}
+        _casa_desde = {k: v for k, v in c.items() if not k.startswith("_")}
+    return _casa_desde
+
+
+def es_cuenta_casa(cuenta, fecha):
+    """True si `cuenta` es de la casa para un movimiento de `fecha` (ISO)."""
+    if cuenta in CUENTAS_CASA_FIJAS:
+        return True
+    desde = cuentas_casa_desde().get(cuenta)
+    return bool(desde) and (fecha or "") >= desde
+
+
 # Marca estado=conciliado de las filas SIN fuente propia (las mail): la escriben
 # los conciliadores en el ledger y `procesar_mails --reprocesar` no la puede
 # reproducir. Guardarla aca es lo que hace que una reconstruccion desde cero

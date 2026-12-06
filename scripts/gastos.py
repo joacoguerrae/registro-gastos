@@ -261,7 +261,8 @@ class Estado:
         self.resoluciones.append(dict(id_ledger=i, campo=campo, valor=valor, nota=nota, fecha=HOY))
 
     def _casa(self, r):
-        if r["ambito"] == "casa" or r["cuenta"] in CUENTAS_CASA or r["cuenta_destino"] in CUENTAS_CASA \
+        if r["ambito"] == "casa" or fuentes.es_cuenta_casa(r["cuenta"], r["fecha"]) \
+                or fuentes.es_cuenta_casa(r["cuenta_destino"], r["fecha"]) \
                 or r["cuenta"].startswith("Lu "):
             self.toca_casa = True
             self.meses.add(r["fecha"][:7])
@@ -435,7 +436,7 @@ def cmd_split(est, a):
     assert mia_uyu + sum(partes_uyu) == total_uyu
     if a.participacion_lu is not None:
         participacion(est, a.id, a.participacion_lu, nota or "split")
-    if o["cuenta"] in CUENTAS_CASA:
+    if fuentes.es_cuenta_casa(o["cuenta"], o["fecha"]):
         est.toca_casa = True
         est.meses.add(o["mes"])
         est.avisos.append(

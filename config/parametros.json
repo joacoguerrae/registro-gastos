@@ -4,6 +4,8 @@
   "umbral_split_uyu": 1500,
   "splitwise_grupos_cerrados": {"guasones-en-familia": "Joaco 13/11/2026: sin movimientos desde el export del 2/10, se cerro ese mes (mi saldo en el grupo = 0). Si vuelve a tener gastos, sacarlo de aca y re-exportarlo"},
   "ambito_8261_confirmado": true,
+  "cuentas_casa_desde": {"Santander Platinum": "2026-11-28",
+                         "_nota": "cuentas que pasan a ser DE LA CASA desde una fecha (por fecha del movimiento, para no mudar el historico). Platinum 6427: Joaco 6/12/2026 la usa como tarjeta de credito de la casa y la paga con la Cuenta Casa; corte = 28/11, primer dia del estado que paga la casa. El estado con corte 27/11 (vence 14/12) sigue siendo de Joaco"},
   "carga_manual_sheet_id": "1tqNmdPoHonW1ZO2IpHdsuAr6tjWkFm9mZZ-wd5Nb6tE",
   "cuenta_personal_uyu": {"antes": "Santander UYU", "desde": "2026-10-17", "cuenta": "Itaú UYU",
                           "_nota": "cuenta en pesos por defecto de Joaco (pagos de Splitwise, aportes a la casa de la planilla, cobros, recibos sin tarjeta): por FECHA del movimiento, para que regenerar filas viejas no las mude de cuenta. Cambio a Itau el 17/10/2026 (Joaco, 18/10)"},

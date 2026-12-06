@@ -55,7 +55,7 @@ APORTES_COLS = ["mes", "fecha", "monto", "nota"]
 # movimiento interno, no un aporte (ver handler transferencia_mp).
 # La Santander Mastercard se dio de baja el 27/9/2026 y queda aca a proposito:
 # sacarla cambiaria el calculo de los meses ya cerrados en que se uso.
-CUENTAS_CASA = {"Cuenta Casa", "Santander Mastercard", "Mercado Pago"}
+from fuentes import CUENTAS_CASA_FIJAS as CUENTAS_CASA, es_cuenta_casa  # + parametros.json > cuentas_casa_desde, por fecha
 # Plata de Lu: un gasto de casa pagado desde aca es aporte de ella, no de Joaco.
 CUENTAS_LU = {"Lu tarjeta", "Lu efectivo"}
 # Aportes de Lu que vienen de la planilla "Carga manual" (leer_carga_manual.py).
@@ -200,7 +200,7 @@ def cerrar(mes):
     transf = [r for r in ledger
               if r["mes"] == mes and r["tipo"] == "transferencia"
               and r["cuenta_destino"] == "Cuenta Casa"
-              and r["cuenta"] not in CUENTAS_CASA   # mover el fondo de lugar no es aporte
+              and not es_cuenta_casa(r["cuenta"], r["fecha"])   # mover el fondo de lugar no es aporte
               and r["id"] not in excluidos]
     # Gastos de casa que pago Lu (su tarjeta o efectivo): son aporte de ELLA
     # (Fase 1.3). Antes cada uno llevaba tres artefactos a mano -- la fila, una
@@ -208,12 +208,12 @@ def cerrar(mes):
     # implicito de Joaco, y el total del mes en aportes_lu.csv.
     pagos_lu = [r for r in gastos if r["cuenta"] in CUENTAS_LU and r["id"] not in excluidos]
     implicitos = [r for r in gastos
-                  if r["cuenta"] not in CUENTAS_CASA and r["cuenta"] not in CUENTAS_LU
+                  if not es_cuenta_casa(r["cuenta"], r["fecha"]) and r["cuenta"] not in CUENTAS_LU
                   and r["id"] not in excluidos]
     # Retiros personales del fondo: gastos NO-casa o prestamos a Deudas pagados
     # desde cuentas de la casa -> restan del aporte de Joaco.
     retiros = [r for r in ledger
-               if r["mes"] == mes and r["cuenta"] in CUENTAS_CASA
+               if r["mes"] == mes and es_cuenta_casa(r["cuenta"], r["fecha"])
                and r["id"] not in excluidos
                and ((r["tipo"] == "gasto" and r["ambito"] in ("personal", "split")
                      and r["en_analisis"] == "1")

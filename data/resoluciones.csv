@@ -1677,3 +1677,5 @@ ca3bac6e4171,motivo_resuelto,sin_categoria,"Joaco 6/12: Wiki Musculos, Salud",20
 32be8f314f29,monto_uyu,4156.01,"Anthropic se factura USD 103,05 en la Platinum (recargo 3%, como en noviembre)",2026-12-06
 32be8f314f29,motivo_resuelto,tc_estimado,"Anthropic se factura USD 103,05 en la Platinum (recargo 3%, como en noviembre)",2026-12-06
 daa1c45380ba,motivo_resuelto,formato_nuevo,la 5049 es la Itau Infinite (Joaco 6/12); mapeada en config/cuentas.csv y el aviso ya entra como pago del estado,2026-12-06
+f5cd085ae372,ambito,personal,Joaco 6/12: la Platinum pasa a ser de la casa desde el 28/11; esta suscripcion es personal: la paga la casa y cuenta como retiro de Joaco,2026-12-06
+32be8f314f29,ambito,personal,Joaco 6/12: la Platinum pasa a ser de la casa desde el 28/11; esta suscripcion es personal: la paga la casa y cuenta como retiro de Joaco,2026-12-06
