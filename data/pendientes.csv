@@ -275,72 +275,6 @@ f22b0a9309ac,sin_categoria,"estado_cuenta BBVA Crédito 2026-10: 'SEGURO VIDA 2,
 452ae715b031,sin_categoria,estado_cuenta Santander Mastercard 2026-10: 'DEVOLUCION COSTO ANUAL' sin regla,2026-11-02,1
 38647d7111f4,sin_categoria,estado_cuenta Santander Mastercard 2026-10: 'CUOTA ANUAL           02 03' sin regla,2026-11-02,1
 88cd4e1b9984,formato_nuevo,comunicaciones@itau.com.uy | 'Viví Moweek con 25% menos con tarjetas de crédito Itaú' -> ValueError: mail de Itau que parece un movimiento pero no tiene parser,2026-11-12,1
-49998fc03c30,tc_estimado,USD 40.32 x tc 40.33 = 1626.11 UYU (corrige Fase 3),2026-11-15,1
-fa2cc0f6f7de,tc_estimado,USD 100.00 x tc 40.33 = 4033.00 UYU (corrige Fase 3),2026-11-15,1
-2e054cf2131a,tc_estimado,USD 60.04 x tc 40.33 = 2421.41 UYU (corrige Fase 3),2026-11-15,1
-22b5518d3c35,tc_estimado,USD 12.28 x tc 40.33 = 495.25 UYU (corrige Fase 3),2026-11-15,1
-dc5f76093dde,transferencia_a_clasificar,"a 'Lu Mercado Pago', concepto 'juguetes crolet', UYU 974.00",2026-11-15,1
-25f3b6b5eed1,transferencia_a_clasificar,"a 'Lu mercado pago', concepto 'juguetes croketta', UYU 100.00",2026-11-15,1
-612cf49fe1b9,tc_estimado,USD 40.00 x tc 40.33 = 1613.20 UYU (corrige Fase 3),2026-11-19,1
-612cf49fe1b9,sin_categoria,establecimiento 'FREESHOP WALINCO COLON' sin regla,2026-11-19,1
-581a987fb33d,tc_estimado,USD 17.44 x tc 40.33 = 703.36 UYU (corrige Fase 3),2026-11-19,1
-581a987fb33d,sin_categoria,establecimiento 'BUQUEBUS VIS3' sin regla,2026-11-19,1
-07a8659d7176,sin_categoria,establecimiento 'MONTEVIDEO/LAIKA 21 DE SETIEMBREVIS3' sin regla,2026-11-19,1
-2064b8967819,tc_estimado,USD 12.68 x tc 40.33 = 511.38 UYU (corrige Fase 3),2026-11-19,1
-2064b8967819,sin_categoria,establecimiento 'UBR PENDINGUB BUENO' sin regla,2026-11-19,1
-e2be08bed5c7,tc_estimado,USD 11.39 x tc 40.33 = 459.36 UYU (corrige Fase 3),2026-11-19,1
-e2be08bed5c7,sin_categoria,establecimiento 'UBR PENDINGUB BUENO' sin regla,2026-11-19,1
-0e709859562f,tc_estimado,USD 13.60 x tc 40.33 = 548.49 UYU (corrige Fase 3),2026-11-19,1
-db8e8e5cfc2d,tc_estimado,reintegro USD 12.68 x tc 40.33 (corrige Fase 3),2026-11-19,1
-db8e8e5cfc2d,sin_categoria,reintegro 'UBR PENDINGUB BUENO' sin regla ni cargo original,2026-11-19,1
-644345371193,tc_estimado,USD 17.25 x tc 40.33 = 695.69 UYU (corrige Fase 3),2026-11-20,1
-644345371193,sin_categoria,establecimiento 'UBR PENDINGUB BUENO' sin regla,2026-11-20,1
-d6d2848ba160,tc_estimado,USD 14.08 x tc 40.33 = 567.85 UYU (corrige Fase 3),2026-11-20,1
-d6d2848ba160,sin_categoria,establecimiento 'UBR PENDINGUB BUENO' sin regla,2026-11-20,1
-836c2f6820fe,tc_estimado,USD 6.77 x tc 40.33 = 273.03 UYU (corrige Fase 3),2026-11-20,1
-836c2f6820fe,sin_categoria,establecimiento 'UBR PENDINGUB BUENO' sin regla,2026-11-20,1
-a9d50682afb7,tc_estimado,USD 6.34 x tc 40.33 = 255.69 UYU (corrige Fase 3),2026-11-20,1
-a9d50682afb7,sin_categoria,establecimiento 'CEROONCE SRL VIEI' sin regla,2026-11-20,1
-7f1dababde03,tc_estimado,reintegro USD 11.27 x tc 40.33 (corrige Fase 3),2026-11-20,1
-7f1dababde03,sin_categoria,reintegro 'UBR PENDINGUB BUENO' sin regla ni cargo original,2026-11-20,1
-28101ae3ae71,tc_estimado,USD 13.74 x tc 40.33 = 554.13 UYU (corrige Fase 3),2026-11-21,1
-28101ae3ae71,sin_categoria,establecimiento 'UBR PENDINGUB BUENO' sin regla,2026-11-21,1
-ce02df71a377,tc_estimado,USD 81.79 x tc 40.33 = 3298.59 UYU (corrige Fase 3),2026-11-21,1
-ce02df71a377,sin_categoria,establecimiento 'PIBA BAR-PIBA BAR BUENO' sin regla,2026-11-21,1
-9a53446defcc,tc_estimado,USD 112.99 x tc 40.33 = 4556.89 UYU (corrige Fase 3),2026-11-21,1
-9a53446defcc,sin_categoria,establecimiento 'PIBA BAR-PIBA BAR BUENO' sin regla,2026-11-21,1
-6427998c9d53,tc_estimado,USD 3.55 x tc 40.33 = 143.17 UYU (corrige Fase 3),2026-11-21,1
-6427998c9d53,sin_categoria,establecimiento 'OCCO VIEI' sin regla,2026-11-21,1
-832dbe3b387b,tc_estimado,USD 10.51 x tc 40.33 = 423.87 UYU (corrige Fase 3),2026-11-21,1
-832dbe3b387b,sin_categoria,establecimiento 'BUQUEBUS VIS3' sin regla,2026-11-21,1
-a3aaa59339d6,tc_estimado,USD 16.00 x tc 40.33 = 645.28 UYU (corrige Fase 3),2026-11-21,1
-a3aaa59339d6,sin_categoria,establecimiento 'FREESHOP WALINCO COLON' sin regla,2026-11-21,1
-88d793862dca,sin_categoria,establecimiento 'MERPAGO*KYNOX VIS3' sin regla,2026-11-21,1
-8eb42944737a,sin_categoria,establecimiento 'DLO*Cabify2647hp63sDL5 MONTE' sin regla,2026-11-21,1
-decdb0cf5af4,sin_categoria,establecimiento 'DLO*Cabify26471lqNSgfs MONTE' sin regla,2026-11-21,1
-2230d0baef56,sin_categoria,establecimiento 'MONTEVIDEO/LAIKA 21 DE SETIEMBREVIS3' sin regla,2026-11-21,1
-4824a40e6ded,sin_categoria,reintegro 'DLO*Cabify2647hp63sDL5 MONTE' sin regla ni cargo original,2026-11-21,1
-266bcd618e79,tc_estimado,USD 25.99 x tc 40.33 = 1048.18 UYU (corrige Fase 3),2026-11-22,1
-266bcd618e79,split_a_cargar,split recurrente propuesto: Deudas 3/6 (Rodrigo 2/6; hermana 1/6 (+ madre 1/6 a 'A cobrar')) + casa 2/6: 'APPLE.COM/BILL' — aplicar con OK en revision,2026-11-22,1
-2538817caea3,transferencia_a_clasificar,"a 'cuenta 11032293000001 (BROU)', concepto '', UYU 2500.00: sin categoria",2026-11-23,1
-7b868e79e73a,sin_categoria,establecimiento 'MONTEVIDOE/FERRETERIA FERRO 21 VIS3' sin regla,2026-11-23,1
-540a5e0ff0f9,transferencia_a_clasificar,"a 'Babau', concepto 'babs pollo joaquin guerra', UYU 350.00: sin categoria",2026-11-23,1
-95f46f1e643f,tc_estimado,USD 195.11 x tc 40.33 = 7868.79 UYU (corrige Fase 3),2026-11-24,1
-95f46f1e643f,sin_categoria,establecimiento 'AMAZON MKTPLACE PMTS Amzn.' sin regla,2026-11-24,1
-c56377eff5b6,sin_categoria,establecimiento 'MONTEVIDEO/MERPAGO*MUNDOCANINO VIS3' sin regla,2026-11-25,1
-3a5b01b10dde,sin_categoria,establecimiento 'MERPAGO*ESCARAMUZA MONTE' sin regla,2026-11-25,1
-823353a2fc04,tc_estimado,USD 26.33 x tc 40.33 = 1061.89 UYU (corrige Fase 3),2026-11-27,1
-823353a2fc04,sin_categoria,establecimiento 'EVO*globalcloths Hong' sin regla,2026-11-27,1
-a45613ef1d44,transferencia_a_clasificar,"a 'cuenta 7868300 (Itau)', concepto '', USD 50.00: sin categoria",2026-11-27,1
-a45613ef1d44,tc_estimado,USD 50.00 x tc 40.33 = 2016.50 UYU (corrige Fase 3),2026-11-27,1
-2804653c8895,tc_estimado,USD 1.00 x tc 40.33 = 40.33 UYU (corrige Fase 3),2026-11-28,1
-2804653c8895,sin_categoria,establecimiento 'AIRBNB' sin regla,2026-11-28,1
-50c1d110a3c6,tc_estimado,reintegro USD 1.00 x tc 40.33 (corrige Fase 3),2026-11-28,1
-50c1d110a3c6,sin_categoria,reintegro 'AIRBNB' sin regla ni cargo original,2026-11-28,1
-180c84bda387,transferencia_a_clasificar,"a 'Lea Betancor', concepto 'torta joaco guerra', UYU 900.00: sin categoria",2026-11-28,1
-307db087607a,sin_categoria,establecimiento 'MONTEVIDEO/REDTICKET VIS3' sin regla,2026-11-29,1
-73613c0b27b2,sin_categoria,establecimiento 'MONTEVIDEO/REDTICKET VIS3' sin regla,2026-11-29,1
-320d0bd9be67,sin_categoria,establecimiento 'MONTEVIDEO/LA GIRALDITA MOZO 1 VIS3' sin regla,2026-11-29,1
 8d143d416121,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-09-23 UYU 243.98 DLOUBERRIDES) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
 6d61cce2e43b,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-09-28 UYU 27.17 SEGURO SALDO DEUDOR) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
 672a671b527d,sin_respaldo_estado,Santander Platinum 2026-10: fila del ledger (2026-10-08 UYU 3794.00 BANCO DE SEGURO) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-01,1
@@ -375,7 +309,6 @@ ef49c205f393,split_a_cargar,"Splitwise sw:x37307cc2bb 'Empanadas' UYU 954.00 (20
 72e8b927edf4,split_a_cargar,"Splitwise sw:x9bf377f380 'Coca y picada' UYU 417.00 (2026-11-30): yo pague 417.00, mi parte 208.50 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
 0eadbc80476b,sin_categoria,gasto Splitwise 'Raviole' (Hermanos De Agus Y Marian) sin regla,2026-12-01,1
 ac269bbdb1fe,transferencia_a_clasificar,"pago Splitwise recibido USD 17.34 (2026-11-24, Rodrigo Guerra): confirmar a que cuenta entro",2026-12-01,1
-320d0bd9be67,split_a_cargar,"Splitwise sw:x04da59d2b0 'Tigo' UYU 1878.00 (2026-11-27): yo pague 1878.00, mi parte 939.00 -> ajustar cargo 320d0bd9be67 y crear fila hermana -split",2026-12-01,1
 050dd20865ff,split_a_cargar,"Splitwise sw:x06d0c0ddb0 'Pasaje Chile' USD 359.87 (2026-11-22): yo pague 359.87, mi parte 0.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
 b4a0b7525ec5,split_a_cargar,"Splitwise sw:x8e48edceff 'Amazon' USD 31.20 (2026-11-23): yo pague 31.20, mi parte 0.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-01,1
 1834e0fd126b,sin_categoria,"Cuenta Casa COMISION EDC CTA.CTE. (del extracto, sin aviso por mail)",2026-12-01,1
@@ -387,13 +320,4 @@ b876a9aed669,sin_categoria,"Santander UYU CARGO POR TRASPASO CTA.COMBINADA TRASP
 fdb352ffb77e,ingreso_a_clasificar,Santander UYU 2026-11-09 200.00 UYU: CREDITO OPERACION EN BANCA DIGITAL T--/ESMITE RODRIGUEZ ALEJ -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
 a676c6a665cd,sin_categoria,"Santander USD COMPRA CON TARJETA DEBITO MERPAGO.MELI, MONTEVIDEO TARJ: ### (del extracto, sin aviso por mail)",2026-12-01,1
 6322b2d9d9d0,ingreso_a_clasificar,Santander USD 2026-11-09 0.05 USD: ABONO POR TRASPASO CTA.COMBINADA TRASPASO CON LA CUENTA N. 0 -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
-f5cd085ae372,tc_estimado,USD 1.99 x tc 40.33 = 80.26 UYU (corrige Fase 3),2026-12-01,1
-ca3bac6e4171,sin_categoria,establecimiento 'MERPAGO*WIKIMSCULOS VIS3' sin regla,2026-12-02,
-a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-02,
-daa1c45380ba,formato_nuevo,comunicaciones@itau.com.uy | 'Aviso de pago de tarjeta de credito' -> KeyError: '5049',2026-12-02,
-96f30014d9eb,tc_estimado,USD 1.99 x tc 40.33,2026-12-02,
-96f30014d9eb,recibo_sin_matchear,Google Play – 100 GB (Google One) USD 1.99 2026-12-02: sin aviso de tarjeta que matchee (posible pago con saldo MP),2026-12-02,
-592d926f97d1,sin_categoria,establecimiento 'INTERNET/Proyecto PAS' sin regla,2026-12-04,
-5cf0b6f772d6,transferencia_a_clasificar,"a 'Alema', concepto 'oso', UYU 2264.00: sin categoria",2026-12-04,
-7ef6020f231c,transferencia_a_clasificar,"a 'Lu pesos', concepto '', UYU 5282.00",2026-12-04,
-32be8f314f29,tc_estimado,USD 100.00 x tc 40.33 = 4033.00 UYU (corrige Fase 3),2026-12-05,
+a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-06,

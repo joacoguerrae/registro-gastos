@@ -5263,7 +5263,7 @@ fa2cc0f6f7de,2026-11-05,2026-11,gasto,103.05,USD,4156.01,Santander Platinum,,Sus
 3adb4f0ed63b,2026-11-06,2026-11,ingreso,35000.00,UYU,35000.00,Cuenta Casa,,Otros ingresos,,TRANSFERENCIA RECIBIDA 525961TT RECIBIDA /DECAUX TAROCO LUCI,Aporte de Lu 35.000 (6/11) - cuenta por la planilla Carga manual,casa,estado_cuenta,pendiente,0,estado:Cuenta Casa:2026-11-06:35000.00:TRANSFERENCIA RECIBIDA 525961TT RECIBIDA
 3d09db492d37,2026-11-06,2026-11,gasto,1.00,USD,40.33,Itaú USD,,Otros,,Itau,Comision transferencia a IBKR (USD 500 via FUCEREP),personal,manual,confirmado,1,gasto-2026-11-06-1.00-comision-transferencia-a-ibk
 42700450ac40,2026-11-06,2026-11,gasto,1.00,USD,40.33,Itaú USD,,Viajes,,Itau,Comision de la transferencia de la estadia (USD 240 via BROU),personal,manual,confirmado,1,gasto-2026-11-06-1.00-comision-transferencia-a-ibk-brou
-69a6ad8859eb,2026-11-06,2026-11,gasto,40.00,USD,1544.33,Itaú USD,,Viajes,,cuenta 11092453300001,Estadia del finde 7-8/11 con Caqui Tapa (USD 240 por transferencia via BROU),personal,mail,confirmado,1,1a1b388c644714fc
+69a6ad8859eb,2026-11-06,2026-11,gasto,40.00,USD,1544.33,Itaú USD,,Viajes,,cuenta 11092453300001 (BROU),Estadia del finde 7-8/11 con Caqui Tapa (USD 240 por transferencia via BROU),personal,mail,confirmado,1,1a1b388c644714fc
 ad6214d39820,2026-11-06,2026-11,transferencia,200.00,USD,7721.67,Itaú USD,Deudas,,,,cuenta 11092453300001 06/11: parte ajena -> Deudas,interno,manual,confirmado,0,69a6ad8859eb-split
 0beb385a728c,2026-11-07,2026-11,gasto,-7160.00,UYU,-7160.00,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 934e0d4fedca),personal,mail,confirmado,1,1a1b81810e3e6c0c
 11c058f033a6,2026-11-07,2026-11,transferencia,1183.40,UYU,1183.40,Itaú UYU,Deudas,,,,DON GUZMAN *HANDY*0VIS3 07/11: parte ajena -> Deudas,interno,manual,confirmado,0,bc8e48024782-split
@@ -5460,19 +5460,20 @@ f32450955180,2026-11-30,2026-11,gasto,-843.91,UYU,-843.91,Itaú UYU,,Servicios,,
 8305bc0b251d,2026-12-01,2026-12,gasto,5400.00,UYU,5400.00,Itaú UYU,,Salud,,Silvana Psico,a cuenta 75738100001 BROU,personal,mail,confirmado,1,1a232992ef78e627
 932731a4dad6,2026-12-01,2026-12,gasto,4360.00,UYU,4360.00,Itaú UYU,,Salud,,MEDICINA PERSONALIZADVIS3,MEDICINA PERSONALIZAD,personal,mail,confirmado,1,1a23175ec052ae17
 a7352197a66f,2026-12-01,2026-12,transferencia,837.68,USD,33783.63,Itaú UYU,Itaú USD,,,cuenta 4174411,Transferencia a Itaú USD,interno,mail,pendiente,0,1a234616b353ba40
-ca3bac6e4171,2026-12-01,2026-12,gasto,2797.00,UYU,2797.00,Itaú UYU,,,,MERPAGO*WIKIMSCULOS VIS3,MERPAGO*WIKIMSCULOS,personal,mail,pendiente,1,1a2344c10f3b76da
+ca3bac6e4171,2026-12-01,2026-12,gasto,2797.00,UYU,2797.00,Itaú UYU,,Salud,,MERPAGO*WIKIMSCULOS VIS3,MERPAGO*WIKIMSCULOS,personal,mail,confirmado,1,1a2344c10f3b76da
 d1170faa06f0,2026-12-01,2026-12,transferencia,31000.00,UYU,31000.00,Itaú UYU,Cuenta Casa,,,cuenta 5000001322680,Aporte,interno,mail,confirmado,0,1a23298079c5e13a
-f5cd085ae372,2026-12-01,2026-12,gasto,2.05,USD,82.68,Santander Platinum,,Suscripciones,,GOOGLE,GOOGLE,personal,mail,confirmado,1,1a231f6604e483f0
+daa1c45380ba,2026-12-01,2026-12,transferencia,12219.56,UYU,12219.56,Itaú UYU,Itaú Infinite,,,,Pago estado Itaú Infinite (UYU),interno,mail,confirmado,0,1a2329a9b0873815
+f5cd085ae372,2026-12-01,2026-12,gasto,2.05,USD,82.68,Santander Platinum,,Suscripciones,,Google Play – 100 GB (Google One),GOOGLE,personal,mail,confirmado,1,1a231f6604e483f0
 fe72d0dd3090,2026-12-01,2026-12,gasto,221.31,UYU,221.31,Cuenta Casa,,Super,,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,confirmado,1,1a234204cfb90a76
-96f30014d9eb,2026-12-02,2026-12,gasto,1.99,USD,80.26,Itaú UYU,,Suscripciones,,Google Play – 100 GB (Google One),Google Play – 100 GB (Google One),personal,mail,pendiente,1,1a23718b530476e5
+ffe225527096,2026-12-01,2026-12,transferencia,1031.02,USD,41581.04,Itaú USD,Itaú Infinite,,,,Pago estado Itaú Infinite (USD),interno,mail,confirmado,0,1a2329a9b0873815
 a0521f697a4c,2026-12-02,2026-12,gasto,181.00,UYU,181.00,Cuenta Casa,,Super,,MONTEVIDEO/CARNICERIA MODELO VIS3,CARNICERIA MODELO,casa,mail,confirmado,1,1a2390f36677c24e
 a8dc0cfbfb5e,2026-12-03,2026-12,gasto,486.84,UYU,486.84,Itaú UYU,,Comer afuera / Delivery,,LA ROTISERIA V VIS3,LA ROTISERIA V,personal,mail,confirmado,1,1a23c57a38a2f35f
 5743f292c115,2026-12-04,2026-12,gasto,3754.00,UYU,3754.00,Cuenta Casa,,Auto,,Martin Rodriguez Garage,garage 801,casa,mail,confirmado,1,1a241e098dcfb817
-592d926f97d1,2026-12-04,2026-12,gasto,2285.00,UYU,2285.00,Cuenta Casa,,,,INTERNET/Proyecto PAS,Proyecto PAS,casa,mail,pendiente,1,1a242adb08ea3698
-5cf0b6f772d6,2026-12-04,2026-12,gasto,2264.00,UYU,2264.00,Cuenta Casa,,,,Alema,oso,personal,mail,pendiente,1,1a241dd7ad93254a
-7ef6020f231c,2026-12-04,2026-12,transferencia,5282.00,UYU,5282.00,Itaú UYU,Lu pesos,,,,a cuenta 3103120 Banco Itaú de Uruguay,interno,mail,pendiente,0,1a241e638712139e
+592d926f97d1,2026-12-04,2026-12,gasto,2285.00,UYU,2285.00,Cuenta Casa,,Vivienda,,INTERNET/Proyecto PAS,IMM (bimestral) via Proyecto PAS,casa,mail,confirmado,1,1a242adb08ea3698
+5cf0b6f772d6,2026-12-04,2026-12,gasto,2264.00,UYU,2264.00,Cuenta Casa,,Salidas & ocio,,Alema,oso,casa,mail,confirmado,1,1a241dd7ad93254a
+7ef6020f231c,2026-12-04,2026-12,gasto,5282.00,UYU,5282.00,Itaú UYU,,Club,,,Club diciembre (a la cuenta de Lu 3103120),personal,mail,confirmado,1,1a241e638712139e
 fe34e4e9d700,2026-12-04,2026-12,gasto,21068.00,UYU,21068.00,Cuenta Casa,,Vivienda,,Gastos Comunes VL,801,casa,mail,confirmado,1,1a240ede15a1859c
-32be8f314f29,2026-12-05,2026-12,gasto,100.00,USD,4033.00,Santander Platinum,,Suscripciones,,ANTHROPIC,ANTHROPIC,personal,mail,pendiente,1,1a247db5d9d8666b
+32be8f314f29,2026-12-05,2026-12,gasto,103.05,USD,4156.01,Santander Platinum,,Suscripciones,,ANTHROPIC,ANTHROPIC,personal,mail,confirmado,1,1a247db5d9d8666b
 cb63777a3ea2,2026-12-05,2026-12,gasto,272.46,UYU,272.46,Itaú UYU,,Super,,TIENDA INGLESA VIS3,TIENDA INGLESA,personal,mail,confirmado,1,1a246db91e8be297
 f899846df675,2026-12-06,2026-12,gasto,1005.00,UYU,1005.00,Santander Platinum,,Croqueta,,SUCAN 26 DE MAR,SUCAN 26 DE MAR,casa,mail,confirmado,1,1a24c16efba902a7
 173c3e27a00d,2026-12-09,2026-12,gasto,3433.33,UYU,3433.33,Itaú Infinite,,Salud,,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 2/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,confirmado,1,gasto-2026-12-09-3433.33-ortopedia-biohealth-cuota-2

@@ -1658,3 +1658,22 @@ f5cd085ae372,motivo_resuelto,tc_estimado,"Google One se factura 2,05 en la Plati
 69a6ad8859eb,monto,40.00,split: tu parte 40.00 + Deudas 200.00 = 240.00 USD,2026-12-01
 69a6ad8859eb,monto_uyu,1544.33,split: 1544.33 de 9266.00 UYU,2026-12-01
 69a6ad8859eb,motivo_resuelto,split_a_cargar,split: tu parte 40.00 + Deudas 200.00 = 240.00 USD,2026-12-01
+ca3bac6e4171,categoria,Salud,"Joaco 6/12: Wiki Musculos, Salud",2026-12-06
+ca3bac6e4171,motivo_resuelto,sin_categoria,"Joaco 6/12: Wiki Musculos, Salud",2026-12-06
+5cf0b6f772d6,categoria,Salidas & ocio,"Joaco 6/12: oso a Alema, salida de la casa",2026-12-06
+5cf0b6f772d6,ambito,casa,"Joaco 6/12: oso a Alema, salida de la casa",2026-12-06
+5cf0b6f772d6,motivo_resuelto,transferencia_a_clasificar,"Joaco 6/12: oso a Alema, salida de la casa",2026-12-06
+7ef6020f231c,tipo,gasto,Joaco 6/12: es el club de diciembre,2026-12-06
+7ef6020f231c,categoria,Club,Joaco 6/12: es el club de diciembre,2026-12-06
+7ef6020f231c,ambito,personal,Joaco 6/12: es el club de diciembre,2026-12-06
+7ef6020f231c,en_analisis,1,Joaco 6/12: es el club de diciembre,2026-12-06
+7ef6020f231c,cuenta_destino,,Joaco 6/12: es el club de diciembre,2026-12-06
+7ef6020f231c,descripcion,Club diciembre (a la cuenta de Lu 3103120),Joaco 6/12: es el club de diciembre,2026-12-06
+7ef6020f231c,motivo_resuelto,transferencia_a_clasificar,Joaco 6/12: es el club de diciembre,2026-12-06
+592d926f97d1,categoria,Vivienda,"IMM bimestral: 2.284 en octubre, toca en diciembre",2026-12-06
+592d926f97d1,descripcion,IMM (bimestral) via Proyecto PAS,"IMM bimestral: 2.284 en octubre, toca en diciembre",2026-12-06
+592d926f97d1,motivo_resuelto,sin_categoria,"IMM bimestral: 2.284 en octubre, toca en diciembre",2026-12-06
+32be8f314f29,monto,103.05,"Anthropic se factura USD 103,05 en la Platinum (recargo 3%, como en noviembre)",2026-12-06
+32be8f314f29,monto_uyu,4156.01,"Anthropic se factura USD 103,05 en la Platinum (recargo 3%, como en noviembre)",2026-12-06
+32be8f314f29,motivo_resuelto,tc_estimado,"Anthropic se factura USD 103,05 en la Platinum (recargo 3%, como en noviembre)",2026-12-06
+daa1c45380ba,motivo_resuelto,formato_nuevo,la 5049 es la Itau Infinite (Joaco 6/12); mapeada en config/cuentas.csv y el aviso ya entra como pago del estado,2026-12-06
