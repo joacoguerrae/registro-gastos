@@ -708,3 +708,5 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a2314e9d7e38404,2026-12-01T11:12:40Z,ignorado,ignorado,,notificaciones@santander.com.uy | Tu tarjeta ha sido eliminada in Apple Pay.,,2026-12-06T21:16:41+00:00
 1a2389b49b8107f1,2026-12-02T21:13:41Z,ignorado,estado_cuenta_pendiente_f3,,envio@tuestadodecuenta.santander.com.uy | Estado de Cuenta Santander VISA,,2026-12-06T21:16:41+00:00
 1a2498c778565afa,2026-12-06T04:10:42Z,ignorado,ignorado,,info-mail@itau.com.uy | Tu Estado de Cuenta de Noviembre 2026 está disponible en Itaú/Link,,2026-12-06T21:16:41+00:00
+1a24d3dd70120c91,2026-12-06T21:23:47Z,aviso_tarjeta,ignorado,,"5049 USD 0 GOOGLE *TEMPORARY HOLD g.co/ (importe 0, sin cargo)",,2026-12-07T08:27:08+00:00
+1a24d41b0aa102d2,2026-12-06T21:28:00Z,aviso_tarjeta,ignorado,,"5049 USD 0 GOOGLE *TEMPORARY HOLD g.co/ (importe 0, sin cargo)",,2026-12-07T08:27:08+00:00
