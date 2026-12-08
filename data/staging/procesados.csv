@@ -710,3 +710,6 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a2498c778565afa,2026-12-06T04:10:42Z,ignorado,ignorado,,info-mail@itau.com.uy | Tu Estado de Cuenta de Noviembre 2026 está disponible en Itaú/Link,,2026-12-06T21:16:41+00:00
 1a24d3dd70120c91,2026-12-06T21:23:47Z,aviso_tarjeta,ignorado,,"5049 USD 0 GOOGLE *TEMPORARY HOLD g.co/ (importe 0, sin cargo)",,2026-12-07T08:27:08+00:00
 1a24d41b0aa102d2,2026-12-06T21:28:00Z,aviso_tarjeta,ignorado,,"5049 USD 0 GOOGLE *TEMPORARY HOLD g.co/ (importe 0, sin cargo)",,2026-12-07T08:27:08+00:00
+1a250a02c4ff8714,2026-12-07T13:10:04Z,transferencia_itau,insertado,1e738c31f08a,4411 USD 500.00 -> 70003134 Banco Bandes Uruguay S.A. -> Itaú USD/gasto/personal/(sin categoria),,2026-12-08T02:14:22+00:00
+1a250a4d82373f49,2026-12-07T13:15:10Z,pago_itau,insertado,1f17c93b819b,4411 USD 56.20 pago a SISTARBANC -> Itaú USD/gasto/personal/(sin categoria),,2026-12-08T02:14:22+00:00
+1a2526a8fce837d7,2026-12-07T21:30:44Z,transferencia_itau,insertado,e2b9c0432096,4405 UYU 4290.00 -> 4605037 Itau -> Itaú UYU/gasto/personal/(sin categoria),,2026-12-08T02:14:22+00:00
