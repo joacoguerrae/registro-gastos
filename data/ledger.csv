@@ -5479,6 +5479,15 @@ f899846df675,2026-12-06,2026-12,gasto,1005.00,UYU,1005.00,Santander Platinum,,Cr
 1e738c31f08a,2026-12-07,2026-12,gasto,500.00,USD,20165.00,Itaú USD,,,,cuenta 70003134 (Banco Bandes Uruguay S.A.),a cuenta 70003134 Banco Bandes Uruguay S.A.,personal,mail,pendiente,1,1a250a02c4ff8714
 1f17c93b819b,2026-12-07,2026-12,gasto,56.20,USD,2266.55,Itaú USD,,,,SISTARBANC,Pago a SISTARBANC,personal,mail,pendiente,1,1a250a4d82373f49
 e2b9c0432096,2026-12-07,2026-12,gasto,4290.00,UYU,4290.00,Itaú UYU,,,,cuenta 4605037 (Itau),a cuenta 4605037 Itau,personal,mail,pendiente,1,1a2526a8fce837d7
+1de716a29a28,2026-12-08,2026-12,gasto,1016.06,UYU,1016.06,Cuenta Casa,,Super,,MONTEVIDEO/PERNAS JORDAN VIS3,PERNAS JORDAN,casa,mail,confirmado,1,1a255c35bf5d28b9
+44a8debd6cd2,2026-12-08,2026-12,gasto,127.87,UYU,127.87,Cuenta Casa,,Servicios,,PROGRESO/FRUTERIA TORRES CAMILVIS3,PROGRESO/FRUTERIA TORRES CAMIL,casa,mail,confirmado,1,1a255c1b2fcbeee5
+8bf0f6f2781e,2026-12-08,2026-12,gasto,491.80,UYU,491.80,Cuenta Casa,,Auto,,MONTEVIDEO/MERPAGO*EONE VIS3,MERPAGO*EONE,casa,mail,confirmado,1,1a2556c6fe1a758e
+909211d8b921,2026-12-08,2026-12,gasto,4710.00,UYU,4710.00,Itaú Infinite,,,,BENSON THOMAS MONTE,BENSON THOMAS MONTE,personal,mail,pendiente,1,1a2575f3bc116983
+bd89ecb0296e,2026-12-08,2026-12,gasto,209.51,UYU,209.51,Cuenta Casa,,Super,,MONTEVIDEO/MACROMERCADO VIS3,MACROMERCADO,casa,mail,confirmado,1,1a257f1246009d94
+cf532a142585,2026-12-08,2026-12,gasto,43.51,UYU,43.51,Cuenta Casa,,Auto,,MONTEVIDEO/MERPAGO*EONE VIS3,MERPAGO*EONE,casa,mail,confirmado,1,1a2558867e43cc70
+e82472104063,2026-12-08,2026-12,gasto,1945.00,UYU,1945.00,Itaú UYU,,Comer afuera / Delivery,,Fefo Bentancur,a cuenta 7868291 Banco Itau,personal,mail,confirmado,1,1a255e841826a024
+f3ec71425f24,2026-12-08,2026-12,gasto,944.26,UYU,944.26,Cuenta Casa,,Auto,,MONTEVIDEO/ANCAP GARAGE AMERICANVIS3,ANCAP GARAGE AMERICAN,casa,mail,confirmado,1,1a2571cafe100aec
+f53c55456f28,2026-12-08,2026-12,gasto,796.72,UYU,796.72,Cuenta Casa,,Comer afuera / Delivery,,FKDMONTEVIDEO/EL TIMON *HANDY*0VIS3,EL TIMON *HANDY*0,casa,mail,confirmado,1,1a255bf6cddcc475
 f933f1ac3aa2,2026-12-08,2026-12,gasto,3794.00,UYU,3794.00,Santander Platinum,,Auto,,BANCO DE SEGURO,BANCO DE SEGURO,casa,mail,confirmado,1,1a25520ff4f80b0e
 173c3e27a00d,2026-12-09,2026-12,gasto,3433.33,UYU,3433.33,Itaú Infinite,,Salud,,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 2/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,confirmado,1,gasto-2026-12-09-3433.33-ortopedia-biohealth-cuota-2
 8e242553a9b3,2027-01-09,2027-01,gasto,3433.34,UYU,3433.34,Itaú Infinite,,Salud,,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 3/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,confirmado,1,gasto-2027-01-09-3433.34-ortopedia-biohealth-cuota-3

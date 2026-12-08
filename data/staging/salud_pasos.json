@@ -1,10 +1,9 @@
 {
   "actualizar_sheets": {
-    "detalle": "exit 1",
-    "fallos_seguidos": 1,
+    "fallos_seguidos": 0,
     "issue_abierto": false,
     "ultimo_fallo": "2026-12-08T10:59:40+00:00",
-    "ultimo_ok": "2026-12-08T02:14:41+00:00"
+    "ultimo_ok": "2026-12-08T23:37:24+00:00"
   },
   "backup_drive": {
     "fallos_seguidos": 0,
@@ -14,27 +13,27 @@
   "cierre_casa": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
-    "ultimo_ok": "2026-12-08T10:59:29+00:00"
+    "ultimo_ok": "2026-12-08T23:37:17+00:00"
   },
   "deploy_dashboard": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
-    "ultimo_ok": "2026-12-08T10:59:54+00:00"
+    "ultimo_ok": "2026-12-08T23:37:42+00:00"
   },
   "generar_dashboard_html": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
-    "ultimo_ok": "2026-12-08T10:59:30+00:00"
+    "ultimo_ok": "2026-12-08T23:37:17+00:00"
   },
   "leer_carga_manual": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
-    "ultimo_ok": "2026-12-08T10:59:29+00:00"
+    "ultimo_ok": "2026-12-08T23:37:16+00:00"
   },
   "sync_splitwise": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
     "ultimo_fallo": "2026-11-13T19:49:53+00:00",
-    "ultimo_ok": "2026-12-08T10:59:27+00:00"
+    "ultimo_ok": "2026-12-08T23:37:14+00:00"
   }
 }
