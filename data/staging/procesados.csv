@@ -723,3 +723,4 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a2575f3bc116983,2026-12-08T20:36:27Z,aviso_tarjeta,insertado,909211d8b921,5049 UYU 4710.00 BENSON THOMAS MONTE -> Itaú Infinite/personal/(sin categoria),5049||4710.00||BENSON THOMAS MONTE||2026-12-08T17:36:27,2026-12-08T23:37:14+00:00
 1a257f1246009d94,2026-12-08T23:15:47Z,aviso_tarjeta,insertado,bd89ecb0296e,8261 UYU 209.51 MONTEVIDEO/MACROMERCADO VIS3 -> Cuenta Casa/casa/Super,8261||209.51||MONTEVIDEO/MACROMERCADO VIS3||2026-12-08T20:15:47,2026-12-08T23:37:14+00:00
 1a255e841826a024,2026-12-08T13:46:53Z,transferencia_itau,insertado,e82472104063,4405 UYU 1945.00 -> 7868291 Banco Itau -> Itaú UYU/gasto/personal/Comer afuera / Delivery,,2026-12-08T23:37:14+00:00
+1a258093b80d27a3,2026-12-08T23:42:06Z,transferencia,insertado,69ebfa4d994c,Aviso de Transferencia Instantánea en Uruguay   | Yova 'lu y joaco' UYU 1700.00 2026-12-08 -> gasto/casa/Casa & hogar,,2026-12-09T11:36:29+00:00
