@@ -1679,3 +1679,21 @@ ca3bac6e4171,motivo_resuelto,sin_categoria,"Joaco 6/12: Wiki Musculos, Salud",20
 daa1c45380ba,motivo_resuelto,formato_nuevo,la 5049 es la Itau Infinite (Joaco 6/12); mapeada en config/cuentas.csv y el aviso ya entra como pago del estado,2026-12-06
 f5cd085ae372,ambito,personal,Joaco 6/12: la Platinum pasa a ser de la casa desde el 28/11; esta suscripcion es personal: la paga la casa y cuenta como retiro de Joaco,2026-12-06
 32be8f314f29,ambito,personal,Joaco 6/12: la Platinum pasa a ser de la casa desde el 28/11; esta suscripcion es personal: la paga la casa y cuenta como retiro de Joaco,2026-12-06
+1e738c31f08a,tipo,transferencia,Joaco 10/12: es inversion,2026-12-10
+1e738c31f08a,cuenta_destino,Interactive Brokers,Joaco 10/12: es inversion,2026-12-10
+1e738c31f08a,ambito,interno,Joaco 10/12: es inversion,2026-12-10
+1e738c31f08a,en_analisis,0,Joaco 10/12: es inversion,2026-12-10
+1e738c31f08a,descripcion,Inversion: USD 500 via cuenta Bandes 70003134,Joaco 10/12: es inversion,2026-12-10
+1e738c31f08a,motivo_resuelto,transferencia_a_clasificar,Joaco 10/12: es inversion,2026-12-10
+1e738c31f08a,motivo_resuelto,tc_estimado,"inversion, fuera del analisis de gasto",2026-12-10
+1f17c93b819b,categoria,Compras personales,"Joaco 10/12: compras personales, el 15% es gasto de Lu y esta en Splitwise",2026-12-10
+1f17c93b819b,descripcion,"Compras personales via SISTARBANC (USD 56,20; 15% de Lu por Splitwise)","Joaco 10/12: compras personales, el 15% es gasto de Lu y esta en Splitwise",2026-12-10
+1f17c93b819b,motivo_resuelto,sin_categoria,"Joaco 10/12: compras personales, el 15% es gasto de Lu y esta en Splitwise",2026-12-10
+1f17c93b819b,motivo_resuelto,tc_estimado,"debito en USD de Itau USD, el tc solo afecta el analisis",2026-12-10
+1f17c93b819b,monto,47.77,split: tu parte 47.77 + Deudas 8.43 = 56.20 USD,2026-12-10
+1f17c93b819b,monto_uyu,1926.57,split: 1926.57 de 2266.55 UYU,2026-12-10
+1f17c93b819b,motivo_resuelto,split_a_cargar,split: tu parte 47.77 + Deudas 8.43 = 56.20 USD,2026-12-10
+e2b9c0432096,categoria,Regalos,Joaco 10/12: regalo,2026-12-10
+e2b9c0432096,motivo_resuelto,transferencia_a_clasificar,Joaco 10/12: regalo,2026-12-10
+909211d8b921,categoria,Compras personales,"Joaco 10/12: ropa, compras personales",2026-12-10
+909211d8b921,motivo_resuelto,sin_categoria,"Joaco 10/12: ropa, compras personales",2026-12-10

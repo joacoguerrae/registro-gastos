@@ -321,9 +321,9 @@ fdb352ffb77e,ingreso_a_clasificar,Santander UYU 2026-11-09 200.00 UYU: CREDITO O
 a676c6a665cd,sin_categoria,"Santander USD COMPRA CON TARJETA DEBITO MERPAGO.MELI, MONTEVIDEO TARJ: ### (del extracto, sin aviso por mail)",2026-12-01,1
 6322b2d9d9d0,ingreso_a_clasificar,Santander USD 2026-11-09 0.05 USD: ABONO POR TRASPASO CTA.COMBINADA TRASPASO CON LA CUENTA N. 0 -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
 a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-06,
-1e738c31f08a,transferencia_a_clasificar,"a 'cuenta 70003134 (Banco Bandes Uruguay S.A.)', concepto '', USD 500.00: sin categoria",2026-12-08,
-1e738c31f08a,tc_estimado,USD 500.00 x tc 40.33 = 20165.00 UYU (corrige Fase 3),2026-12-08,
-1f17c93b819b,sin_categoria,"pago Itau a 'SISTARBANC' USD 56.20: que factura es? (si es el pago de una tarjeta, va como transferencia)",2026-12-08,
-1f17c93b819b,tc_estimado,USD 56.20 x tc 40.33 = 2266.55 UYU (corrige Fase 3),2026-12-08,
-e2b9c0432096,transferencia_a_clasificar,"a 'cuenta 4605037 (Itau)', concepto '', UYU 4290.00: sin categoria",2026-12-08,
-909211d8b921,sin_categoria,establecimiento 'BENSON THOMAS MONTE' sin regla,2026-12-08,
+1e738c31f08a,transferencia_a_clasificar,"a 'cuenta 70003134 (Banco Bandes Uruguay S.A.)', concepto '', USD 500.00: sin categoria",2026-12-08,1
+1e738c31f08a,tc_estimado,USD 500.00 x tc 40.33 = 20165.00 UYU (corrige Fase 3),2026-12-08,1
+1f17c93b819b,sin_categoria,"pago Itau a 'SISTARBANC' USD 56.20: que factura es? (si es el pago de una tarjeta, va como transferencia)",2026-12-08,1
+1f17c93b819b,tc_estimado,USD 56.20 x tc 40.33 = 2266.55 UYU (corrige Fase 3),2026-12-08,1
+e2b9c0432096,transferencia_a_clasificar,"a 'cuenta 4605037 (Itau)', concepto '', UYU 4290.00: sin categoria",2026-12-08,1
+909211d8b921,sin_categoria,establecimiento 'BENSON THOMAS MONTE' sin regla,2026-12-08,1

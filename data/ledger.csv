@@ -5476,14 +5476,15 @@ fe34e4e9d700,2026-12-04,2026-12,gasto,21068.00,UYU,21068.00,Cuenta Casa,,Viviend
 32be8f314f29,2026-12-05,2026-12,gasto,103.05,USD,4156.01,Santander Platinum,,Suscripciones,,ANTHROPIC,ANTHROPIC,personal,mail,confirmado,1,1a247db5d9d8666b
 cb63777a3ea2,2026-12-05,2026-12,gasto,272.46,UYU,272.46,Itaú UYU,,Super,,TIENDA INGLESA VIS3,TIENDA INGLESA,personal,mail,confirmado,1,1a246db91e8be297
 f899846df675,2026-12-06,2026-12,gasto,1005.00,UYU,1005.00,Santander Platinum,,Croqueta,,SUCAN 26 DE MAR,SUCAN 26 DE MAR,casa,mail,confirmado,1,1a24c16efba902a7
-1e738c31f08a,2026-12-07,2026-12,gasto,500.00,USD,20165.00,Itaú USD,,,,cuenta 70003134 (Banco Bandes Uruguay S.A.),a cuenta 70003134 Banco Bandes Uruguay S.A.,personal,mail,pendiente,1,1a250a02c4ff8714
-1f17c93b819b,2026-12-07,2026-12,gasto,56.20,USD,2266.55,Itaú USD,,,,SISTARBANC,Pago a SISTARBANC,personal,mail,pendiente,1,1a250a4d82373f49
-e2b9c0432096,2026-12-07,2026-12,gasto,4290.00,UYU,4290.00,Itaú UYU,,,,cuenta 4605037 (Itau),a cuenta 4605037 Itau,personal,mail,pendiente,1,1a2526a8fce837d7
+1e738c31f08a,2026-12-07,2026-12,transferencia,500.00,USD,20165.00,Itaú USD,Interactive Brokers,,,cuenta 70003134 (Banco Bandes Uruguay S.A.),Inversion: USD 500 via cuenta Bandes 70003134,interno,mail,confirmado,0,1a250a02c4ff8714
+1f17c93b819b,2026-12-07,2026-12,gasto,47.77,USD,1926.57,Itaú USD,,Compras personales,,SISTARBANC,"Compras personales via SISTARBANC (USD 56,20; 15% de Lu por Splitwise)",personal,mail,confirmado,1,1a250a4d82373f49
+b1cacbbebc28,2026-12-07,2026-12,transferencia,8.43,USD,339.98,Itaú USD,Deudas,,,,SISTARBANC 07/12: parte ajena -> Deudas,interno,manual,confirmado,0,1f17c93b819b-split
+e2b9c0432096,2026-12-07,2026-12,gasto,4290.00,UYU,4290.00,Itaú UYU,,Regalos,,cuenta 4605037 (Itau),a cuenta 4605037 Itau,personal,mail,confirmado,1,1a2526a8fce837d7
 1de716a29a28,2026-12-08,2026-12,gasto,1016.06,UYU,1016.06,Cuenta Casa,,Super,,MONTEVIDEO/PERNAS JORDAN VIS3,PERNAS JORDAN,casa,mail,confirmado,1,1a255c35bf5d28b9
 44a8debd6cd2,2026-12-08,2026-12,gasto,127.87,UYU,127.87,Cuenta Casa,,Servicios,,PROGRESO/FRUTERIA TORRES CAMILVIS3,PROGRESO/FRUTERIA TORRES CAMIL,casa,mail,confirmado,1,1a255c1b2fcbeee5
 69ebfa4d994c,2026-12-08,2026-12,gasto,1700.00,UYU,1700.00,Cuenta Casa,,Casa & hogar,,Yova,lu y joaco,casa,mail,confirmado,1,1a258093b80d27a3
 8bf0f6f2781e,2026-12-08,2026-12,gasto,491.80,UYU,491.80,Cuenta Casa,,Auto,,MONTEVIDEO/MERPAGO*EONE VIS3,MERPAGO*EONE,casa,mail,confirmado,1,1a2556c6fe1a758e
-909211d8b921,2026-12-08,2026-12,gasto,4710.00,UYU,4710.00,Itaú Infinite,,,,BENSON THOMAS MONTE,BENSON THOMAS MONTE,personal,mail,pendiente,1,1a2575f3bc116983
+909211d8b921,2026-12-08,2026-12,gasto,4710.00,UYU,4710.00,Itaú Infinite,,Compras personales,,BENSON THOMAS MONTE,BENSON THOMAS MONTE,personal,mail,confirmado,1,1a2575f3bc116983
 bd89ecb0296e,2026-12-08,2026-12,gasto,209.51,UYU,209.51,Cuenta Casa,,Super,,MONTEVIDEO/MACROMERCADO VIS3,MACROMERCADO,casa,mail,confirmado,1,1a257f1246009d94
 cf532a142585,2026-12-08,2026-12,gasto,43.51,UYU,43.51,Cuenta Casa,,Auto,,MONTEVIDEO/MERPAGO*EONE VIS3,MERPAGO*EONE,casa,mail,confirmado,1,1a2558867e43cc70
 e82472104063,2026-12-08,2026-12,gasto,1945.00,UYU,1945.00,Itaú UYU,,Comer afuera / Delivery,,Fefo Bentancur,a cuenta 7868291 Banco Itau,personal,mail,confirmado,1,1a255e841826a024
