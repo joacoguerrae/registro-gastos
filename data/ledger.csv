@@ -5499,4 +5499,11 @@ ff5d30460066,2026-12-09,2026-12,gasto,531.15,UYU,531.15,Cuenta Casa,,Croqueta,,M
 ba306373416c,2026-12-10,2026-12,gasto,1465.57,UYU,1465.57,Cuenta Casa,,,,MONTEVIDEO/MERPAGO*ENIGMAGAMES VIS3,MERPAGO*ENIGMAGAMES,casa,mail,pendiente,1,1a261fcd1161b22a
 d755a94d5b68,2026-12-10,2026-12,gasto,64.82,USD,2614.19,Cuenta Casa,,,,9829089080/PALACIO DE LA MUSICA VIS3,PALACIO DE LA MUSICA,casa,mail,pendiente,1,1a260ada7a74fdcf
 e21c88fdfc90,2026-12-10,2026-12,gasto,304.97,UYU,304.97,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a2627450dbc5b70
+4cb16763854b,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 5e382a8855d5),casa,mail,confirmado,1,1a26406b790ea0d4
+59e13648bc2e,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,UBER,UBER,casa,mail,confirmado,1,1a264058541e9f3b
+5e382a8855d5,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a26406569854dba
+68b7c50f3c1b,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,pendiente,1,1a264083313d4b75
+7afb8edd8768,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 5e382a8855d5),casa,mail,confirmado,1,1a264080c2f912e3
+aef450f9b17e,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,UBER,Reintegro UBER (revierte 59e13648bc2e),casa,mail,confirmado,1,1a2640685aea127b
+e1376ad17b09,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,pendiente,1,1a264076f72047f9
 8e242553a9b3,2027-01-09,2027-01,gasto,3433.34,UYU,3433.34,Itaú Infinite,,Salud,,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 3/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,confirmado,1,gasto-2027-01-09-3433.34-ortopedia-biohealth-cuota-3
