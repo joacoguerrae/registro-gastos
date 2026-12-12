@@ -5501,6 +5501,7 @@ d755a94d5b68,2026-12-10,2026-12,gasto,64.82,USD,2614.19,Cuenta Casa,,,,982908908
 e21c88fdfc90,2026-12-10,2026-12,gasto,304.97,UYU,304.97,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a2627450dbc5b70
 4cb16763854b,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 5e382a8855d5),casa,mail,confirmado,1,1a26406b790ea0d4
 59e13648bc2e,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,UBER,UBER,casa,mail,confirmado,1,1a264058541e9f3b
+5b5bc5e36f82,2026-12-11,2026-12,transferencia,2049.46,USD,82654.72,Itaú UYU,Itaú USD,,,cuenta 4174411,Transferencia a Itaú USD,interno,mail,pendiente,0,1a2661f66b7861d0
 5e382a8855d5,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a26406569854dba
 68b7c50f3c1b,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,pendiente,1,1a264083313d4b75
 7afb8edd8768,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 5e382a8855d5),casa,mail,confirmado,1,1a264080c2f912e3

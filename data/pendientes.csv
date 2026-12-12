@@ -332,3 +332,4 @@ d755a94d5b68,sin_categoria,establecimiento '9829089080/PALACIO DE LA MUSICA VIS3
 ba306373416c,sin_categoria,establecimiento 'MONTEVIDEO/MERPAGO*ENIGMAGAMES VIS3' sin regla,2026-12-11,
 e1376ad17b09,posible_duplicado,"mismo (tarjeta,monto,establecimiento) que mail 1a26406569854dba a las 2026-12-11 04:34:18",2026-12-11,
 68b7c50f3c1b,posible_duplicado,"mismo (tarjeta,monto,establecimiento) que mail 1a26406569854dba a las 2026-12-11 04:34:18",2026-12-11,
+5b5bc5e36f82,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 2049.46: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-12,
