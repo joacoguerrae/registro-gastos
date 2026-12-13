@@ -745,3 +745,4 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a2673408fe50ef0,2026-12-11T22:23:12Z,ignorado,ignorado,,comunicaciones@itau.com.uy | Aviso de consumo rechazado con tarjeta de crédito,,2026-12-12T05:56:59+00:00
 1a26734884c4a15b,2026-12-11T22:23:45Z,ignorado,ignorado,,comunicaciones@itau.com.uy | Aviso de consumo rechazado con tarjeta de crédito,,2026-12-12T05:56:59+00:00
 1a26a98f2dded99d,2026-12-12T14:12:15Z,aviso_tarjeta,insertado,9a8b4e9a3cdc,8261 UYU 1328.85 PUNTA DEL EST/FARMASHOP 121 VISA VIS3 -> Cuenta Casa/casa/Salud,8261||1328.85||PUNTA DEL EST/FARMASHOP 121 VISA VIS3||2026-12-12T11:12:12,2026-12-12T14:53:33+00:00
+1a26b07341e16075,2026-12-12T16:12:43Z,aviso_tarjeta,formato_nuevo,e5d4df0e0db7,comunicaciones@itau.com.uy | 'Aviso de consumo aprobado con tarjeta de débito' -> ValueError: aviso Itau: layout desconocido (ni credito ni debito),,2026-12-13T04:37:28+00:00
