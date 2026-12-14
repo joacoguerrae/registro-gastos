@@ -336,3 +336,5 @@ e1376ad17b09,posible_duplicado,"mismo (tarjeta,monto,establecimiento) que mail 1
 e5d4df0e0db7,formato_nuevo,comunicaciones@itau.com.uy | 'Aviso de consumo aprobado con tarjeta de débito' -> ValueError: aviso Itau: layout desconocido (ni credito ni debito),2026-12-13,
 d56855263524,tc_estimado,USD 223.30 x tc 40.33 = 9005.69 UYU (corrige Fase 3),2026-12-14,
 d56855263524,sin_categoria,establecimiento 'ALTO PINO' sin regla,2026-12-14,
+231e6b80a184,sin_categoria,establecimiento 'INTERNET/Proyecto PAS' sin regla,2026-12-14,
+b84f7c237bac,sin_categoria,establecimiento 'INTERNET/Proyecto PAS' sin regla,2026-12-14,
