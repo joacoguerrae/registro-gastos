@@ -5496,25 +5496,26 @@ f933f1ac3aa2,2026-12-08,2026-12,gasto,3794.00,UYU,3794.00,Santander Platinum,,Au
 ba2429b6fb1f,2026-12-09,2026-12,gasto,188.51,UYU,188.51,Cuenta Casa,,Super,,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,confirmado,1,1a25cf78fa7bec29
 d73f090f6b03,2026-12-09,2026-12,gasto,590.00,UYU,590.00,Itaú UYU,,Compras personales,,Lucho Royal Barber,a cuenta 8155077 OCA Blue,personal,mail,confirmado,1,1a25c51d8b9c63c4
 ff5d30460066,2026-12-09,2026-12,gasto,531.15,UYU,531.15,Cuenta Casa,,Croqueta,,MONTEVIDEO/POROTINO PETSHOP VIS3,POROTINO PETSHOP,casa,mail,confirmado,1,1a25c56cfa8f4915
-ba306373416c,2026-12-10,2026-12,gasto,1465.57,UYU,1465.57,Cuenta Casa,,,,MONTEVIDEO/MERPAGO*ENIGMAGAMES VIS3,MERPAGO*ENIGMAGAMES,casa,mail,pendiente,1,1a261fcd1161b22a
-d755a94d5b68,2026-12-10,2026-12,gasto,64.82,USD,2614.19,Cuenta Casa,,,,9829089080/PALACIO DE LA MUSICA VIS3,PALACIO DE LA MUSICA,casa,mail,pendiente,1,1a260ada7a74fdcf
+ba306373416c,2026-12-10,2026-12,gasto,1465.57,UYU,1465.57,Cuenta Casa,,Regalos,,MONTEVIDEO/MERPAGO*ENIGMAGAMES VIS3,MERPAGO*ENIGMAGAMES,casa,mail,confirmado,1,1a261fcd1161b22a
+d755a94d5b68,2026-12-10,2026-12,gasto,64.82,USD,2614.19,Cuenta Casa,,Regalos,,9829089080/PALACIO DE LA MUSICA VIS3,PALACIO DE LA MUSICA,casa,mail,confirmado,1,1a260ada7a74fdcf
 e21c88fdfc90,2026-12-10,2026-12,gasto,304.97,UYU,304.97,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a2627450dbc5b70
 4cb16763854b,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 5e382a8855d5),casa,mail,confirmado,1,1a26406b790ea0d4
 59e13648bc2e,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,UBER,UBER,casa,mail,confirmado,1,1a264058541e9f3b
 5b5bc5e36f82,2026-12-11,2026-12,transferencia,2049.46,USD,82654.72,Itaú UYU,Itaú USD,,,cuenta 4174411,Transferencia a Itaú USD,interno,mail,pendiente,0,1a2661f66b7861d0
 5e382a8855d5,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a26406569854dba
-68b7c50f3c1b,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,pendiente,1,1a264083313d4b75
+68b7c50f3c1b,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a264083313d4b75
 7afb8edd8768,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 5e382a8855d5),casa,mail,confirmado,1,1a264080c2f912e3
 aef450f9b17e,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,UBER,Reintegro UBER (revierte 59e13648bc2e),casa,mail,confirmado,1,1a2640685aea127b
-e1376ad17b09,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,pendiente,1,1a264076f72047f9
+e1376ad17b09,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a264076f72047f9
+879f1154fda0,2026-12-12,2026-12,gasto,3500.00,UYU,3500.00,Itaú UYU,,Comer afuera / Delivery,,RETIRO CAJERO,"Retiro de cajero (debito Itau 6136) para salir a comer, gasto de la casa",casa,manual,confirmado,1,gasto-2026-12-12-3500.00-retiro-de-cajero-debito-itau
 9a8b4e9a3cdc,2026-12-12,2026-12,gasto,1328.85,UYU,1328.85,Cuenta Casa,,Salud,,PUNTA DEL EST/FARMASHOP 121 VISA VIS3,PUNTA DEL EST/FARMASHOP 121 VISA,casa,mail,confirmado,1,1a26a98f2dded99d
 2413e7aeb006,2026-12-13,2026-12,gasto,491.80,UYU,491.80,Cuenta Casa,,Auto,,MONTEVIDEO/MERPAGO*EONE VIS3,MERPAGO*EONE,casa,mail,confirmado,1,1a2713abbd79d0e0
-d56855263524,2026-12-13,2026-12,gasto,223.30,USD,9005.69,Santander Platinum,,,,ALTO PINO,ALTO PINO,casa,mail,pendiente,1,1a2706bdd9cccde6
+d56855263524,2026-12-13,2026-12,gasto,223.30,USD,9005.69,Santander Platinum,,Viajes,,ALTO PINO,ALTO PINO,casa,mail,confirmado,1,1a2706bdd9cccde6
 d6a6c03957d0,2026-12-13,2026-12,gasto,343.28,UYU,343.28,Santander Platinum,,Comer afuera / Delivery,,DLOPEDIDOSYA P,DLOPEDIDOSYA P,casa,mail,confirmado,1,1a26f68dca999aa7
-231e6b80a184,2026-12-14,2026-12,gasto,2967.79,UYU,2967.79,Cuenta Casa,,,,INTERNET/Proyecto PAS,Proyecto PAS,casa,mail,pendiente,1,1a2744923ed8b675
+231e6b80a184,2026-12-14,2026-12,gasto,2967.79,UYU,2967.79,Cuenta Casa,,Servicios,,INTERNET/Proyecto PAS,UTE casa (Proyecto PAS),casa,mail,confirmado,1,1a2744923ed8b675
 a7ffa75a9e94,2026-12-14,2026-12,gasto,176.07,UYU,176.07,Itaú UYU,,Super,,TATA 419 VISA CRED VIS3,TATA 419 VISA CRED,personal,mail,confirmado,1,1a276d7f06c27329
-b84f7c237bac,2026-12-14,2026-12,gasto,2102.95,UYU,2102.95,Cuenta Casa,,,,INTERNET/Proyecto PAS,Proyecto PAS,casa,mail,pendiente,1,1a27449719f6e083
-00b0a4b76516,2026-12-15,2026-12,gasto,1.00,USD,40.33,Santander Platinum,,,,AIRBNB,AIRBNB,casa,mail,pendiente,1,1a279c3c292ba55e
-288fb85760ac,2026-12-15,2026-12,gasto,-1.00,USD,-40.33,Santander Platinum,,,,AIRBNB,Reintegro AIRBNB (revierte 00b0a4b76516),casa,mail,pendiente,1,1a279c3da84c90cb
-4906dcee960c,2026-12-15,2026-12,gasto,1163.03,UYU,1163.03,Itaú UYU,,,,MERPAGO*ATRIX VIS3,MERPAGO*ATRIX,personal,mail,pendiente,1,1a27a9f8f99090c8
+b84f7c237bac,2026-12-14,2026-12,gasto,2102.95,UYU,2102.95,Cuenta Casa,,Servicios,,INTERNET/Proyecto PAS,ANTEL (Proyecto PAS),casa,mail,confirmado,1,1a27449719f6e083
+00b0a4b76516,2026-12-15,2026-12,gasto,1.00,USD,40.33,Santander Platinum,,Viajes,,AIRBNB,AIRBNB,casa,mail,confirmado,1,1a279c3c292ba55e
+288fb85760ac,2026-12-15,2026-12,gasto,-1.00,USD,-40.33,Santander Platinum,,Viajes,,AIRBNB,Reintegro AIRBNB (revierte 00b0a4b76516),casa,mail,confirmado,1,1a279c3da84c90cb
+4906dcee960c,2026-12-15,2026-12,gasto,1163.03,UYU,1163.03,Itaú UYU,,Regalos,,MERPAGO*ATRIX VIS3,MERPAGO*ATRIX,personal,mail,confirmado,1,1a27a9f8f99090c8
 8e242553a9b3,2027-01-09,2027-01,gasto,3433.34,UYU,3433.34,Itaú Infinite,,Salud,,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 3/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,confirmado,1,gasto-2027-01-09-3433.34-ortopedia-biohealth-cuota-3

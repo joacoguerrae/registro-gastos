@@ -1697,3 +1697,28 @@ e2b9c0432096,categoria,Regalos,Joaco 10/12: regalo,2026-12-10
 e2b9c0432096,motivo_resuelto,transferencia_a_clasificar,Joaco 10/12: regalo,2026-12-10
 909211d8b921,categoria,Compras personales,"Joaco 10/12: ropa, compras personales",2026-12-10
 909211d8b921,motivo_resuelto,sin_categoria,"Joaco 10/12: ropa, compras personales",2026-12-10
+e1376ad17b09,motivo_resuelto,posible_duplicado,"Uber 11/12: 4 cargos de 387,98 y 3 reintegros = 1 viaje neto; no es duplicado. Uber de la casa (Joaco 15/12)",2026-12-15
+68b7c50f3c1b,motivo_resuelto,posible_duplicado,"Uber 11/12: 4 cargos de 387,98 y 3 reintegros = 1 viaje neto; no es duplicado. Uber de la casa (Joaco 15/12)",2026-12-15
+d56855263524,categoria,Viajes,"Joaco 15/12: Alto Pino, viaje de la casa",2026-12-15
+d56855263524,motivo_resuelto,sin_categoria,"Joaco 15/12: Alto Pino, viaje de la casa",2026-12-15
+d56855263524,motivo_resuelto,tc_estimado,el estado de la Platinum trae el importe final con recargo,2026-12-15
+00b0a4b76516,categoria,Viajes,"verificacion de Airbnb USD 1, se revierte con 288fb85760ac",2026-12-15
+00b0a4b76516,motivo_resuelto,sin_categoria,"verificacion de Airbnb USD 1, se revierte con 288fb85760ac",2026-12-15
+00b0a4b76516,motivo_resuelto,tc_estimado,neteado por el reintegro 288fb85760ac,2026-12-15
+288fb85760ac,categoria,Viajes,reintegro de la verificacion de Airbnb 00b0a4b76516,2026-12-15
+288fb85760ac,motivo_resuelto,sin_categoria,reintegro de la verificacion de Airbnb 00b0a4b76516,2026-12-15
+288fb85760ac,motivo_resuelto,tc_estimado,neteado con el cargo 00b0a4b76516,2026-12-15
+d755a94d5b68,categoria,Regalos,"Joaco 15/12: Palacio de la Musica, regalo",2026-12-15
+d755a94d5b68,motivo_resuelto,sin_categoria,"Joaco 15/12: Palacio de la Musica, regalo",2026-12-15
+d755a94d5b68,motivo_resuelto,tc_estimado,debito en USD de la Cuenta Casa: el extracto trae los pesos reales,2026-12-15
+ba306373416c,categoria,Regalos,"Joaco 15/12: Enigma Games, regalo",2026-12-15
+ba306373416c,motivo_resuelto,sin_categoria,"Joaco 15/12: Enigma Games, regalo",2026-12-15
+231e6b80a184,categoria,Servicios,"UTE de la casa via Proyecto PAS (nov 3.314,89)",2026-12-15
+231e6b80a184,descripcion,UTE casa (Proyecto PAS),"UTE de la casa via Proyecto PAS (nov 3.314,89)",2026-12-15
+231e6b80a184,motivo_resuelto,sin_categoria,"UTE de la casa via Proyecto PAS (nov 3.314,89)",2026-12-15
+b84f7c237bac,categoria,Servicios,"ANTEL via Proyecto PAS, mismo importe de siempre (2.102,95)",2026-12-15
+b84f7c237bac,descripcion,ANTEL (Proyecto PAS),"ANTEL via Proyecto PAS, mismo importe de siempre (2.102,95)",2026-12-15
+b84f7c237bac,motivo_resuelto,sin_categoria,"ANTEL via Proyecto PAS, mismo importe de siempre (2.102,95)",2026-12-15
+4906dcee960c,categoria,Regalos,"Joaco 15/12: Atrix, regalo",2026-12-15
+4906dcee960c,motivo_resuelto,sin_categoria,"Joaco 15/12: Atrix, regalo",2026-12-15
+e5d4df0e0db7,motivo_resuelto,formato_nuevo,Joaco 15/12: retiro de cajero de 3.500 (aviso sin parser); cargado a mano como gasto de la casa,2026-12-15
