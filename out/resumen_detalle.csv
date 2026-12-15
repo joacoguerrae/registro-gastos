@@ -3984,4 +3984,7 @@ d6a6c03957d0,2026-12,2026-12-13,Comer afuera / Delivery,Santander Platinum,DLOPE
 231e6b80a184,2026-12,2026-12-14,(sin categoria),Cuenta Casa,INTERNET/Proyecto PAS,Proyecto PAS,casa,mail,UYU,2967.79,2967.79,0.5761,1709.61
 a7ffa75a9e94,2026-12,2026-12-14,Super,Itaú UYU,TATA 419 VISA CRED VIS3,TATA 419 VISA CRED,personal,mail,UYU,176.07,176.07,1.0000,176.07
 b84f7c237bac,2026-12,2026-12-14,(sin categoria),Cuenta Casa,INTERNET/Proyecto PAS,Proyecto PAS,casa,mail,UYU,2102.95,2102.95,0.5761,1211.41
+00b0a4b76516,2026-12,2026-12-15,(sin categoria),Santander Platinum,AIRBNB,AIRBNB,casa,mail,USD,1.00,40.33,0.5761,23.23
+288fb85760ac,2026-12,2026-12-15,(sin categoria),Santander Platinum,AIRBNB,Reintegro AIRBNB (revierte 00b0a4b76516),casa,mail,USD,-1.00,-40.33,0.5761,-23.23
+4906dcee960c,2026-12,2026-12-15,(sin categoria),Itaú UYU,MERPAGO*ATRIX VIS3,MERPAGO*ATRIX,personal,mail,UYU,1163.03,1163.03,1.0000,1163.03
 8e242553a9b3,2027-01,2027-01-09,Salud,Itaú Infinite,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 3/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,UYU,3433.34,3433.34,1.0000,3433.34

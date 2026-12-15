@@ -338,3 +338,8 @@ d56855263524,tc_estimado,USD 223.30 x tc 40.33 = 9005.69 UYU (corrige Fase 3),20
 d56855263524,sin_categoria,establecimiento 'ALTO PINO' sin regla,2026-12-14,
 231e6b80a184,sin_categoria,establecimiento 'INTERNET/Proyecto PAS' sin regla,2026-12-14,
 b84f7c237bac,sin_categoria,establecimiento 'INTERNET/Proyecto PAS' sin regla,2026-12-14,
+00b0a4b76516,tc_estimado,USD 1.00 x tc 40.33 = 40.33 UYU (corrige Fase 3),2026-12-15,
+00b0a4b76516,sin_categoria,establecimiento 'AIRBNB' sin regla,2026-12-15,
+4906dcee960c,sin_categoria,establecimiento 'MERPAGO*ATRIX VIS3' sin regla,2026-12-15,
+288fb85760ac,tc_estimado,reintegro USD 1.00 x tc 40.33 (corrige Fase 3),2026-12-15,
+288fb85760ac,sin_categoria,reintegro 'AIRBNB' sin regla ni cargo original,2026-12-15,
