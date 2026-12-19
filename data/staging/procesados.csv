@@ -761,3 +761,4 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a284625685ef7f6,2026-12-17T14:22:43Z,aviso_tarjeta,insertado,cf472e557fff,8261 UYU 491.80 MONTEVIDEO/POROTINO PETSHOP VIS3 -> Cuenta Casa/casa/Croqueta,8261||491.80||MONTEVIDEO/POROTINO PETSHOP VIS3||2026-12-17T11:22:43,2026-12-17T17:57:20+00:00
 1a284e5031b47fa6,2026-12-17T16:45:30Z,aviso_tarjeta,insertado,4817e5ec86a2,6136 UYU 173.11 DISCO NÊ 22 VIS3 -> Itaú UYU/personal/Super,6136||173.11||DISCO NÊ 22 VIS3||2026-12-17T13:45:30,2026-12-17T17:57:20+00:00
 1a28a102a95ec97d,2026-12-18T16:50:44Z,ignorado,ignorado,,comunicaciones@itau.com.uy | Descubrí cuánto ahorraste con Itaú en 2026,,2026-12-18T17:45:07+00:00
+1a28b7e4933fb525,2026-12-18T23:30:38Z,transferencia_itau,insertado,b9ce6fefe016,4405 UYU 564.00 -> 3103120 Banco Itaú de Uruguay -> Itaú UYU/transferencia/interno/(sin categoria),,2026-12-19T05:23:39+00:00
