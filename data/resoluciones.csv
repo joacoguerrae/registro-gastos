@@ -1722,3 +1722,11 @@ b84f7c237bac,motivo_resuelto,sin_categoria,"ANTEL via Proyecto PAS, mismo import
 4906dcee960c,categoria,Regalos,"Joaco 15/12: Atrix, regalo",2026-12-15
 4906dcee960c,motivo_resuelto,sin_categoria,"Joaco 15/12: Atrix, regalo",2026-12-15
 e5d4df0e0db7,motivo_resuelto,formato_nuevo,Joaco 15/12: retiro de cajero de 3.500 (aviso sin parser); cargado a mano como gasto de la casa,2026-12-15
+8adef086fbad,ambito,casa,Joaco 19/12: gasto de super de la casa pagado con su tarjeta,2026-12-19
+b9ce6fefe016,tipo,gasto,Joaco 19/12: regalo,2026-12-19
+b9ce6fefe016,categoria,Regalos,Joaco 19/12: regalo,2026-12-19
+b9ce6fefe016,ambito,personal,Joaco 19/12: regalo,2026-12-19
+b9ce6fefe016,en_analisis,1,Joaco 19/12: regalo,2026-12-19
+b9ce6fefe016,cuenta_destino,,Joaco 19/12: regalo,2026-12-19
+b9ce6fefe016,descripcion,Regalo (a la cuenta de Lu 3103120),Joaco 19/12: regalo,2026-12-19
+b9ce6fefe016,motivo_resuelto,transferencia_a_clasificar,Joaco 19/12: regalo,2026-12-19
