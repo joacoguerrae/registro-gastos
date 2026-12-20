@@ -344,3 +344,6 @@ b84f7c237bac,sin_categoria,establecimiento 'INTERNET/Proyecto PAS' sin regla,202
 288fb85760ac,tc_estimado,reintegro USD 1.00 x tc 40.33 (corrige Fase 3),2026-12-15,1
 288fb85760ac,sin_categoria,reintegro 'AIRBNB' sin regla ni cargo original,2026-12-15,1
 b9ce6fefe016,transferencia_a_clasificar,"a 'Lu pesos', concepto '', UYU 564.00",2026-12-19,1
+73577a00bf07,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 150.00: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-20,
+73577a00bf07,transferencia_a_clasificar,"a 'cuenta 1941044 (Itau)', concepto '', USD 150.00: sin categoria",2026-12-20,
+73577a00bf07,tc_estimado,USD 150.00 x tc 40.33 = 6049.50 UYU (corrige Fase 3),2026-12-20,
