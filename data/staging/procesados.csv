@@ -768,3 +768,8 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a29447fe3cd759c,2026-12-20T16:27:54Z,transferencia,insertado,cfb6e965b3e3,Aviso de Transferencia Instantánea en Uruguay   | Brota Viandas 'joaquin guerra' UYU 5900.00 2026-12-20 -> gasto/casa/Comer afuera / Delivery,,2026-12-20T17:22:35+00:00
 1a293fd355dd3e1b,2026-12-20T15:06:14Z,transferencia_itau,insertado,73577a00bf07,4405 USD 150.00 -> 1941044 Itau -> Itaú UYU/gasto/personal/(sin categoria),,2026-12-20T17:22:35+00:00
 1a293ffe69959ccb,2026-12-20T15:09:10Z,transferencia_itau,insertado,6d61a6659fed,4405 UYU 359.00 -> 1001559731208 Mercado Pago -> Itaú UYU/transferencia/interno/(sin categoria),,2026-12-20T17:22:35+00:00
+1a2947f489e0c0d0,2026-12-20T17:28:18Z,aviso_tarjeta,ignorado,,tarjeta desconocida 5056,,2026-12-21T05:50:07+00:00
+1a29594661a14d60,2026-12-20T22:30:58Z,aviso_tarjeta,insertado,d909730b83f6,8261 UYU 560.66 MONTEVIDEO/HELADERIA DON ANTONIOVIS3 -> Cuenta Casa/casa/(sin categoria),8261||560.66||MONTEVIDEO/HELADERIA DON ANTONIOVIS3||2026-12-20T19:30:58,2026-12-21T05:50:07+00:00
+1a295f34d93698ed,2026-12-21T00:14:33Z,aviso_tarjeta,insertado,d710f94c56fb,6427 UYU 854.00 SANDER LIMITADA -> Santander Platinum/casa/(sin categoria),6427||854.00||SANDER LIMITADA||2026-12-20T21:14:29,2026-12-21T05:50:07+00:00
+1a295f905a8c135f,2026-12-21T00:20:52Z,transferencia,insertado,7ee52ed88cb9,Aviso de Transferencia Instantánea en Uruguay   | Facu Dominguez 'lu y joaco' UYU 2474.25 2026-12-20 -> gasto/personal/(sin categoria),,2026-12-21T05:50:07+00:00
+1a29712f6f874a10,2026-12-21T05:28:49Z,factura,factura,,"Antel  venc  (informativo, no toca ledger)",,2026-12-21T05:50:07+00:00
