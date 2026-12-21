@@ -773,3 +773,4 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a295f34d93698ed,2026-12-21T00:14:33Z,aviso_tarjeta,insertado,d710f94c56fb,6427 UYU 854.00 SANDER LIMITADA -> Santander Platinum/casa/(sin categoria),6427||854.00||SANDER LIMITADA||2026-12-20T21:14:29,2026-12-21T05:50:07+00:00
 1a295f905a8c135f,2026-12-21T00:20:52Z,transferencia,insertado,7ee52ed88cb9,Aviso de Transferencia Instantánea en Uruguay   | Facu Dominguez 'lu y joaco' UYU 2474.25 2026-12-20 -> gasto/personal/(sin categoria),,2026-12-21T05:50:07+00:00
 1a29712f6f874a10,2026-12-21T05:28:49Z,factura,factura,,"Antel  venc  (informativo, no toca ledger)",,2026-12-21T05:50:07+00:00
+1a29a57422494988,2026-12-21T20:42:16Z,aviso_tarjeta,insertado,f9c02b390304,8261 UYU 1349.51 MONTEVIDEO/POROTINO PETSHOP VIS3 -> Cuenta Casa/casa/Croqueta,8261||1349.51||MONTEVIDEO/POROTINO PETSHOP VIS3||2026-12-21T17:42:14,2026-12-21T21:08:47+00:00
