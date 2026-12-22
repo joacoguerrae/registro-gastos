@@ -774,3 +774,8 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a295f905a8c135f,2026-12-21T00:20:52Z,transferencia,insertado,7ee52ed88cb9,Aviso de Transferencia Instantánea en Uruguay   | Facu Dominguez 'lu y joaco' UYU 2474.25 2026-12-20 -> gasto/personal/(sin categoria),,2026-12-21T05:50:07+00:00
 1a29712f6f874a10,2026-12-21T05:28:49Z,factura,factura,,"Antel  venc  (informativo, no toca ledger)",,2026-12-21T05:50:07+00:00
 1a29a57422494988,2026-12-21T20:42:16Z,aviso_tarjeta,insertado,f9c02b390304,8261 UYU 1349.51 MONTEVIDEO/POROTINO PETSHOP VIS3 -> Cuenta Casa/casa/Croqueta,8261||1349.51||MONTEVIDEO/POROTINO PETSHOP VIS3||2026-12-21T17:42:14,2026-12-21T21:08:47+00:00
+1a29a9092d8149a7,2026-12-21T21:44:53Z,aviso_tarjeta,insertado,0668f4f4d40d,8261 UYU 913.08 MONTEVIDEO/DEVOTO EXPRESS VIS3 -> Cuenta Casa/casa/Super,8261||913.08||MONTEVIDEO/DEVOTO EXPRESS VIS3||2026-12-21T18:44:52,2026-12-22T06:49:15+00:00
+1a29a950e2edd479,2026-12-21T21:49:48Z,aviso_tarjeta,insertado,ae704b37be75,8261 UYU 347.00 MONTEVIDEO/CARNICERIA MODELO VIS3 -> Cuenta Casa/casa/Super,8261||347.00||MONTEVIDEO/CARNICERIA MODELO VIS3||2026-12-21T18:49:46,2026-12-22T06:49:15+00:00
+1a29c0ac4aec7704,2026-12-22T04:37:59Z,aviso_tarjeta,insertado,6a0051c89c98,6427 USD 25.99 APPLE.COM/BILL -> Santander Platinum/casa/Suscripciones,6427||25.99||APPLE.COM/BILL||2026-12-22T01:37:54,2026-12-22T06:49:15+00:00
+1a29a87e59019495,2026-12-21T21:35:24Z,transferencia,insertado,0e930973c414,Aviso de Transferencia Instantánea en Uruguay   | Yova 'joaco y lu' UYU 1700.00 2026-12-21 -> gasto/casa/Casa & hogar,,2026-12-22T06:49:15+00:00
+1a29bb51c1fb3647,2026-12-22T03:04:13Z,factura,factura,,"DirecTV 1765.00 venc  (informativo, no toca ledger)",,2026-12-22T06:49:15+00:00
