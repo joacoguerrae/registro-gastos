@@ -779,3 +779,5 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a29c0ac4aec7704,2026-12-22T04:37:59Z,aviso_tarjeta,insertado,6a0051c89c98,6427 USD 25.99 APPLE.COM/BILL -> Santander Platinum/casa/Suscripciones,6427||25.99||APPLE.COM/BILL||2026-12-22T01:37:54,2026-12-22T06:49:15+00:00
 1a29a87e59019495,2026-12-21T21:35:24Z,transferencia,insertado,0e930973c414,Aviso de Transferencia Instantánea en Uruguay   | Yova 'joaco y lu' UYU 1700.00 2026-12-21 -> gasto/casa/Casa & hogar,,2026-12-22T06:49:15+00:00
 1a29bb51c1fb3647,2026-12-22T03:04:13Z,factura,factura,,"DirecTV 1765.00 venc  (informativo, no toca ledger)",,2026-12-22T06:49:15+00:00
+1a29f21c391bcefb,2026-12-22T19:01:56Z,aviso_tarjeta,insertado,386b9d5950b9,8261 UYU 605.00 MONTEVIDEO/ISADORA V VIS3 -> Cuenta Casa/casa/(sin categoria),8261||605.00||MONTEVIDEO/ISADORA V VIS3||2026-12-22T16:01:56,2026-12-22T19:26:19+00:00
+1a29d368c5f00b92,2026-12-22T10:05:27Z,recibo,ignorado,,recibo no parseable,,2026-12-22T19:26:19+00:00
