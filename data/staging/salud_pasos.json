@@ -3,7 +3,7 @@
     "fallos_seguidos": 0,
     "issue_abierto": false,
     "ultimo_fallo": "2026-12-08T10:59:40+00:00",
-    "ultimo_ok": "2026-12-23T19:06:00+00:00"
+    "ultimo_ok": "2026-12-24T06:17:49+00:00"
   },
   "backup_drive": {
     "fallos_seguidos": 0,
@@ -13,27 +13,27 @@
   "cierre_casa": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
-    "ultimo_ok": "2026-12-23T19:05:53+00:00"
+    "ultimo_ok": "2026-12-24T06:17:42+00:00"
   },
   "deploy_dashboard": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
-    "ultimo_ok": "2026-12-23T19:06:19+00:00"
+    "ultimo_ok": "2026-12-24T06:18:04+00:00"
   },
   "generar_dashboard_html": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
-    "ultimo_ok": "2026-12-23T19:05:54+00:00"
+    "ultimo_ok": "2026-12-24T06:17:42+00:00"
   },
   "leer_carga_manual": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
-    "ultimo_ok": "2026-12-23T19:05:53+00:00"
+    "ultimo_ok": "2026-12-24T06:17:42+00:00"
   },
   "sync_splitwise": {
     "fallos_seguidos": 0,
     "issue_abierto": false,
     "ultimo_fallo": "2026-12-16T21:12:11+00:00",
-    "ultimo_ok": "2026-12-23T19:05:51+00:00"
+    "ultimo_ok": "2026-12-24T06:17:40+00:00"
   }
 }

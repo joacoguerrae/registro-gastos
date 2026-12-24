@@ -784,3 +784,4 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a29fc9b8f4c7304,2026-12-22T22:05:26Z,aviso_tarjeta,ignorado,,tarjeta desconocida 5056,,2026-12-23T06:10:59+00:00
 1a29fdd0a99335e5,2026-12-22T22:26:33Z,aviso_tarjeta,ignorado,,tarjeta desconocida 5056,,2026-12-23T06:10:59+00:00
 1a2a000129d01116,2026-12-22T23:04:47Z,aviso_tarjeta,insertado,e8c16a03317f,8261 UYU 855.74 MONTEVIDEO/MERPAGO*SUCAN VIS3 -> Cuenta Casa/casa/Croqueta,8261||855.74||MONTEVIDEO/MERPAGO*SUCAN VIS3||2026-12-22T20:04:46,2026-12-23T06:10:59+00:00
+1a2a50463282a2c1,2026-12-23T22:27:36Z,aviso_tarjeta,insertado,3dd81d32c3e9,8261 UYU 218.36 MONTEVIDEO/DEVOTO EXPRESS VIS3 -> Cuenta Casa/casa/Super,8261||218.36||MONTEVIDEO/DEVOTO EXPRESS VIS3||2026-12-23T19:27:34,2026-12-24T06:17:39+00:00
