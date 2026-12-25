@@ -353,3 +353,5 @@ d710f94c56fb,sin_categoria,establecimiento 'SANDER LIMITADA' sin regla,2026-12-2
 6a0051c89c98,tc_estimado,USD 25.99 x tc 40.33 = 1048.18 UYU (corrige Fase 3),2026-12-22,
 6a0051c89c98,split_a_cargar,split recurrente propuesto: Deudas 3/6 (Rodrigo 2/6; hermana 1/6 (+ madre 1/6 a 'A cobrar')) + casa 2/6: 'APPLE.COM/BILL' — aplicar con OK en revision,2026-12-22,
 386b9d5950b9,sin_categoria,establecimiento 'MONTEVIDEO/ISADORA V VIS3' sin regla,2026-12-22,
+d7663c05ac6d,transferencia_a_clasificar,"a 'cuenta 70003134 (Bandes)', concepto '', USD 100.00: sin categoria",2026-12-25,
+d7663c05ac6d,tc_estimado,USD 100.00 x tc 40.33 = 4033.00 UYU (corrige Fase 3),2026-12-25,
