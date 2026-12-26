@@ -355,3 +355,5 @@ d710f94c56fb,sin_categoria,establecimiento 'SANDER LIMITADA' sin regla,2026-12-2
 386b9d5950b9,sin_categoria,establecimiento 'MONTEVIDEO/ISADORA V VIS3' sin regla,2026-12-22,
 d7663c05ac6d,transferencia_a_clasificar,"a 'cuenta 70003134 (Bandes)', concepto '', USD 100.00: sin categoria",2026-12-25,
 d7663c05ac6d,tc_estimado,USD 100.00 x tc 40.33 = 4033.00 UYU (corrige Fase 3),2026-12-25,
+d2688a10f64b,sin_categoria,establecimiento '000000000307705' sin regla,2026-12-26,
+c5d71596d1c6,transferencia_a_clasificar,"a 'urgencia veterinaria', concepto 'Urgencia Croqueta', UYU 1500.00: sin categoria",2026-12-26,
