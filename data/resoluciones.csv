@@ -1730,3 +1730,42 @@ b9ce6fefe016,en_analisis,1,Joaco 19/12: regalo,2026-12-19
 b9ce6fefe016,cuenta_destino,,Joaco 19/12: regalo,2026-12-19
 b9ce6fefe016,descripcion,Regalo (a la cuenta de Lu 3103120),Joaco 19/12: regalo,2026-12-19
 b9ce6fefe016,motivo_resuelto,transferencia_a_clasificar,Joaco 19/12: regalo,2026-12-19
+c5d71596d1c6,categoria,Croqueta,"urgencia veterinaria de Croqueta, casa",2026-12-26
+c5d71596d1c6,ambito,casa,"urgencia veterinaria de Croqueta, casa",2026-12-26
+c5d71596d1c6,motivo_resuelto,transferencia_a_clasificar,"urgencia veterinaria de Croqueta, casa",2026-12-26
+e3d68ae85238,categoria,Croqueta,"concepto croqueta: gasto de Croqueta, casa",2026-12-26
+e3d68ae85238,ambito,casa,"concepto croqueta: gasto de Croqueta, casa",2026-12-26
+e3d68ae85238,motivo_resuelto,transferencia_a_clasificar,"concepto croqueta: gasto de Croqueta, casa",2026-12-26
+d2688a10f64b,categoria,Croqueta,Joaco 26/12: hospital de Croqueta,2026-12-26
+d2688a10f64b,descripcion,Hospital veterinario de Croqueta,Joaco 26/12: hospital de Croqueta,2026-12-26
+d2688a10f64b,motivo_resuelto,sin_categoria,Joaco 26/12: hospital de Croqueta,2026-12-26
+0da54389ebfc,categoria,Croqueta,Joaco 26/12: hospital de Croqueta,2026-12-26
+0da54389ebfc,descripcion,Hospital veterinario de Croqueta,Joaco 26/12: hospital de Croqueta,2026-12-26
+0da54389ebfc,motivo_resuelto,sin_categoria,Joaco 26/12: hospital de Croqueta,2026-12-26
+7ee52ed88cb9,categoria,Comer afuera / Delivery,Joaco 26/12: comer afuera casa,2026-12-26
+7ee52ed88cb9,ambito,casa,Joaco 26/12: comer afuera casa,2026-12-26
+7ee52ed88cb9,motivo_resuelto,transferencia_a_clasificar,Joaco 26/12: comer afuera casa,2026-12-26
+d710f94c56fb,categoria,Regalos,"Joaco 26/12: regalo de Navidad, casa",2026-12-26
+d710f94c56fb,motivo_resuelto,sin_categoria,"Joaco 26/12: regalo de Navidad, casa",2026-12-26
+386b9d5950b9,categoria,Regalos,"Joaco 26/12: regalo de Navidad, casa",2026-12-26
+386b9d5950b9,motivo_resuelto,sin_categoria,"Joaco 26/12: regalo de Navidad, casa",2026-12-26
+d909730b83f6,categoria,Comer afuera / Delivery,"Joaco 26/12: heladeria, comer afuera casa",2026-12-26
+d909730b83f6,motivo_resuelto,sin_categoria,"Joaco 26/12: heladeria, comer afuera casa",2026-12-26
+d7663c05ac6d,tipo,transferencia,Joaco 26/12: inversion,2026-12-26
+d7663c05ac6d,cuenta_destino,Interactive Brokers,Joaco 26/12: inversion,2026-12-26
+d7663c05ac6d,ambito,interno,Joaco 26/12: inversion,2026-12-26
+d7663c05ac6d,en_analisis,0,Joaco 26/12: inversion,2026-12-26
+d7663c05ac6d,descripcion,Inversion: USD 100 via cuenta Bandes 70003134,Joaco 26/12: inversion,2026-12-26
+d7663c05ac6d,motivo_resuelto,transferencia_a_clasificar,Joaco 26/12: inversion,2026-12-26
+d7663c05ac6d,motivo_resuelto,tc_estimado,"inversion, fuera del analisis de gasto",2026-12-26
+73577a00bf07,categoria,Regalos,"Joaco 26/12: regalo, 100 son mios y 50 de Lu (en Splitwise)",2026-12-26
+73577a00bf07,descripcion,Regalo USD 150 (a la cuenta Itau 1941044): 100 mios y 50 de Lu por Splitwise,"Joaco 26/12: regalo, 100 son mios y 50 de Lu (en Splitwise)",2026-12-26
+73577a00bf07,motivo_resuelto,transferencia_a_clasificar,"Joaco 26/12: regalo, 100 son mios y 50 de Lu (en Splitwise)",2026-12-26
+73577a00bf07,motivo_resuelto,tc_estimado,el debito real en pesos sale del extracto de Itau,2026-12-26
+6a0051c89c98,motivo_resuelto,tc_estimado,el estado de la Platinum trae el importe final con recargo,2026-12-26
+73577a00bf07,monto,100.00,split: tu parte 100.00 + Deudas 50.00 = 150.00 USD,2026-12-26
+73577a00bf07,monto_uyu,4033.00,split: 4033.00 de 6049.50 UYU,2026-12-26
+73577a00bf07,motivo_resuelto,split_a_cargar,split: tu parte 100.00 + Deudas 50.00 = 150.00 USD,2026-12-26
+6a0051c89c98,monto,8.66,split: tu parte 8.66 + Deudas 13.00 + A cobrar 4.33 = 25.99 USD,2026-12-26
+6a0051c89c98,monto_uyu,349.26,split: 349.26 de 1048.18 UYU,2026-12-26
+6a0051c89c98,motivo_resuelto,split_a_cargar,split: tu parte 8.66 + Deudas 13.00 + A cobrar 4.33 = 25.99 USD,2026-12-26
