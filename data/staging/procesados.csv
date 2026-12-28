@@ -794,3 +794,4 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a2b4101f14fada9,2026-12-26T20:34:43Z,aviso_tarjeta,insertado,8f3f70b46789,8261 UYU 1039.50 MONTEVIDEO/CAFE TAVOLI VIS3 -> Cuenta Casa/casa/Comer afuera / Delivery,8261||1039.50||MONTEVIDEO/CAFE TAVOLI VIS3||2026-12-26T17:34:42,2026-12-26T23:07:12+00:00
 1a2b7c56a24124f2,2026-12-27T13:51:36Z,aviso_tarjeta,insertado,1df759d9582a,6427 UYU 930.00 000000000307705 -> Santander Platinum/casa/Croqueta,6427||930.00||000000000307705||2026-12-27T10:51:30,2026-12-27T18:07:04+00:00
 1a2b7e3198c2c0ba,2026-12-27T14:24:03Z,aviso_tarjeta,ignorado,,tarjeta desconocida 5056,,2026-12-27T18:07:04+00:00
+1a2b96c84d4d6b2d,2026-12-27T21:33:45Z,aviso_tarjeta,insertado,3bec5f82e554,6427 UYU 5900.00 000000000307705 -> Santander Platinum/casa/Croqueta,6427||5900.00||000000000307705||2026-12-27T18:33:39,2026-12-28T06:51:26+00:00
