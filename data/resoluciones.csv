@@ -1769,3 +1769,10 @@ d7663c05ac6d,motivo_resuelto,tc_estimado,"inversion, fuera del analisis de gasto
 6a0051c89c98,monto,8.66,split: tu parte 8.66 + Deudas 13.00 + A cobrar 4.33 = 25.99 USD,2026-12-26
 6a0051c89c98,monto_uyu,349.26,split: 349.26 de 1048.18 UYU,2026-12-26
 6a0051c89c98,motivo_resuelto,split_a_cargar,split: tu parte 8.66 + Deudas 13.00 + A cobrar 4.33 = 25.99 USD,2026-12-26
+eb68bc485889,categoria,Croqueta,"panel de hemopatogenos de Croqueta (veterinario Jorge Freire), casa",2026-12-29
+eb68bc485889,ambito,casa,"panel de hemopatogenos de Croqueta (veterinario Jorge Freire), casa",2026-12-29
+eb68bc485889,motivo_resuelto,transferencia_a_clasificar,"panel de hemopatogenos de Croqueta (veterinario Jorge Freire), casa",2026-12-29
+273d9598b873,categoria,Croqueta,"Joaco 29/12: Las Garzas, croqueta",2026-12-29
+273d9598b873,motivo_resuelto,sin_categoria,"Joaco 29/12: Las Garzas, croqueta",2026-12-29
+3362050aeabf,categoria,Compras personales,"Joaco 29/12: Tecno Outlet, compras personales",2026-12-29
+3362050aeabf,motivo_resuelto,sin_categoria,"Joaco 29/12: Tecno Outlet, compras personales",2026-12-29
