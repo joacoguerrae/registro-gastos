@@ -105,7 +105,7 @@ x6d87f9930c,2026-11-07,Estadia,Caqui Tapa,UYU,9266.00,9266.00,1544.33,Joaquin Gu
 x8277948f71,2026-11-07,Super,Caqui Tapa,UYU,2266.00,2266.00,377.66,Joaquin Guerra,0
 xc00ae4d441,2026-11-07,Alcohol,Caqui Tapa,UYU,7100.00,0.00,1183.34,Diego Verdier,0
 x223b67b99e,2026-11-08,Leña,Caqui Tapa,UYU,1450.00,0.00,207.15,Rodrigo,0
-xb71b6f3e4b,2026-11-08,Valderrama,Caqui Tapa,UYU,240.00,0.00,40.00,Rodrigo,0
+xb71b6f3e4b,2026-11-08,Valderrama,Caqui Tapa,UYU,240.00,0.00,48.00,Rodrigo,0
 xbd3f48e95d,2026-11-08,Almuerzo domingo,Caqui Tapa,UYU,2739.00,0.00,684.75,Picco,0
 xfecf5b772a,2026-11-08,Macro,Caqui Tapa,UYU,5170.00,0.00,861.66,Rodrigo,0
 x1c507ca72d,2026-11-10,Hielo y nafanjas,Caqui Tapa,UYU,300.00,0.00,50.00,Juan,0
@@ -117,7 +117,7 @@ x30e34a5eea,2026-11-16,Coca criolla carbon postre,Caqui Tapa,UYU,2360.00,0.00,33
 x599fc63c86,2026-11-20,Pasivazo,Caqui Tapa,UYU,9888.00,0.00,2197.33,Diego Verdier,0
 x06d0c0ddb0,2026-11-22,Pasaje Chile,Osuly,USD,359.87,359.87,0.00,Joaquin Guerra,0
 x38918004f5,2026-11-23,Raviole,Hermanos De Agus Y Marian,UYU,1219.00,0.00,609.50,Rodrigo Guerra,0
-x8e48edceff,2026-11-23,Amazon,Osuly,USD,31.20,31.20,0.00,Joaquin Guerra,0
+x44e2fd4b3c,2026-11-23,Amazon,Osuly,USD,40.20,40.20,0.00,Joaquin Guerra,0
 xe5ef70ff45,2026-11-23,Qatar2027,Caqui Tapa,UYU,2790.00,0.00,1860.00,Rodrigo,0
 xb100f2988b,2026-11-24,Rodrigo G. pagó Joaquin G.,Hermanos de Marian,USD,17.34,0.00,17.34,Rodrigo Guerra,1
 x52a343a955,2026-11-26,La bajada,Caqui Tapa,UYU,350.00,0.00,350.00,Juan,0
@@ -125,3 +125,31 @@ xdd2670cef4,2026-11-26,Piriapolis,Caqui Tapa,UYU,6123.00,0.00,874.71,Diego Verdi
 x04da59d2b0,2026-11-27,Tigo,Hermanos de Marian,UYU,1878.00,1878.00,939.00,Joaquin Guerra,0
 x37307cc2bb,2026-11-29,Empanadas,Caqui Tapa,UYU,954.00,954.00,477.00,Joaquin Guerra,0
 x9bf377f380,2026-11-30,Coca y picada,Caqui Tapa,UYU,417.00,417.00,208.50,Joaquin Guerra,0
+xc62ae41b55,2026-12-02,Deuda manu,Caqui Tapa,UYU,405.00,0.00,0.00,Diego Verdier,0
+x5b19a89450,2026-12-04,Gonzalo R. pagó Diego V.,Caqui Tapa,UYU,10000.00,0.00,0.00,Gonzalo Russo,1
+xb15b44db71,2026-12-04,Tigo,Hermanos de Marian,UYU,1847.21,1847.21,923.60,Joaquin Guerra,0
+xecbe2261f6,2026-12-04,Auto cuota 5,Osuly,USD,100.00,0.00,100.00,Lucia Decaux,0
+x37cdf33af7,2026-12-05,Casamiento tina,Osuly,USD,50.00,0.00,25.00,Lucia Decaux,0
+x6440d1e22c,2026-12-05,Pasivazo,Caqui Tapa,UYU,4648.00,0.00,0.00,Diego Verdier,0
+x9cb051f26a,2026-12-05,Bebidas pan picada carbon etc,Caqui Tapa,UYU,1794.00,0.00,256.28,Juan,0
+xf1ac2256d3,2026-12-05,Carne,Caqui Tapa,UYU,3767.00,0.00,538.14,Diego Verdier,0
+xf275b9cb07,2026-12-05,Freddo,Caqui Tapa,UYU,1260.00,0.00,180.00,Juan,0
+x0c04c19c07,2026-12-06,Joaquin G. pagó German G.,Caqui Tapa,UYU,0.02,0.02,0.00,Joaquin Guerra,1
+x0dee3a18f3,2026-12-06,German G. pagó Diego V.,Caqui Tapa,UYU,9930.00,0.00,0.00,German Garcia,1
+x961181ee4b,2026-12-06,Kinko,Caqui Tapa,UYU,357.00,0.00,51.00,German Garcia,0
+x9ddf08b347,2026-12-11,El rey Dailen,Caqui Tapa,UYU,2676.00,0.00,382.29,Juan,0
+x4b2cc51f01,2026-12-13,Chivito,Hermanos De Agus Y Marian,UYU,2350.00,0.00,1175.00,Rodrigo Guerra,0
+x6c66cbba10,2026-12-13,Bizo,Hermanos De Agus Y Marian,UYU,272.00,0.00,272.00,Rodrigo Guerra,0
+x8b6b3f6577,2026-12-15,Peajes,Hermanos De Agus Y Marian,UYU,900.00,900.00,450.00,Joaquin Guerra,0
+xc72a82b87b,2026-12-16,Regalo papa,Hermanos de Marian,UYU,1517.00,0.00,505.67,Agustina,0
+xcf8253876a,2026-12-16,Regalo mama,Hermanos De Agus Y Marian,UYU,2053.00,0.00,1026.50,Rodrigo Guerra,0
+xc03a0e3aa0,2026-12-19,Burgers y Picada,Caqui Tapa,UYU,2300.00,0.00,766.66,Rodrigo,0
+xef8ac0b33d,2026-12-20,Regalo mama 2,Hermanos de Marian,UYU,1000.00,0.00,333.34,Agustina,0
+xb2634e1f62,2026-12-23,Rodrigo G. pagó Joaquin G.,Hermanos de Marian,UYU,838.99,0.00,838.99,Rodrigo Guerra,1
+xc560d775d9,2026-12-23,Navidad 2,Hermanos De Agus Y Marian,UYU,700.00,0.00,350.00,Rodrigo Guerra,0
+xe940691274,2026-12-23,Comida navidad,Hermanos De Agus Y Marian,UYU,1960.00,1960.00,980.00,Joaquin Guerra,0
+xeed2b738f8,2026-12-23,Deuda otro grupo,Hermanos De Agus Y Marian,UYU,830.00,830.00,0.00,Joaquin Guerra,0
+x83176fa874,2026-12-25,Eso,Caqui Tapa,UYU,4880.00,0.00,697.14,Juan,0
+x7e66c92458,2026-12-26,Youtube,Hermanos De Agus Y Marian,USD,21.60,21.60,10.80,Joaquin Guerra,0
+x87c71795c2,2026-12-26,Casamiento Manu,Osuly,USD,150.00,150.00,100.00,Joaquin Guerra,0
+xfd7f5a99d1,2026-12-31,Raviolada,Hermanos De Agus Y Marian,UYU,2000.00,2000.00,1000.00,Joaquin Guerra,0

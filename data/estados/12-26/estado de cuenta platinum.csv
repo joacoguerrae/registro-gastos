@@ -1,0 +1,32 @@
+Cliente,Número de tarjeta de crédito,Alias,Tipo de producto,Fecha de corte,Fecha de vencimiento,Límite de crédito (US$),Límite de crédito ($),
+"Joaquin, Guerra Esmite",XXXXX-6427,Visa Soy Santander,Tarjeta de crédito,28/12/2026,13/01/2027,"0,00","59.999,00",
+
+Saldo del corte anterior (US$),Saldo del corte anterior ($),Pago mínimo (US$),Pago mínimo ($),Pago contado (US$),Pago contado ($),
+"181,97","23.311,93","22,00","726,00","356,25","13.086,17",
+
+Monto vencido (US$),Monto vencido ($),
+"0,00","0,00",
+
+Período,
+Desde:,01/12/2026,Hasta:,31/12/2026
+
+Movimientos,
+Fecha,Número de tarjeta,Número de autorización,Descripción,Importe original,Pesos,Dólares,
+01/12/2026,XXXXX-6427,770054522300,Pago Banred,"0,00","0,00","-181,97",
+01/12/2026,XXXXX-6427,770054522300,Pago Banred,"0,00","-23.311,93","0,00",
+02/12/2026,XXXXX-6427,770054522300,Google  Google One 14M,"0,00","0,00","2,05",
+05/12/2026,XXXXX-6427,770054522300,Anthropic  Claude Sub,"0,00","0,00","103,05",
+06/12/2026,XXXXX-6427,770054522300,Sucan 26 De Marzo,"0,00","1.005,00","0,00",
+08/12/2026,XXXXX-6427,770054522300,Banco De Seguros,"0,00","3.794,00","0,00",
+10/12/2026,XXXXX-6427,770054522300,Dlo Uber Rides,"0,00","304,97","0,00",
+11/12/2026,XXXXX-6427,770054522300,Dlo Uber Rides,"0,00","387,98","0,00",
+13/12/2026,XXXXX-6427,770054522300,Alto Pino,"0,00","0,00","223,30",
+13/12/2026,XXXXX-6427,770054522300,Dlo Pedidosya Plus,"0,00","343,28","0,00",
+20/12/2026,XXXXX-6427,770054522300,Sander Limitada Ecommerce,"0,00","854,00","0,00",
+22/12/2026,XXXXX-6427,770054522300,Apple Com Bill,"0,00","0,00","26,78",
+26/12/2026,XXXXX-6427,770054522300,Uvet          H Cuota 01 03,"0,00","1.000,00","0,00",
+26/12/2026,XXXXX-6427,770054522300,Uvet          H Cuota 01 03,"0,00","3.043,33","0,00",
+27/12/2026,XXXXX-6427,770054522300,Uvet          H Cuota 01 03,"0,00","310,00","0,00",
+27/12/2026,XXXXX-6427,770054522300,Uvet          H Cuota 01 03,"0,00","1.966,66","0,00",
+28/12/2026,,770054522300,Seguro Saldo Deudor,"0,00","0,00","1,07",
+28/12/2026,,770054522300,Seguro Saldo Deudor,"0,00","76,95","0,00",

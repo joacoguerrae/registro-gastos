@@ -9,3 +9,4 @@ numero,moneda,cuenta_ledger,nota
 3701587811,USD,Interactive Brokers,"cuenta Mi Dinero por la que Joaco gira a IBKR (USD 500 desde Itau USD el 26/10/2026, Joaco 28/10): procesar_mails la toma como transferencia interna en_analisis=0"
 108071,USD,Interactive Brokers,"cuenta de la Cooperativa FUCEREP por la que Joaco gira a IBKR (USD 500 desde Itau USD el 6/11/2026, Joaco 13/11: inversion a IBKR)"
 70003134,USD,Interactive Brokers,"cuenta Bandes por la que Joaco gira a IBKR (USD 500 el 7/12 y USD 100 el 24/12/2026 desde Itau USD; Joaco 10/12 y 26/12: inversion)"
+005101176810,USD,Cuenta Casa,"subcuenta en dolares de la Cuenta Casa, suc. 05 Ombu; primer movimiento 29/12/2026 (Joaco 31/12)"

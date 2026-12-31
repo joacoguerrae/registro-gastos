@@ -1814,3 +1814,58 @@ c56194ddd357,monto,1619.70,split: tu parte 1619.70 + Deudas 1000.00 = 2619.70 UY
 c56194ddd357,monto_uyu,1619.70,split: 1619.70 de 2619.70 UYU,2026-12-31
 c56194ddd357,motivo_resuelto,split_a_cargar,split: tu parte 1619.70 + Deudas 1000.00 = 2619.70 UYU,2026-12-31
 8db20335dedd,mes,2026-12,devolucion en el estado de diciembre; noviembre ya esta cerrado,2026-12-31
+18b27de72f82,cuenta_destino,Cuenta Casa,la subcuenta en dolares es la misma Cuenta Casa con moneda USD (el catalogo no admite 'Cuenta Casa USD'),2026-12-31
+18b27de72f82,descripcion,Traspaso de la caja Santander USD a la subcuenta USD de la Cuenta Casa (005101176810),la subcuenta en dolares es la misma Cuenta Casa con moneda USD (el catalogo no admite 'Cuenta Casa USD'),2026-12-31
+d755a94d5b68,moneda,UYU,"el extracto de la Cuenta Casa lo debita en pesos: 2.813,19 (USD 64,82)",2026-12-31
+d755a94d5b68,monto,2813.19,"el extracto de la Cuenta Casa lo debita en pesos: 2.813,19 (USD 64,82)",2026-12-31
+d755a94d5b68,monto_uyu,2813.19,"el extracto de la Cuenta Casa lo debita en pesos: 2.813,19 (USD 64,82)",2026-12-31
+3dd81d32c3e9,fecha,2026-12-28,el extracto de la Cuenta Casa lo postea el 28/12,2026-12-31
+40dd1120a665,fecha,2026-12-28,el extracto de la Cuenta Casa lo postea el 28/12,2026-12-31
+673de4888e36,categoria,Otros ingresos,aporte de Lu ya contado desde la planilla (fila 6),2026-12-31
+673de4888e36,en_analisis,0,aporte de Lu ya contado desde la planilla (fila 6),2026-12-31
+673de4888e36,descripcion,Aporte de Lu 35.000 (4/12) - cuenta por la planilla Carga manual,aporte de Lu ya contado desde la planilla (fila 6),2026-12-31
+673de4888e36,motivo_resuelto,ingreso_a_clasificar,aporte de Lu ya contado desde la planilla (fila 6),2026-12-31
+a5c016449278,categoria,Transporte,Joaco 31/12: transporte casa,2026-12-31
+a5c016449278,descripcion,Recarga STM (tarjeta del omnibus),Joaco 31/12: transporte casa,2026-12-31
+a5c016449278,motivo_resuelto,sin_categoria,Joaco 31/12: transporte casa,2026-12-31
+a065f3872b1c,categoria,Servicios,comision mensual de la cuenta corriente de la casa,2026-12-31
+a065f3872b1c,motivo_resuelto,sin_categoria,comision mensual de la cuenta corriente de la casa,2026-12-31
+d2688a10f64b,monto,3043.33,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+d2688a10f64b,monto_uyu,3043.33,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+d2688a10f64b,descripcion,Hospital veterinario de Croqueta (Uvet) cuota 1/3 de 9130,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+0da54389ebfc,monto,1000.00,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+0da54389ebfc,monto_uyu,1000.00,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+0da54389ebfc,descripcion,Hospital veterinario de Croqueta (Uvet) cuota 1/3 de 3000,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+1df759d9582a,monto,310.00,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+1df759d9582a,monto_uyu,310.00,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+1df759d9582a,descripcion,Hospital veterinario de Croqueta (Uvet) cuota 1/3 de 930,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+3bec5f82e554,monto,1966.66,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+3bec5f82e554,monto_uyu,1966.66,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+3bec5f82e554,descripcion,Hospital veterinario de Croqueta (Uvet) cuota 1/3 de 5900,"estado Platinum corte 28/12: Uvet en 3 cuotas, como Biohealth (cuota 1 en dic, 2 y 3 cargadas por adelantado)",2026-12-31
+6a0051c89c98,monto,9.45,"estado: 26,78 USD = 9,45 casa + 13,00 Deudas + 4,33 A cobrar; la parte de la casa absorbe el recargo",2026-12-31
+6a0051c89c98,monto_uyu,381.12,"estado: 26,78 USD = 9,45 casa + 13,00 Deudas + 4,33 A cobrar; la parte de la casa absorbe el recargo",2026-12-31
+c2aa676de2d8,categoria,Comer afuera / Delivery,Joaco 31/12: comer afuera,2026-12-31
+c2aa676de2d8,motivo_resuelto,sin_categoria,Joaco 31/12: comer afuera,2026-12-31
+aa3f01330022,categoria,Comer afuera / Delivery,Joaco 31/12: comer afuera,2026-12-31
+aa3f01330022,motivo_resuelto,sin_categoria,Joaco 31/12: comer afuera,2026-12-31
+2c4a9b84f10a,categoria,Comer afuera / Delivery,Joaco 31/12: comer afuera,2026-12-31
+2c4a9b84f10a,motivo_resuelto,sin_categoria,Joaco 31/12: comer afuera,2026-12-31
+0a3d629e8c7d,categoria,Regalos,Joaco 31/12: Eso es un regalo,2026-12-31
+0a3d629e8c7d,motivo_resuelto,sin_categoria,Joaco 31/12: Eso es un regalo,2026-12-31
+e1f9b337096f,categoria,Regalos,"Joaco 31/12: buzo, regalo",2026-12-31
+e1f9b337096f,motivo_resuelto,sin_categoria,"Joaco 31/12: buzo, regalo",2026-12-31
+e121c6b67cf0,categoria,Super,Joaco 31/12: Navidad 2 es super,2026-12-31
+e121c6b67cf0,motivo_resuelto,sin_categoria,Joaco 31/12: Navidad 2 es super,2026-12-31
+d3df70b3380a,categoria,Auto,"Joaco 31/12: cuota 5 del Geely, la pago Lu por mi (Osuly)",2026-12-31
+d3df70b3380a,motivo_resuelto,sin_categoria,"Joaco 31/12: cuota 5 del Geely, la pago Lu por mi (Osuly)",2026-12-31
+d3df70b3380a,motivo_resuelto,tc_estimado,deuda en USD con Lu por Splitwise; el tc solo afecta el analisis,2026-12-31
+da309a531ea5,categoria,Regalos,Joaco 31/12: regalo de casamiento de Tina,2026-12-31
+da309a531ea5,motivo_resuelto,sin_categoria,Joaco 31/12: regalo de casamiento de Tina,2026-12-31
+da309a531ea5,motivo_resuelto,tc_estimado,deuda en USD con Lu por Splitwise; el tc solo afecta el analisis,2026-12-31
+95f46f1e643f,monto,154.91,"Joaco 31/12: en Splitwise (Osuly) la parte de Lu del Amazon es USD 40,20, no 31,20",2026-12-31
+95f46f1e643f,monto_uyu,6247.52,"Joaco 31/12: en Splitwise (Osuly) la parte de Lu del Amazon es USD 40,20, no 31,20",2026-12-31
+4e0fe298c89e,monto,40.20,"Joaco 31/12: Lu debe USD 40,20 del Amazon (Splitwise Osuly corregido)",2026-12-31
+4e0fe298c89e,monto_uyu,1621.27,"Joaco 31/12: Lu debe USD 40,20 del Amazon (Splitwise Osuly corregido)",2026-12-31
+9c4fc0c40daf,motivo_resuelto,splitwise_revisar,"Amazon de Lu ya dividido: 95f46f1e643f (154,91) + 4e0fe298c89e (40,20 a Deudas)",2026-12-31
+a528405f1cf0,motivo_resuelto,split_a_cargar,"Casamiento Manu = los USD 150 a la cuenta 1941044 del 20/12, ya dividido (73577a00bf07: 100 propio + 50 Deudas)",2026-12-31
+0bf86ca076bd,motivo_resuelto,transferencia_a_clasificar,"redondeo de 0,02 de un pago de Splitwise",2026-12-31

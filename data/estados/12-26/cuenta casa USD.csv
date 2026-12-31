@@ -1,0 +1,11 @@
+Cliente,Guerra       E Joaquin,
+Cuenta,Cta. Total Convenio,
+Número,005101176810,
+Moneda,USD,
+Sucursal,05 - Ombu,
+
+Movimientos,
+Desde:,01/12/2026,Hasta:,31/12/2026
+
+Fecha,Referencia,Concepto,Descripción,Débito,Crédito,Saldos,
+29/12/2026,803054,CREDITO OPERACION EN BANCA DIGITAL PTRASPASO PROPIA/GUERRA ESMITE JOAQUIN,,,12.23,12.23,
