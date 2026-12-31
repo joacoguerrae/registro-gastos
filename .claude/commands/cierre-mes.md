@@ -136,3 +136,5 @@ Series de cuotas vivas a ago-2026: **ORT** cuota 18/24 en agosto → quedan 6 (h
 **`gastos.py borrar` sobre filas de Splitwise**: desde el 31/12 `sync_splitwise` respeta `data/fuentes/borrados.csv` (antes las volvia a meter y el test de idempotencia fallaba). Usarlo para pagos de Splitwise que se netearon entre grupos sin plata real.
 
 **Los dos `.xls` de Itau pueden ser la misma cuenta**: en diciembre llegaron dos exports de la caja USD. Antes de cruzar, mirar el `Nro de cuenta` (4174405 pesos, 4174411 dolares) y el saldo final de cada uno.
+
+**`A cobrar` desde una cuenta de la casa tambien es retiro** (desde el 31/12/2026, `cierre_casa.py`): igual que una hermana a `Deudas`, lo que la casa paga por un tercero fuera de Splitwise (la parte de la madre de Joaco del YouTube en la Platinum) se le resta al aporte de Joaco, porque el cobro le entra a el.

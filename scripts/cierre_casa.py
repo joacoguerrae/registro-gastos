@@ -210,14 +210,16 @@ def cerrar(mes):
     implicitos = [r for r in gastos
                   if not es_cuenta_casa(r["cuenta"], r["fecha"]) and r["cuenta"] not in CUENTAS_LU
                   and r["id"] not in excluidos]
-    # Retiros personales del fondo: gastos NO-casa o prestamos a Deudas pagados
-    # desde cuentas de la casa -> restan del aporte de Joaco.
+    # Retiros personales del fondo: gastos NO-casa o prestamos a Deudas / A cobrar
+    # pagados desde cuentas de la casa -> restan del aporte de Joaco. 'A cobrar'
+    # desde el 31/12/2026: la parte de la madre de Joaco del YouTube (Platinum,
+    # tarjeta de la casa) la pagaba la casa y el cobro le quedaba a Joaco.
     retiros = [r for r in ledger
                if r["mes"] == mes and es_cuenta_casa(r["cuenta"], r["fecha"])
                and r["id"] not in excluidos
                and ((r["tipo"] == "gasto" and r["ambito"] in ("personal", "split")
                      and r["en_analisis"] == "1")
-                    or (r["tipo"] == "transferencia" and r["cuenta_destino"] == "Deudas"))]
+                    or (r["tipo"] == "transferencia" and r["cuenta_destino"] in ("Deudas", "A cobrar")))]
     aportes_joaco = round(sum(monto_uyu(r) for r in transf)
                           + sum(monto_uyu(r) for r in implicitos)
                           - sum(monto_uyu(r) for r in retiros), 2)
