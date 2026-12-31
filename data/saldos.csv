@@ -89,3 +89,19 @@ fecha_corte,cuenta,moneda,saldo_calculado,saldo_real,diferencia,comentario
 2026-11-30,Santander Platinum USD,USD,181.97,181.97,0.00,"= total USD del estado; agosto suma exacto 147,33. Contra la semilla del 12/7 sobraban 131,80, tambien del tramo pre-27/7. Re-sembrado con OK de Joaco 15/9"
 2026-11-30,Santander USD,USD,12.23,12.23,0.00,extracto caja_ahorro_usd_agosto.csv: concilio exacto
 2026-11-30,Santander UYU,UYU,-0.00,0.00,0.00,extracto caja_ahorro_$_agosto.csv: concilio exacto
+2026-12-31,BBVA Crédito,UYU,-406.05,,,SIN saldo real reportado
+2026-12-31,BBVA USD,USD,202.93,,,SIN saldo real reportado
+2026-12-31,Cuenta Casa,UYU,-7.11,860.23,867.34,"DIFERENCIA 867,34 = Devoto 298,03 (30/12) + Benito 105,05 + PagSeguro 464,26 (31/12): avisos que el extracto exportado el 31/12 todavia no postea; cierra en enero (cierre 31/12)"
+2026-12-31,Deudas,UYU,-4847.49,,,SIN saldo real reportado
+2026-12-31,Deudas USD,USD,1656.58,,,SIN saldo real reportado
+2026-12-31,Efectivo,UYU,0.00,0.00,0.00,
+2026-12-31,Efectivo USD,USD,30.00,30.00,0.00,
+2026-12-31,Itaú Infinite,UYU,14876.65,14876.65,0.00,"tarjeta de credito nueva (5023), primer consumo 16/10"
+2026-12-31,Itaú Infinite USD,USD,201.61,201.61,0.00,lado USD de la Infinite (mismo criterio que Santander Platinum USD)
+2026-12-31,Itaú USD,USD,3464.04,3464.04,0.00,idem Itaú UYU: no existia al 31/8; primer movimiento USD 100 el 11/10 desde Santander USD
+2026-12-31,Itaú UYU,UYU,107297.31,107297.31,0.00,cuenta abierta en oct-2026: al 31/8 no existia. Semilla 0 para que conciliar_saldos la siga desde el primer movimiento (fondeo 17/10 desde Santander UYU)
+2026-12-31,Santander Mastercard,UYU,-1602.00,,,SIN saldo real reportado
+2026-12-31,Santander Platinum,UYU,23730.42,23730.42,0.00,"= 45.516,76 del estado (autovalidado: 22 lineas suman exacto) + Dilema 4.145,97 (30/8) + Chez 1.440,43 (31/8). Contra la semilla del 12/7 el ledger daba 5.482,14 menos, TODO en el tramo 12/7-27/7 (la ventana 28/7-31/8 cuadra al peso): la semilla del 12/7 era lectura manual marcada DISCREPANCIA. Re-sembrado con OK de Joaco 15/9"
+2026-12-31,Santander Platinum USD,USD,356.25,356.25,0.00,"= total USD del estado; agosto suma exacto 147,33. Contra la semilla del 12/7 sobraban 131,80, tambien del tramo pre-27/7. Re-sembrado con OK de Joaco 15/9"
+2026-12-31,Santander USD,USD,-0.00,0.00,0.00,extracto caja_ahorro_usd_agosto.csv: concilio exacto
+2026-12-31,Santander UYU,UYU,-199.00,0.00,199.00,"DIFERENCIA 199 = MERPAGO*MELI (Meli+) del 28/12 con la debito 9071, con la caja en 0 segun Joaco: o se rechazo o quedo en descubierto; verificar con el extracto de enero (cierre 31/12)"

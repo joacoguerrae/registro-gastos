@@ -1869,3 +1869,24 @@ da309a531ea5,motivo_resuelto,tc_estimado,deuda en USD con Lu por Splitwise; el t
 9c4fc0c40daf,motivo_resuelto,splitwise_revisar,"Amazon de Lu ya dividido: 95f46f1e643f (154,91) + 4e0fe298c89e (40,20 a Deudas)",2026-12-31
 a528405f1cf0,motivo_resuelto,split_a_cargar,"Casamiento Manu = los USD 150 a la cuenta 1941044 del 20/12, ya dividido (73577a00bf07: 100 propio + 50 Deudas)",2026-12-31
 0bf86ca076bd,motivo_resuelto,transferencia_a_clasificar,"redondeo de 0,02 de un pago de Splitwise",2026-12-31
+a7352197a66f,motivo_resuelto,transferencia_a_clasificar,compra de dolares: pata UYU de 35.141 cargada desde el extracto Itau,2026-12-31
+5b5bc5e36f82,motivo_resuelto,transferencia_a_clasificar,compra de dolares: pata UYU de 87.000 cargada desde el extracto Itau,2026-12-31
+73577a00bf07,moneda,UYU,el extracto Itau lo debita en pesos: 6.360 por USD 150 (100 mios = 4.240),2026-12-31
+73577a00bf07,monto,4240.00,el extracto Itau lo debita en pesos: 6.360 por USD 150 (100 mios = 4.240),2026-12-31
+73577a00bf07,monto_uyu,4240.00,el extracto Itau lo debita en pesos: 6.360 por USD 150 (100 mios = 4.240),2026-12-31
+f357780fb9db,moneda,UYU,el extracto Itau lo debita en pesos: 6.360 por USD 150 (50 de Lu = 2.120),2026-12-31
+f357780fb9db,monto,2120.00,el extracto Itau lo debita en pesos: 6.360 por USD 150 (50 de Lu = 2.120),2026-12-31
+f357780fb9db,monto_uyu,2120.00,el extracto Itau lo debita en pesos: 6.360 por USD 150 (50 de Lu = 2.120),2026-12-31
+ff6a59757ebe,motivo_resuelto,split_a_cargar,"Joaco 31/12: Comida navidad = Carniceria Modelo + Disco con la Infinite, ya dividido (980 a Deudas)",2026-12-31
+4dda007d97ed,motivo_resuelto,split_a_cargar,"Joaco 31/12: Raviolada = Tienda Inglesa con la Infinite, ya dividido (1.000 a Deudas)",2026-12-31
+cd67893b14e5,motivo_resuelto,split_a_cargar,"Deuda otro grupo: reorganizacion entre grupos de Splitwise, sin plata real",2026-12-31
+73a046e06eab,motivo_resuelto,transferencia_a_clasificar,"fila dada de baja: Joaco 31/12: el pago de Rodrigo de 838,99 se neteo con otra cuenta en Splitwise; no entro plata",2026-12-31
+96c5ff316fae,monto,923.60,split: tu parte 923.60 + Deudas 923.61 = 1847.21 UYU,2026-12-31
+96c5ff316fae,monto_uyu,923.60,split: 923.60 de 1847.21 UYU,2026-12-31
+96c5ff316fae,motivo_resuelto,split_a_cargar,split: tu parte 923.60 + Deudas 923.61 = 1847.21 UYU,2026-12-31
+6c121356ea1f,motivo_resuelto,split_a_cargar,"Tigo de diciembre = Movistar 96c5ff316fae, dividido (923,61 a Deudas)",2026-12-31
+6b99e8d7240e,mes,2027-01,Joaco 31/12: cuota de enero de ORT pagada por adelantado,2026-12-31
+6d61a6659fed,categoria,Comer afuera / Delivery,"Joaco 31/12: gasto mio de comer afuera (transferencia a Mercado Pago, no aporte)",2026-12-31
+6d61a6659fed,motivo_resuelto,transferencia_a_clasificar,"Joaco 31/12: gasto mio de comer afuera (transferencia a Mercado Pago, no aporte)",2026-12-31
+6d61a6659fed,motivo_resuelto,sin_respaldo_estado,no era aporte a la Cuenta Casa: fue a Mercado Pago,2026-12-31
+9c4fc0c40daf,motivo_resuelto,split_a_cargar,"Amazon de Lu ya dividido: 95f46f1e643f (154,91) + 4e0fe298c89e (40,20 a Deudas)",2026-12-31

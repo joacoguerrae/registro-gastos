@@ -3935,6 +3935,7 @@ c9132abe9fad,2026-11,2026-11-30,Super,Itaú UYU,DEVOTO EXPRESS VIS3,DEVOTO EXPRE
 f32450955180,2026-11,2026-11-30,Servicios,Itaú UYU,DEV.PAQUETE,"Devolucion del paquete bancario Itau (782,84 + IVA 67,17 - REDIVA 6,10; extracto Itau)",personal,manual,UYU,-843.91,-843.91,1.0000,-843.91
 8db20335dedd,2026-12,2026-11-27,Otros,Itaú Infinite,AJUSTE COMPRA,"AJUSTE COMPRA: Itau devolvio la compra de globalcloths (estafa, 823353a2fc04)",personal,manual,USD,-26.33,-1061.89,1.0000,-1061.89
 31a9d341332f,2026-12,2026-12-01,Compras personales,Itaú UYU,MERPAGO*MERCADOLIBRE VIS3,MERPAGO*MERCADOLIBRE,personal,mail,UYU,709.00,709.00,1.0000,709.00
+51fc7b47fd34,2026-12,2026-12-01,Educación,Itaú UYU,ORT,ORT cuota de diciembre (factura 1507879; extracto Itau),personal,manual,UYU,28874.00,28874.00,1.0000,28874.00
 8305bc0b251d,2026-12,2026-12-01,Salud,Itaú UYU,Silvana Psico,a cuenta 75738100001 BROU,personal,mail,UYU,5400.00,5400.00,1.0000,5400.00
 932731a4dad6,2026-12,2026-12-01,Salud,Itaú UYU,MEDICINA PERSONALIZADVIS3,MEDICINA PERSONALIZAD,personal,mail,UYU,4360.00,4360.00,1.0000,4360.00
 ca3bac6e4171,2026-12,2026-12-01,Salud,Itaú UYU,MERPAGO*WIKIMSCULOS VIS3,MERPAGO*WIKIMSCULOS,personal,mail,UYU,2797.00,2797.00,1.0000,2797.00
@@ -3946,6 +3947,7 @@ a8dc0cfbfb5e,2026-12,2026-12-03,Comer afuera / Delivery,Itaú UYU,LA ROTISERIA V
 592d926f97d1,2026-12,2026-12-04,Vivienda,Cuenta Casa,INTERNET/Proyecto PAS,IMM (bimestral) via Proyecto PAS,casa,mail,UYU,2285.00,2285.00,0.5761,1316.28
 5cf0b6f772d6,2026-12,2026-12-04,Salidas & ocio,Cuenta Casa,Alema,oso,casa,mail,UYU,2264.00,2264.00,0.5761,1304.19
 7ef6020f231c,2026-12,2026-12-04,Club,Itaú UYU,,Club diciembre (a la cuenta de Lu 3103120),personal,mail,UYU,5282.00,5282.00,1.0000,5282.00
+96c5ff316fae,2026-12,2026-12-04,Servicios,Itaú UYU,MVSTI-384873,"Movistar (factura I-3848737, 1.878 - REDIVA 30,79; extracto Itau)",personal,manual,UYU,923.60,923.60,1.0000,923.60
 a2ccf80f3534,2026-12,2026-12-04,Vivienda,Cuenta Casa,COMISION TRANSF INSTANTANEA 480733LE NRR:215797250 GASTOS CO,COMISION TRANSF INSTANTANEA 480733LE NRR:215797250 GASTOS COMUNES VL,casa,estado_cuenta,UYU,79.52,79.52,0.5761,45.81
 d3df70b3380a,2026-12,2026-12-04,Auto,Deudas,,Auto cuota 5,split,splitwise,USD,100.00,4033.00,1.0000,4033.00
 fe34e4e9d700,2026-12,2026-12-04,Vivienda,Cuenta Casa,Gastos Comunes VL,801,casa,mail,UYU,21068.00,21068.00,0.5761,12136.30
@@ -4002,6 +4004,7 @@ b84f7c237bac,2026-12,2026-12-14,Servicios,Cuenta Casa,INTERNET/Proyecto PAS,ANTE
 00b0a4b76516,2026-12,2026-12-15,Viajes,Santander Platinum,AIRBNB,AIRBNB,casa,mail,USD,1.00,40.33,0.5761,23.23
 288fb85760ac,2026-12,2026-12-15,Viajes,Santander Platinum,AIRBNB,Reintegro AIRBNB (revierte 00b0a4b76516),casa,mail,USD,-1.00,-40.33,0.5761,-23.23
 4906dcee960c,2026-12,2026-12-15,Regalos,Itaú UYU,MERPAGO*ATRIX VIS3,MERPAGO*ATRIX,personal,mail,UYU,1163.03,1163.03,1.0000,1163.03
+51adc4a4f3ef,2026-12,2026-12-15,Servicios,Itaú UYU,PAQUETE 2612,"Paquete bancario Itau (782,84 + IVA 67,16 - REDIVA 6,10)",personal,manual,UYU,843.90,843.90,1.0000,843.90
 b36d46182a1f,2026-12,2026-12-15,Super,Cuenta Casa,MONTEVIDEO/CARNICERIA MODELO VIS3,CARNICERIA MODELO,casa,mail,UYU,388.00,388.00,0.5761,223.51
 595b5fdb69d5,2026-12,2026-12-16,Regalos,Deudas,,Regalo mama,split,splitwise,UYU,1026.50,1026.50,1.0000,1026.50
 e05e64d8b1b1,2026-12,2026-12-16,Regalos,Deudas,,Regalo papa,split,splitwise,UYU,505.67,505.67,1.0000,505.67
@@ -4015,7 +4018,8 @@ b9ce6fefe016,2026-12,2026-12-18,Regalos,Itaú UYU,,Regalo (a la cuenta de Lu 310
 8a71de30f337,2026-12,2026-12-19,Comer afuera / Delivery,Deudas,,Burgers y Picada,split,splitwise,UYU,766.66,766.66,1.0000,766.66
 8adef086fbad,2026-12,2026-12-19,Super,Itaú UYU,DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,UYU,260.49,260.49,0.5761,150.06
 ef15bf3ad251,2026-12,2026-12-19,Comer afuera / Delivery,Cuenta Casa,FKDMONTEVIDEO/EL TIMON *HANDY*0VIS3,EL TIMON *HANDY*0,casa,mail,UYU,716.07,716.07,0.5761,412.49
-73577a00bf07,2026-12,2026-12-20,Regalos,Itaú UYU,cuenta 1941044 (Itau),Regalo USD 150 (a la cuenta Itau 1941044): 100 mios y 50 de Lu por Splitwise,personal,mail,USD,100.00,4033.00,1.0000,4033.00
+6d61a6659fed,2026-12,2026-12-20,Comer afuera / Delivery,Itaú UYU,cuenta 1001559731208 (Mercado Pago),a cuenta 1001559731208 Mercado Pago,personal,mail,UYU,359.00,359.00,1.0000,359.00
+73577a00bf07,2026-12,2026-12-20,Regalos,Itaú UYU,cuenta 1941044 (Itau),Regalo USD 150 (a la cuenta Itau 1941044): 100 mios y 50 de Lu por Splitwise,personal,mail,UYU,4240.00,4240.00,1.0000,4240.00
 7ee52ed88cb9,2026-12,2026-12-20,Comer afuera / Delivery,Cuenta Casa,Facu Dominguez,lu y joaco,casa,mail,UYU,2474.25,2474.25,0.5761,1425.30
 898be4bb43da,2026-12,2026-12-20,Regalos,Deudas,,Regalo mama 2,split,splitwise,UYU,333.34,333.34,1.0000,333.34
 cfb6e965b3e3,2026-12,2026-12-20,Comer afuera / Delivery,Cuenta Casa,Brota Viandas,joaquin guerra,casa,mail,UYU,5900.00,5900.00,0.5761,3398.72
@@ -4070,6 +4074,7 @@ f535492440ee,2026-12,2026-12-30,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/D
 1372804ebc27,2026-12,2026-12-31,Salidas & ocio,Cuenta Casa,MONTEVIDEO/MERPAGO*PAGSEGURO VIS3,PagSeguro: juegos para la casa,casa,mail,UYU,464.26,464.26,0.5761,267.44
 94a7f9f7bb4e,2026-12,2026-12-31,Croqueta,Santander Platinum,POROTINO PETSHO,POROTINO PETSHO,casa,mail,UYU,4600.00,4600.00,0.5761,2649.85
 9f1e6eeb0070,2026-12,2026-12-31,Super,Santander Platinum,DISCO N× 1,DISCO N× 1,casa,mail,UYU,2204.25,2204.25,0.5761,1269.77
+6b99e8d7240e,2027-01,2026-12-30,Educación,Itaú UYU,ORT,ORT cuota de enero adelantada (factura 1536726; extracto Itau),personal,manual,UYU,28874.00,28874.00,1.0000,28874.00
 8e242553a9b3,2027-01,2027-01-09,Salud,Itaú Infinite,ORTOPEDIA BIOHEALT MONTE,Ortopedia Biohealth cuota 3/3 (10.300 en 3 cuotas; cargada por adelantado),personal,manual,UYU,3433.34,3433.34,1.0000,3433.34
 e4b00b0a0e20,2027-01,2027-01-25,Croqueta,Santander Platinum,UVET H CUOTA 02 03,Hospital veterinario de Croqueta (Uvet) cuota 2/3 de 9130 (cargada por adelantado),casa,manual,UYU,3043.33,3043.33,0.5761,1753.12
 035fb5e07fa2,2027-01,2027-01-26,Croqueta,Santander Platinum,UVET H CUOTA 02 03,Hospital veterinario de Croqueta (Uvet) cuota 2/3 de 3000 (cargada por adelantado),casa,manual,UYU,1000.00,1000.00,0.5761,576.05

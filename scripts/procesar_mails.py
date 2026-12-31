@@ -560,7 +560,12 @@ def main():
         texto = f"{titular} {concepto}"
         motivos = []
         es_lu = re.search(r"\blu\b", titular, re.I)
-        if (re.search(r"mercado pago", titular, re.I) and not es_lu) \
+        # Mercado Pago fue el fondo de la casa solo hasta el 12/7/2026 (despues
+        # volvio a la Cuenta Casa de Santander): una transferencia posterior a una
+        # cuenta de Mercado Pago es un pago a un tercero, no un aporte (los 359
+        # del 20/12/2026 entraron como aporte por esta regla).
+        mp_fondo_casa = (r.get("fecha") or "") <= "2026-07-12"
+        if (re.search(r"mercado pago", titular, re.I) and not es_lu and mp_fondo_casa) \
                 or re.search(r"\bcasa\b", concepto, re.I):
             # regla 1: aporte a la cuenta casa. 'Lu Mercado Pago' es la cuenta de
             # Lu, no la casa: va a la regla 2 (juguetes de Croqueta del 9/11/2026

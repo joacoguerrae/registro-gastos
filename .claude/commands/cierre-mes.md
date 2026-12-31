@@ -120,3 +120,19 @@ Series de cuotas vivas a ago-2026: **ORT** cuota 18/24 en agosto → quedan 6 (h
 **Un aviso del fin de semana + la línea del extracto del lunes = duplicado** (Viejo Molino 513,44: aviso 31/10, extracto 3/11). Antes de `--insertar`, mover la `fecha` del aviso o borrar después la insertada.
 
 **Presupuesto de la casa del mes siguiente** (desde dic-2026): al cerrar, proponerle a Joaco el gasto esperado por rubro (fijos de `config/gastos_fijos.csv` + variable del mes) y cargarlo en `config/presupuesto_casa.csv` como TOTAL de la casa. Es aparte de `data/presupuesto.csv`, que es la parte de Joaco. Diciembre 2026: 79.000, con topes de 10.000 en Croqueta y en Comer afuera puestos por Joaco.
+
+## Aprendido en el cierre de diciembre 2026 (31/12)
+
+**Un aviso de una tarjeta que no esta en `config/cuentas.csv` se descarta EN SILENCIO** (queda solo en `data/staging/procesados.csv` como `tarjeta desconocida NNNN`). La Itau Infinite repuesta por extravio (5056) perdio 5 compras del 19 al 27/12 y aparecieron recien en el estado PDF. En cada cierre: `grep "tarjeta desconocida" data/staging/procesados.csv`, mapear el sufijo nuevo y `procesar_mails.py --reprocesar`.
+
+**Compras en cuotas en el estado ("CUOTA 01 03")**: el aviso trae el total pero la tarjeta factura un tercio por mes. Se registra la cuota 1 en el mes y las otras dos con `gastos.py gasto` fechadas en los meses siguientes, "cargada por adelantado" (Ortopedia Biohealth nov-2026, hospital Uvet de Croqueta dic-2026). Asi la Platinum cuadra contra el estado y el gasto de la casa se reparte en los meses en que se paga.
+
+**Transferencias a Mercado Pago ya no son aporte**: la regla 1 de `procesar_mails` las tomaba como aporte a la Cuenta Casa porque el fondo estuvo en Mercado Pago hasta el 12/7/2026. Ahora vale solo hasta esa fecha (359 del 20/12 = comer afuera de Joaco).
+
+**La Cuenta Casa tiene subcuenta en dolares** (nro 005101176810, desde el 29/12): en el ledger es `Cuenta Casa` con moneda USD (el catalogo prohibe nombres `<cuenta> USD`); en `saldos_reales.csv` va como `Cuenta Casa USD`. Un pase de Joaco hacia ahi cuenta como aporte (cierre_casa toma toda transferencia a `Cuenta Casa`).
+
+**Prestamo de la madre de Lu** (12.000 el 28/12/2026, para Croqueta): cuenta virtual `Prestamo madre de Lu`, de la casa por `cuentas_casa_desde`. El prestamo y cada devolucion son transferencias entre cuentas de la casa: no son aporte ni gasto. El saldo negativo de esa cuenta = lo que falta devolver.
+
+**`gastos.py borrar` sobre filas de Splitwise**: desde el 31/12 `sync_splitwise` respeta `data/fuentes/borrados.csv` (antes las volvia a meter y el test de idempotencia fallaba). Usarlo para pagos de Splitwise que se netearon entre grupos sin plata real.
+
+**Los dos `.xls` de Itau pueden ser la misma cuenta**: en diciembre llegaron dos exports de la caja USD. Antes de cruzar, mirar el `Nro de cuenta` (4174405 pesos, 4174411 dolares) y el saldo final de cada uno.

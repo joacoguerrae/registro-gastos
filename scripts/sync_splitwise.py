@@ -597,6 +597,16 @@ def main():
         else:
             stats["omitido_sin_regla"] += 1
 
+    # --- respetar las bajas registradas (gastos.py borrar): sin esto, cada sync
+    # volvia a meter en el ledger una fila de Splitwise dada de baja y solo el
+    # merge la sacaba (el sync no era idempotente; pago neteado de Rodrigo 31/12/2026)
+    borrados = fuentes.leer_borrados()
+    if borrados:
+        omitidos = [r for r in nuevos if r["id"] in borrados]
+        if omitidos:
+            stats["omitido_dado_de_baja"] += len(omitidos)
+            nuevos = [r for r in nuevos if r["id"] not in borrados]
+
     # --- aplicar resoluciones (overrides) a las filas nuevas y persistir ---
     for r in nuevos:
         for campo, valor in overrides.get(r["id"], {}).items():

@@ -5458,24 +5458,33 @@ b6b4d62bdff8,2026-11-30,2026-11,gasto,1729.18,UYU,1729.18,Cuenta Casa,,Croqueta,
 c9132abe9fad,2026-11-30,2026-11,gasto,244.92,UYU,244.92,Itaú UYU,,Super,,DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,personal,mail,confirmado,1,1a22d477b3ca01c7
 f32450955180,2026-11-30,2026-11,gasto,-843.91,UYU,-843.91,Itaú UYU,,Servicios,,DEV.PAQUETE,"Devolucion del paquete bancario Itau (782,84 + IVA 67,17 - REDIVA 6,10; extracto Itau)",personal,manual,confirmado,1,gasto-2026-11-30-843.91-devolucion-del-paquete-banca
 31a9d341332f,2026-12-01,2026-12,gasto,709.00,UYU,709.00,Itaú UYU,,Compras personales,,MERPAGO*MERCADOLIBRE VIS3,MERPAGO*MERCADOLIBRE,personal,mail,confirmado,1,1a23449973273763
+4235af981eea,2026-12-01,2026-12,ingreso,11.62,UYU,11.62,Itaú UYU,,Devoluciones & cashback,,REDIVA 19210,"REDIVA 19210 de MERCADOLIBRE (devolucion de IVA, extracto Itau)",personal,manual,confirmado,1,ingreso-2026-12-01-11.62-rediva-19210-de-mercadolibre
+51fc7b47fd34,2026-12-01,2026-12,gasto,28874.00,UYU,28874.00,Itaú UYU,,Educación,,ORT,ORT cuota de diciembre (factura 1507879; extracto Itau),personal,manual,confirmado,1,gasto-2026-12-01-28874.00-ort-cuota-de-diciembre-factu
+596efbd43649,2026-12-01,2026-12,ingreso,45.85,UYU,45.85,Itaú UYU,,Devoluciones & cashback,,REDIVA 19210,"REDIVA 19210 de WIKIMSCULOS (devolucion de IVA, extracto Itau)",personal,manual,confirmado,1,ingreso-2026-12-01-45.85-rediva-19210-de-wikimsculos
 6545d6426c49,2026-12-01,2026-12,transferencia,23311.93,UYU,23311.93,Itaú UYU,Santander Platinum,,,,"Pago estado Platinum (UYU) desde Itau (estado corte 27/11, de Joaco)",interno,manual,confirmado,0,transf-2026-12-01-23311.93-pago-estado-platinum-uyu-des
 8305bc0b251d,2026-12-01,2026-12,gasto,5400.00,UYU,5400.00,Itaú UYU,,Salud,,Silvana Psico,a cuenta 75738100001 BROU,personal,mail,confirmado,1,1a232992ef78e627
+88e87b71e70a,2026-12-01,2026-12,ingreso,146396.00,UYU,146396.00,Itaú UYU,,Sueldo,,CRE. CAMBIOS OP 031903,Sueldo diciembre (CRE. CAMBIOS OP; extracto Itau),personal,manual,confirmado,1,ingreso-2026-12-01-146396.00-sueldo-diciembre-cre-cambios
+8fd4d7c11207,2026-12-01,2026-12,ingreso,87.20,UYU,87.20,Itaú UYU,,Devoluciones & cashback,,REDIVA 19210,"REDIVA 19210 de MEDICINA (devolucion de IVA, extracto Itau)",personal,manual,confirmado,1,ingreso-2026-12-01-87.20-rediva-19210-de-medicina-dev
 932731a4dad6,2026-12-01,2026-12,gasto,4360.00,UYU,4360.00,Itaú UYU,,Salud,,MEDICINA PERSONALIZADVIS3,MEDICINA PERSONALIZAD,personal,mail,confirmado,1,1a23175ec052ae17
+a03aedfe9ce4,2026-12-01,2026-12,ingreso,6678.27,UYU,6678.27,Itaú UYU,,Otros ingresos,,CRE. CAMBIOS OP 045046,Credito CRE. CAMBIOS OP 045046 (extracto Itau),personal,manual,confirmado,1,ingreso-2026-12-01-6678.27-credito-cre-cambios-op-04504
 a5987b0bf037,2026-12-01,2026-12,transferencia,181.97,USD,7338.85,Itaú USD,Santander Platinum,,,,"Pago estado Platinum (USD) desde Itau (TCSANTOL, estado corte 27/11, de Joaco)",interno,manual,confirmado,0,transf-2026-12-01-181.97-pago-estado-platinum-usd-des
-a7352197a66f,2026-12-01,2026-12,transferencia,837.68,USD,33783.63,Itaú UYU,Itaú USD,,,cuenta 4174411,Transferencia a Itaú USD,interno,mail,pendiente,0,1a234616b353ba40
+a7352197a66f,2026-12-01,2026-12,transferencia,837.68,USD,33783.63,Itaú UYU,Itaú USD,,,cuenta 4174411,Transferencia a Itaú USD,interno,mail,confirmado,0,1a234616b353ba40
 ca3bac6e4171,2026-12-01,2026-12,gasto,2797.00,UYU,2797.00,Itaú UYU,,Salud,,MERPAGO*WIKIMSCULOS VIS3,MERPAGO*WIKIMSCULOS,personal,mail,confirmado,1,1a2344c10f3b76da
 d1170faa06f0,2026-12-01,2026-12,transferencia,31000.00,UYU,31000.00,Itaú UYU,Cuenta Casa,,,cuenta 5000001322680,Aporte,interno,mail,confirmado,0,1a23298079c5e13a
+d31bdb109ee1,2026-12-01,2026-12,transferencia,35141.00,UYU,35141.00,Itaú UYU,Itaú USD,,,,"Compra de dolares (pata UYU): 35.141 -> USD 837,68 (la pata USD es a7352197a66f)",interno,manual,confirmado,0,transf-2026-12-01-35141.00-compra-de-dolares-pata-uyu-3
 daa1c45380ba,2026-12-01,2026-12,transferencia,12219.56,UYU,12219.56,Itaú UYU,Itaú Infinite,,,,Pago estado Itaú Infinite (UYU),interno,mail,confirmado,0,1a2329a9b0873815
 f5cd085ae372,2026-12-01,2026-12,gasto,2.05,USD,82.68,Santander Platinum,,Suscripciones,,Google Play – 100 GB (Google One),GOOGLE,personal,mail,confirmado,1,1a231f6604e483f0
 fe72d0dd3090,2026-12-01,2026-12,gasto,221.31,UYU,221.31,Cuenta Casa,,Super,,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,confirmado,1,1a234204cfb90a76
 ffe225527096,2026-12-01,2026-12,transferencia,1031.02,USD,41581.04,Itaú USD,Itaú Infinite,,,,Pago estado Itaú Infinite (USD),interno,mail,confirmado,0,1a2329a9b0873815
 a0521f697a4c,2026-12-02,2026-12,gasto,181.00,UYU,181.00,Cuenta Casa,,Super,,MONTEVIDEO/CARNICERIA MODELO VIS3,CARNICERIA MODELO,casa,mail,confirmado,1,1a2390f36677c24e
 a8dc0cfbfb5e,2026-12-03,2026-12,gasto,486.84,UYU,486.84,Itaú UYU,,Comer afuera / Delivery,,LA ROTISERIA V VIS3,LA ROTISERIA V,personal,mail,confirmado,1,1a23c57a38a2f35f
+0fcad8a3bd10,2026-12-04,2026-12,transferencia,923.61,UYU,923.61,Itaú UYU,Deudas,,,,MVSTI-384873 04/12: parte ajena -> Deudas,interno,manual,confirmado,0,96c5ff316fae-split
 5743f292c115,2026-12-04,2026-12,gasto,3754.00,UYU,3754.00,Cuenta Casa,,Auto,,Martin Rodriguez Garage,garage 801,casa,mail,confirmado,1,1a241e098dcfb817
 592d926f97d1,2026-12-04,2026-12,gasto,2285.00,UYU,2285.00,Cuenta Casa,,Vivienda,,INTERNET/Proyecto PAS,IMM (bimestral) via Proyecto PAS,casa,mail,confirmado,1,1a242adb08ea3698
 5cf0b6f772d6,2026-12-04,2026-12,gasto,2264.00,UYU,2264.00,Cuenta Casa,,Salidas & ocio,,Alema,oso,casa,mail,confirmado,1,1a241dd7ad93254a
 673de4888e36,2026-12-04,2026-12,ingreso,35000.00,UYU,35000.00,Cuenta Casa,,Otros ingresos,,TRANSFERENCIA RECIBIDA 607545TT RECIBIDA  DECAUX TAROCO LUCI,Aporte de Lu 35.000 (4/12) - cuenta por la planilla Carga manual,casa,estado_cuenta,pendiente,0,estado:Cuenta Casa:2026-12-04:35000.00:TRANSFERENCIA RECIBIDA 607545TT RECIBIDA
 7ef6020f231c,2026-12-04,2026-12,gasto,5282.00,UYU,5282.00,Itaú UYU,,Club,,,Club diciembre (a la cuenta de Lu 3103120),personal,mail,confirmado,1,1a241e638712139e
+96c5ff316fae,2026-12-04,2026-12,gasto,923.60,UYU,923.60,Itaú UYU,,Servicios,,MVSTI-384873,"Movistar (factura I-3848737, 1.878 - REDIVA 30,79; extracto Itau)",personal,manual,confirmado,1,gasto-2026-12-04-1847.21-movistar-factura-i-3848737-1
 a2ccf80f3534,2026-12-04,2026-12,gasto,79.52,UYU,79.52,Cuenta Casa,,Vivienda,,COMISION TRANSF INSTANTANEA 480733LE NRR:215797250 GASTOS CO,COMISION TRANSF INSTANTANEA 480733LE NRR:215797250 GASTOS COMUNES VL,casa,estado_cuenta,pendiente,1,estado:Cuenta Casa:2026-12-04:-79.52:COMISION TRANSF INSTANTANEA 480733LE NRR
 d3df70b3380a,2026-12-04,2026-12,gasto,100.00,USD,4033.00,Deudas,,Auto,Coche,,Auto cuota 5,split,splitwise,confirmado,1,sw:xecbe2261f6
 fe34e4e9d700,2026-12-04,2026-12,gasto,21068.00,UYU,21068.00,Cuenta Casa,,Vivienda,,Gastos Comunes VL,801,casa,mail,confirmado,1,1a240ede15a1859c
@@ -5485,7 +5494,6 @@ c2aa676de2d8,2026-12-05,2026-12,gasto,180.00,UYU,180.00,Deudas,,Comer afuera / D
 cb63777a3ea2,2026-12-05,2026-12,gasto,272.46,UYU,272.46,Itaú UYU,,Super,,TIENDA INGLESA VIS3,TIENDA INGLESA,personal,mail,confirmado,1,1a246db91e8be297
 da309a531ea5,2026-12-05,2026-12,gasto,25.00,USD,1008.25,Deudas,,Regalos,General,,Casamiento tina,split,splitwise,confirmado,1,sw:x37cdf33af7
 e9f868212eff,2026-12-05,2026-12,gasto,256.28,UYU,256.28,Deudas,,Comer afuera / Delivery,Licor,,Bebidas pan picada carbon etc,split,splitwise,confirmado,1,sw:x9cb051f26a
-0bf86ca076bd,2026-12-06,2026-12,transferencia,0.02,UYU,0.02,Itaú UYU,Deudas,,,,Pago Splitwise (Caqui Tapa): Joaquin G. pagó German G.,interno,splitwise,confirmado,0,sw:x0c04c19c07
 78f9fd73252e,2026-12-06,2026-12,gasto,51.00,UYU,51.00,Deudas,,Super,General,,Kinko,split,splitwise,confirmado,1,sw:x961181ee4b
 f899846df675,2026-12-06,2026-12,gasto,1005.00,UYU,1005.00,Santander Platinum,,Croqueta,,SUCAN 26 DE MAR,SUCAN 26 DE MAR,casa,mail,confirmado,1,1a24c16efba902a7
 1e738c31f08a,2026-12-07,2026-12,transferencia,500.00,USD,20165.00,Itaú USD,Interactive Brokers,,,cuenta 70003134,Inversion: USD 500 via cuenta Bandes 70003134,interno,mail,confirmado,0,1a250a02c4ff8714
@@ -5510,16 +5518,20 @@ f933f1ac3aa2,2026-12-08,2026-12,gasto,3794.00,UYU,3794.00,Santander Platinum,,Au
 ba2429b6fb1f,2026-12-09,2026-12,gasto,188.51,UYU,188.51,Cuenta Casa,,Super,,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,confirmado,1,1a25cf78fa7bec29
 d73f090f6b03,2026-12-09,2026-12,gasto,590.00,UYU,590.00,Itaú UYU,,Compras personales,,Lucho Royal Barber,a cuenta 8155077 OCA Blue,personal,mail,confirmado,1,1a25c51d8b9c63c4
 ff5d30460066,2026-12-09,2026-12,gasto,531.15,UYU,531.15,Cuenta Casa,,Croqueta,,MONTEVIDEO/POROTINO PETSHOP VIS3,POROTINO PETSHOP,casa,mail,confirmado,1,1a25c56cfa8f4915
+72ccc0114aba,2026-12-10,2026-12,ingreso,2186.50,UYU,2186.50,Itaú UYU,,Otros ingresos,,CRE. CAMBIOS OP 286970,Credito CRE. CAMBIOS OP 286970 (extracto Itau),personal,manual,confirmado,1,ingreso-2026-12-10-2186.50-credito-cre-cambios-op-28697
 ba306373416c,2026-12-10,2026-12,gasto,1465.57,UYU,1465.57,Cuenta Casa,,Regalos,,MONTEVIDEO/MERPAGO*ENIGMAGAMES VIS3,MERPAGO*ENIGMAGAMES,casa,mail,confirmado,1,1a261fcd1161b22a
 d755a94d5b68,2026-12-10,2026-12,gasto,2813.19,UYU,2813.19,Cuenta Casa,,Regalos,,9829089080/PALACIO DE LA MUSICA VIS3,PALACIO DE LA MUSICA,casa,mail,confirmado,1,1a260ada7a74fdcf
 e21c88fdfc90,2026-12-10,2026-12,gasto,304.97,UYU,304.97,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a2627450dbc5b70
+169c38e69a81,2026-12-11,2026-12,ingreso,99724.00,UYU,99724.00,Itaú UYU,,Sueldo,,CRE. CAMBIOS OP 304067,Aguinaldo (CRE. CAMBIOS OP; extracto Itau),personal,manual,confirmado,1,ingreso-2026-12-11-99724.00-aguinaldo-cre-cambios-op-ext
 2c4a9b84f10a,2026-12-11,2026-12,gasto,382.29,UYU,382.29,Deudas,,Comer afuera / Delivery,General,,El rey Dailen,split,splitwise,confirmado,1,sw:x9ddf08b347
+4b8dbd8bf29a,2026-12-11,2026-12,transferencia,87000.00,UYU,87000.00,Itaú UYU,Itaú USD,,,,"Compra de dolares (pata UYU): 87.000 -> USD 2.049,46 (la pata USD es 5b5bc5e36f82)",interno,manual,confirmado,0,transf-2026-12-11-87000.00-compra-de-dolares-pata-uyu-8
 4cb16763854b,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 5e382a8855d5),casa,mail,confirmado,1,1a26406b790ea0d4
 59e13648bc2e,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,UBER,UBER,casa,mail,confirmado,1,1a264058541e9f3b
-5b5bc5e36f82,2026-12-11,2026-12,transferencia,2049.46,USD,82654.72,Itaú UYU,Itaú USD,,,cuenta 4174411,Transferencia a Itaú USD,interno,mail,pendiente,0,1a2661f66b7861d0
+5b5bc5e36f82,2026-12-11,2026-12,transferencia,2049.46,USD,82654.72,Itaú UYU,Itaú USD,,,cuenta 4174411,Transferencia a Itaú USD,interno,mail,confirmado,0,1a2661f66b7861d0
 5e382a8855d5,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a26406569854dba
 68b7c50f3c1b,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a264083313d4b75
 7afb8edd8768,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,Reintegro DLOUBERRIDES (revierte 5e382a8855d5),casa,mail,confirmado,1,1a264080c2f912e3
+a5aab9c4922e,2026-12-11,2026-12,ingreso,350.00,UYU,350.00,Itaú UYU,,Otros ingresos,,CRE. CAMBIOS OP 310522,Credito CRE. CAMBIOS OP 310522 (extracto Itau),personal,manual,confirmado,1,ingreso-2026-12-11-350.00-credito-cre-cambios-op-31052
 aef450f9b17e,2026-12-11,2026-12,gasto,-387.98,UYU,-387.98,Santander Platinum,,Transporte,,UBER,Reintegro UBER (revierte 59e13648bc2e),casa,mail,confirmado,1,1a2640685aea127b
 e1376ad17b09,2026-12-11,2026-12,gasto,387.98,UYU,387.98,Santander Platinum,,Transporte,,DLOUBERRIDES,DLOUBERRIDES,casa,mail,confirmado,1,1a264076f72047f9
 879f1154fda0,2026-12-12,2026-12,gasto,3500.00,UYU,3500.00,Itaú UYU,,Comer afuera / Delivery,,RETIRO CAJERO,"Retiro de cajero (debito Itau 6136) para salir a comer, gasto de la casa",casa,manual,confirmado,1,gasto-2026-12-12-3500.00-retiro-de-cajero-debito-itau
@@ -5534,8 +5546,10 @@ a5c016449278,2026-12-14,2026-12,gasto,1500.00,UYU,1500.00,Cuenta Casa,,Transport
 a7ffa75a9e94,2026-12-14,2026-12,gasto,176.07,UYU,176.07,Itaú UYU,,Super,,TATA 419 VISA CRED VIS3,TATA 419 VISA CRED,personal,mail,confirmado,1,1a276d7f06c27329
 b84f7c237bac,2026-12-14,2026-12,gasto,2102.95,UYU,2102.95,Cuenta Casa,,Servicios,,INTERNET/Proyecto PAS,ANTEL (Proyecto PAS),casa,mail,confirmado,1,1a27449719f6e083
 00b0a4b76516,2026-12-15,2026-12,gasto,1.00,USD,40.33,Santander Platinum,,Viajes,,AIRBNB,AIRBNB,casa,mail,confirmado,1,1a279c3c292ba55e
+1bfb2db743a7,2026-12-15,2026-12,ingreso,19.07,UYU,19.07,Itaú UYU,,Devoluciones & cashback,,REDIVA 19210,"REDIVA 19210 de ATRIX (devolucion de IVA, extracto Itau)",personal,manual,confirmado,1,ingreso-2026-12-15-19.07-rediva-19210-de-atrix-devolu
 288fb85760ac,2026-12-15,2026-12,gasto,-1.00,USD,-40.33,Santander Platinum,,Viajes,,AIRBNB,Reintegro AIRBNB (revierte 00b0a4b76516),casa,mail,confirmado,1,1a279c3da84c90cb
 4906dcee960c,2026-12-15,2026-12,gasto,1163.03,UYU,1163.03,Itaú UYU,,Regalos,,MERPAGO*ATRIX VIS3,MERPAGO*ATRIX,personal,mail,confirmado,1,1a27a9f8f99090c8
+51adc4a4f3ef,2026-12-15,2026-12,gasto,843.90,UYU,843.90,Itaú UYU,,Servicios,,PAQUETE 2612,"Paquete bancario Itau (782,84 + IVA 67,16 - REDIVA 6,10)",personal,manual,confirmado,1,gasto-2026-12-15-843.90-paquete-bancario-itau-782-84
 b36d46182a1f,2026-12-15,2026-12,gasto,388.00,UYU,388.00,Cuenta Casa,,Super,,MONTEVIDEO/CARNICERIA MODELO VIS3,CARNICERIA MODELO,casa,mail,confirmado,1,1a27bed3faa2a7e7
 595b5fdb69d5,2026-12-16,2026-12,gasto,1026.50,UYU,1026.50,Deudas,,Regalos,Regalos,,Regalo mama,split,splitwise,confirmado,1,sw:xcf8253876a
 e05e64d8b1b1,2026-12-16,2026-12,gasto,505.67,UYU,505.67,Deudas,,Regalos,Alimentos,,Regalo papa,split,splitwise,confirmado,1,sw:xc72a82b87b
@@ -5550,15 +5564,15 @@ b9ce6fefe016,2026-12-18,2026-12,gasto,564.00,UYU,564.00,Itaú UYU,,Regalos,,,Reg
 8a71de30f337,2026-12-19,2026-12,gasto,766.66,UYU,766.66,Deudas,,Comer afuera / Delivery,Restaurantes,,Burgers y Picada,split,splitwise,confirmado,1,sw:xc03a0e3aa0
 8adef086fbad,2026-12-19,2026-12,gasto,260.49,UYU,260.49,Itaú UYU,,Super,,DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,confirmado,1,1a28fe2e2e62a8c9
 ef15bf3ad251,2026-12-19,2026-12,gasto,716.07,UYU,716.07,Cuenta Casa,,Comer afuera / Delivery,,FKDMONTEVIDEO/EL TIMON *HANDY*0VIS3,EL TIMON *HANDY*0,casa,mail,confirmado,1,1a28ec526aaa9c6c
-6d61a6659fed,2026-12-20,2026-12,transferencia,359.00,UYU,359.00,Itaú UYU,Cuenta Casa,,,,Aporte,interno,mail,pendiente,0,1a293ffe69959ccb
-73577a00bf07,2026-12-20,2026-12,gasto,100.00,USD,4033.00,Itaú UYU,,Regalos,,cuenta 1941044 (Itau),Regalo USD 150 (a la cuenta Itau 1941044): 100 mios y 50 de Lu por Splitwise,personal,mail,confirmado,1,1a293fd355dd3e1b
+6d61a6659fed,2026-12-20,2026-12,gasto,359.00,UYU,359.00,Itaú UYU,,Comer afuera / Delivery,,cuenta 1001559731208 (Mercado Pago),a cuenta 1001559731208 Mercado Pago,personal,mail,confirmado,1,1a293ffe69959ccb
+73577a00bf07,2026-12-20,2026-12,gasto,4240.00,UYU,4240.00,Itaú UYU,,Regalos,,cuenta 1941044 (Itau),Regalo USD 150 (a la cuenta Itau 1941044): 100 mios y 50 de Lu por Splitwise,personal,mail,confirmado,1,1a293fd355dd3e1b
 7ee52ed88cb9,2026-12-20,2026-12,gasto,2474.25,UYU,2474.25,Cuenta Casa,,Comer afuera / Delivery,,Facu Dominguez,lu y joaco,casa,mail,confirmado,1,1a295f905a8c135f
 898be4bb43da,2026-12-20,2026-12,gasto,333.34,UYU,333.34,Deudas,,Regalos,Regalos,,Regalo mama 2,split,splitwise,confirmado,1,sw:xef8ac0b33d
 cfb6e965b3e3,2026-12-20,2026-12,gasto,5900.00,UYU,5900.00,Cuenta Casa,,Comer afuera / Delivery,,Brota Viandas,joaquin guerra,casa,mail,confirmado,1,1a29447fe3cd759c
 d710f94c56fb,2026-12-20,2026-12,gasto,854.00,UYU,854.00,Santander Platinum,,Regalos,,SANDER LIMITADA,SANDER LIMITADA,casa,mail,confirmado,1,1a295f34d93698ed
 d8f8fb3b0b23,2026-12-20,2026-12,gasto,201.01,USD,8106.73,Itaú Infinite,,Viajes,,JETSMART SANTI,JETSMART SANTI,personal,mail,confirmado,1,1a2947f489e0c0d0
 d909730b83f6,2026-12-20,2026-12,gasto,560.66,UYU,560.66,Cuenta Casa,,Comer afuera / Delivery,,MONTEVIDEO/HELADERIA DON ANTONIOVIS3,HELADERIA DON ANTONIO,casa,mail,confirmado,1,1a29594661a14d60
-f357780fb9db,2026-12-20,2026-12,transferencia,50.00,USD,2016.50,Itaú UYU,Deudas,,,,cuenta 1941044 (Itau) 20/12: parte ajena -> Deudas,interno,manual,confirmado,0,73577a00bf07-split
+f357780fb9db,2026-12-20,2026-12,transferencia,2120.00,UYU,2120.00,Itaú UYU,Deudas,,,,cuenta 1941044 (Itau) 20/12: parte ajena -> Deudas,interno,manual,confirmado,0,73577a00bf07-split
 0668f4f4d40d,2026-12-21,2026-12,gasto,913.08,UYU,913.08,Cuenta Casa,,Super,,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,confirmado,1,1a29a9092d8149a7
 0e930973c414,2026-12-21,2026-12,gasto,1700.00,UYU,1700.00,Cuenta Casa,,Casa & hogar,,Yova,joaco y lu,casa,mail,confirmado,1,1a29a87e59019495
 ae704b37be75,2026-12-21,2026-12,gasto,347.00,UYU,347.00,Cuenta Casa,,Super,,MONTEVIDEO/CARNICERIA MODELO VIS3,CARNICERIA MODELO,casa,mail,confirmado,1,1a29a950e2edd479
@@ -5571,7 +5585,6 @@ f9c02b390304,2026-12-21,2026-12,gasto,1349.51,UYU,1349.51,Cuenta Casa,,Croqueta,
 92e35f016004,2026-12-22,2026-12,transferencia,4.33,USD,174.63,Santander Platinum,A cobrar,,,,APPLE.COM/BILL 22/12: parte ajena -> A cobrar,interno,manual,confirmado,0,6a0051c89c98-split-b
 d5c1b45fda0d,2026-12-22,2026-12,gasto,1038.00,UYU,1038.00,Itaú Infinite,,Super,,CARNICERIA MODELO MONTE,CARNICERIA MODELO MONTE,personal,mail,confirmado,1,1a29fdd0a99335e5
 e8c16a03317f,2026-12-22,2026-12,gasto,855.74,UYU,855.74,Cuenta Casa,,Croqueta,,MONTEVIDEO/MERPAGO*SUCAN VIS3,MERPAGO*SUCAN,casa,mail,confirmado,1,1a2a000129d01116
-73a046e06eab,2026-12-23,2026-12,transferencia,838.99,UYU,838.99,Deudas,Itaú UYU,,,,Pago Splitwise de Rodrigo Guerra: Rodrigo G. pagó Joaquin G.,interno,splitwise,pendiente,0,sw:xb2634e1f62
 e121c6b67cf0,2026-12-23,2026-12,gasto,350.00,UYU,350.00,Deudas,,Super,General,,Navidad 2,split,splitwise,confirmado,1,sw:xc560d775d9
 7cfeec70be51,2026-12-24,2026-12,ingreso,100.00,USD,4033.00,Itaú USD,,Otros ingresos,,TRASPASO DE 3103095,Regalo para invertir (TRASPASO DE 3103095); despues pasado a IBKR,personal,manual,confirmado,1,ingreso-2026-12-24-100.00-regalo-para-invertir-traspas
 d7663c05ac6d,2026-12-24,2026-12,transferencia,100.00,USD,4033.00,Itaú USD,Interactive Brokers,,,cuenta 70003134,Inversion: USD 100 via cuenta Bandes 70003134,interno,mail,confirmado,0,1a2aa07a1b95dedb
@@ -5607,7 +5620,9 @@ cae8ffd309e3,2026-12-29,2026-12,gasto,177.00,UYU,177.00,Cuenta Casa,,Super,,MONT
 f17b9b750434,2026-12-29,2026-12,gasto,1072.00,UYU,1072.00,Santander Platinum,,Croqueta,,SUCAN 26 DE MAR,SUCAN 26 DE MAR,casa,mail,confirmado,1,1a2c3984077f02fc
 20d8b816fcef,2026-12-30,2026-12,gasto,1061.31,UYU,1061.31,Itaú UYU,,Croqueta,,FARMACIA EL TUNEL 2 VIS3,Farmacia El Tunel: medicacion de Croqueta,casa,mail,confirmado,1,1a2c889b4bb71e6d
 4636329126fe,2026-12-30,2026-12,gasto,65.48,UYU,65.48,Cuenta Casa,,Comer afuera / Delivery,,MONTEVIDEO/DLO*PedidosYa Extra VIS3,DLO*PedidosYa Extra,casa,mail,confirmado,1,1a2c795df935e7d5
+6b99e8d7240e,2026-12-30,2027-01,gasto,28874.00,UYU,28874.00,Itaú UYU,,Educación,,ORT,ORT cuota de enero adelantada (factura 1536726; extracto Itau),personal,manual,confirmado,1,gasto-2026-12-30-28874.00-ort-cuota-de-enero-adelantad-2
 a065f3872b1c,2026-12-30,2026-12,gasto,101.19,UYU,101.19,Cuenta Casa,,Servicios,,COMISION EDC CTA.CTE.,COMISION EDC CTA.CTE.,casa,estado_cuenta,pendiente,1,estado:Cuenta Casa:2026-12-30:-101.19:COMISION EDC CTA.CTE.
+cf639daa1a5f,2026-12-30,2026-12,ingreso,130625.00,UYU,130625.00,Itaú UYU,,Sueldo,,CRE. CAMBIOS OP 659594,Sueldo enero adelantado (CRE. CAMBIOS OP; extracto Itau),personal,manual,confirmado,1,ingreso-2026-12-30-130625.00-sueldo-enero-adelantado-cre
 d4cd9eef465d,2026-12-30,2026-12,gasto,651.47,UYU,651.47,Cuenta Casa,,Super,,MONTEVIDEO/DLO*PedidosYa Market VIS3,DLO*PedidosYa Market,casa,mail,confirmado,1,1a2c793708250fb1
 dab2f6f06c20,2026-12-30,2026-12,gasto,298.03,UYU,298.03,Cuenta Casa,,Super,,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,confirmado,1,1a2c91b0dff52e07
 f535492440ee,2026-12-30,2026-12,gasto,35.00,UYU,35.00,Cuenta Casa,,Comer afuera / Delivery,,MONTEVIDEO/DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,casa,mail,confirmado,1,1a2c7b548c4cd1a9

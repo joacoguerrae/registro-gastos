@@ -336,18 +336,10 @@ e36de4c3c9b1,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (20
 2804653c8895,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-27 USD 1.00 AIRBNB) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
 50c1d110a3c6,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-27 USD -1.00 Reintegro AIRBNB (revierte 2804653c8895)) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
 82173839a95e,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-27 USD 0.54 SEGURO SALDO DEUDOR) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
-140c525044d3,sin_categoria,establecimiento 'MERPAGO*BALMOHKURUGUAY MONTE' sin regla,2026-12-31,1
-d8f8fb3b0b23,tc_estimado,USD 201.01 x tc 40.33 = 8106.73 UYU (corrige Fase 3),2026-12-31,1
-d8f8fb3b0b23,sin_categoria,establecimiento 'JETSMART SANTI' sin regla,2026-12-31,1
-1372804ebc27,sin_categoria,establecimiento 'MONTEVIDEO/MERPAGO*PAGSEGURO VIS3' sin regla,2026-12-31,1
-110d404346b3,sin_categoria,establecimiento 'MERCADO PAGO' sin regla,2026-12-31,1
-0b9e039807dc,sin_categoria,establecimiento 'Montevideo/BENITO MINIMARKET VIS3' sin regla,2026-12-31,1
-a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-31,
-5b5bc5e36f82,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 2049.46: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-31,
 a065f3872b1c,sin_categoria,"Cuenta Casa COMISION EDC CTA.CTE. (del extracto, sin aviso por mail)",2026-12-31,1
 a5c016449278,sin_categoria,"Cuenta Casa DEBITO OPERACION EN BANCA DIGITAL STM       REC RECARGAS S (del extracto, sin aviso por mail)",2026-12-31,1
 673de4888e36,ingreso_a_clasificar,Cuenta Casa 2026-12-04 35000.00 UYU: TRANSFERENCIA RECIBIDA 607545TT RECIBIDA  DECAUX TAROCO LUCI -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-31,1
-6d61a6659fed,sin_respaldo_estado,fila del ledger sin linea en el extracto de Cuenta Casa 2026-12,2026-12-31,
+6d61a6659fed,sin_respaldo_estado,fila del ledger sin linea en el extracto de Cuenta Casa 2026-12,2026-12-31,1
 9c4fc0c40daf,splitwise_revisar,"export Splitwise Osuly: 2026-11-23 'Amazon' USD 40.20 -- anterior al ultimo sync de la API y sin gasto equivalente en el cache: NO se inserto. Si es un gasto cargado tarde, cargarlo a mano",2026-12-31,1
 c2aa676de2d8,sin_categoria,gasto Splitwise 'Freddo' (Caqui Tapa) sin regla,2026-12-31,1
 aa3f01330022,sin_categoria,gasto Splitwise 'Carne' (Caqui Tapa) sin regla,2026-12-31,1
@@ -356,15 +348,19 @@ aa3f01330022,sin_categoria,gasto Splitwise 'Carne' (Caqui Tapa) sin regla,2026-1
 0a3d629e8c7d,sin_categoria,gasto Splitwise 'Eso' (Caqui Tapa) sin regla,2026-12-31,1
 e1f9b337096f,sin_categoria,gasto Splitwise 'Bizo' (Hermanos De Agus Y Marian) sin regla,2026-12-31,1
 780ccec8cd51,split_a_cargar,"Splitwise sw:x8b6b3f6577 'Peajes' UYU 900.00 (2026-12-15): yo pague 900.00, mi parte 450.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,
-ff6a59757ebe,split_a_cargar,"Splitwise sw:xe940691274 'Comida navidad' UYU 1960.00 (2026-12-23): yo pague 1960.00, mi parte 980.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,
+ff6a59757ebe,split_a_cargar,"Splitwise sw:xe940691274 'Comida navidad' UYU 1960.00 (2026-12-23): yo pague 1960.00, mi parte 980.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,1
 e121c6b67cf0,sin_categoria,gasto Splitwise 'Navidad 2' (Hermanos De Agus Y Marian) sin regla,2026-12-31,1
-cd67893b14e5,split_a_cargar,"Splitwise sw:xeed2b738f8 'Deuda otro grupo' UYU 830.00 (2026-12-23): yo pague 830.00, mi parte 0.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,
+cd67893b14e5,split_a_cargar,"Splitwise sw:xeed2b738f8 'Deuda otro grupo' UYU 830.00 (2026-12-23): yo pague 830.00, mi parte 0.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,1
 3a3104c7d439,split_a_cargar,"Splitwise sw:x7e66c92458 'Youtube' USD 21.60 (2026-12-26): yo pague 21.60, mi parte 10.80 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,
-4dda007d97ed,split_a_cargar,"Splitwise sw:xfd7f5a99d1 'Raviolada' UYU 2000.00 (2026-12-31): yo pague 2000.00, mi parte 1000.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,
-6c121356ea1f,split_a_cargar,"Splitwise sw:xb15b44db71 'Tigo' UYU 1847.21 (2026-12-04): yo pague 1847.21, mi parte 923.60 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,
-73a046e06eab,transferencia_a_clasificar,"pago Splitwise recibido UYU 838.99 (2026-12-23, Rodrigo Guerra): confirmar a que cuenta entro",2026-12-31,
+4dda007d97ed,split_a_cargar,"Splitwise sw:xfd7f5a99d1 'Raviolada' UYU 2000.00 (2026-12-31): yo pague 2000.00, mi parte 1000.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,1
+6c121356ea1f,split_a_cargar,"Splitwise sw:xb15b44db71 'Tigo' UYU 1847.21 (2026-12-04): yo pague 1847.21, mi parte 923.60 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,1
+73a046e06eab,transferencia_a_clasificar,"pago Splitwise recibido UYU 838.99 (2026-12-23, Rodrigo Guerra): confirmar a que cuenta entro",2026-12-31,1
 d3df70b3380a,tc_estimado,USD 100.00 x tc 40.33 = 4033.00 UYU,2026-12-31,1
 d3df70b3380a,sin_categoria,gasto Splitwise 'Auto cuota 5' (Osuly) sin regla,2026-12-31,1
 da309a531ea5,tc_estimado,USD 25.00 x tc 40.33 = 1008.25 UYU,2026-12-31,1
 da309a531ea5,sin_categoria,gasto Splitwise 'Casamiento tina' (Osuly) sin regla,2026-12-31,1
 a528405f1cf0,split_a_cargar,"Splitwise sw:x87c71795c2 'Casamiento Manu' USD 150.00 (2026-12-26): yo pague 150.00, mi parte 100.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,1
+a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-31,1
+5b5bc5e36f82,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 2049.46: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-31,1
+6d61a6659fed,transferencia_a_clasificar,"a 'cuenta 1001559731208 (Mercado Pago)', concepto '', UYU 359.00: sin categoria",2026-12-31,1
+9c4fc0c40daf,split_a_cargar,"Splitwise sw:x44e2fd4b3c 'Amazon' USD 40.20 (2026-11-23): yo pague 40.20, mi parte 0.00 — SIN cargo del ledger que matchee (total +-1%, +-3 dias)",2026-12-31,1

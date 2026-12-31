@@ -2,16 +2,17 @@
   "borrados": {
     "estado_cuenta": 18,
     "mail": 4,
-    "manual": 3
+    "manual": 3,
+    "splitwise": 2
   },
   "por_origen": {
     "1money": 3060,
     "carga_manual": 23,
     "estado_cuenta": 147,
     "mail": 704,
-    "manual": 154,
+    "manual": 171,
     "planilla_casa": 1465,
-    "splitwise": 73
+    "splitwise": 71
   },
-  "total": 5626
+  "total": 5641
 }
