@@ -817,3 +817,4 @@ message_id,fecha_mail,handler,resultado,id_ledger,detalle,dedupe_key,procesado_e
 1a29bb51c1fb3647,2026-12-22T03:04:13Z,factura,factura,,"DirecTV 1765.00 venc  (informativo, no toca ledger)",,2026-12-31T23:15:00+00:00
 1a2cb710026682c6,2026-12-31T09:31:40Z,ignorado,ignorado,,info-mail@itau.com.uy | Envio de estado de cuenta Visa Itau,,2026-12-31T23:15:00+00:00
 1a2ce4580c346f72,2026-12-31T22:42:59Z,ignorado,estado_cuenta_pendiente_f3,,envio@tuestadodecuenta.santander.com.uy | Estado de Cuenta Santander VISA,,2026-12-31T23:22:30+00:00
+1a2ce73dcd5638ca,2026-12-31T23:33:49Z,transferencia_itau,insertado,020c2ff26944,4411 UYU 55000.00 -> 5000001322680 Santander -> Itaú USD/transferencia/interno/(sin categoria),,2026-12-31T23:34:21+00:00
