@@ -1779,3 +1779,38 @@ eb68bc485889,motivo_resuelto,transferencia_a_clasificar,"panel de hemopatogenos 
 20d8b816fcef,categoria,Croqueta,"Joaco 30/12: es para Croqueta, gasto de la casa",2026-12-30
 20d8b816fcef,ambito,casa,"Joaco 30/12: es para Croqueta, gasto de la casa",2026-12-30
 20d8b816fcef,descripcion,Farmacia El Tunel: medicacion de Croqueta,"Joaco 30/12: es para Croqueta, gasto de la casa",2026-12-30
+08585a449c72,motivo_resuelto,sin_respaldo_estado,del estado anterior (corte 28/10),2026-12-31
+b9f210ca4d87,motivo_resuelto,sin_respaldo_estado,del estado anterior (corte 28/10),2026-12-31
+557f4eec08f4,motivo_resuelto,sin_respaldo_estado,del estado anterior (corte 28/10),2026-12-31
+c49431b7f0e2,motivo_resuelto,sin_respaldo_estado,del estado anterior (corte 28/10),2026-12-31
+8aa236f89a86,motivo_resuelto,sin_respaldo_estado,mitad propia del split La Pasiva: el estado trae el total,2026-12-31
+266bcd618e79,motivo_resuelto,sin_respaldo_estado,"parte propia del split YouTube: el estado trae el total 26,78",2026-12-31
+82173839a95e,motivo_resuelto,sin_respaldo_estado,el estado lo trae el 23/11; se borro la linea insertada 26c5d4961b4a,2026-12-31
+0beb385a728c,motivo_resuelto,sin_respaldo_estado,"retencion de Uber y su reintegro: netean 0, el estado no los trae",2026-12-31
+934e0d4fedca,motivo_resuelto,sin_respaldo_estado,"retencion de Uber y su reintegro: netean 0, el estado no los trae",2026-12-31
+068e5034790e,motivo_resuelto,sin_respaldo_estado,"retencion de Uber y su reintegro: netean 0, el estado no los trae",2026-12-31
+337be97dd361,motivo_resuelto,sin_respaldo_estado,"retencion de Uber y su reintegro: netean 0, el estado no los trae",2026-12-31
+525bff9992a4,motivo_resuelto,sin_respaldo_estado,"retencion de Uber y su reintegro: netean 0, el estado no los trae",2026-12-31
+e36de4c3c9b1,motivo_resuelto,sin_respaldo_estado,"retencion de Uber y su reintegro: netean 0, el estado no los trae",2026-12-31
+2804653c8895,motivo_resuelto,sin_respaldo_estado,verificacion de Airbnb USD 1 y su reintegro: netean 0,2026-12-31
+50c1d110a3c6,motivo_resuelto,sin_respaldo_estado,verificacion de Airbnb USD 1 y su reintegro: netean 0,2026-12-31
+140c525044d3,categoria,Compras personales,Joaco 31/12: Balmohk es ropa mia,2026-12-31
+140c525044d3,motivo_resuelto,sin_categoria,Joaco 31/12: Balmohk es ropa mia,2026-12-31
+d8f8fb3b0b23,categoria,Viajes,"Joaco 31/12: pasaje JetSMART, viajes mio",2026-12-31
+d8f8fb3b0b23,motivo_resuelto,sin_categoria,"Joaco 31/12: pasaje JetSMART, viajes mio",2026-12-31
+d8f8fb3b0b23,motivo_resuelto,tc_estimado,"Itau no cobra recargo sobre USD; el estado confirma 201,01",2026-12-31
+c56194ddd357,ambito,casa,"Joaco 31/12: Tienda Inglesa, 1000 de mi hermano (Splitwise) y el resto casa",2026-12-31
+110d404346b3,categoria,Croqueta,"Joaco 31/12: Mercado Pago, Croqueta",2026-12-31
+110d404346b3,motivo_resuelto,sin_categoria,"Joaco 31/12: Mercado Pago, Croqueta",2026-12-31
+1372804ebc27,categoria,Salidas & ocio,"Joaco 31/12: PagSeguro, juegos para casa",2026-12-31
+1372804ebc27,descripcion,PagSeguro: juegos para la casa,"Joaco 31/12: PagSeguro, juegos para casa",2026-12-31
+1372804ebc27,motivo_resuelto,sin_categoria,"Joaco 31/12: PagSeguro, juegos para casa",2026-12-31
+0b9e039807dc,categoria,Super,minimarket con la Cuenta Casa: Super casa,2026-12-31
+0b9e039807dc,motivo_resuelto,sin_categoria,minimarket con la Cuenta Casa: Super casa,2026-12-31
+0a8ae5382162,monto,342.85,split: tu parte 342.85 + Deudas 980.00 = 1322.85 UYU,2026-12-31
+0a8ae5382162,monto_uyu,342.85,split: 342.85 de 1322.85 UYU,2026-12-31
+0a8ae5382162,motivo_resuelto,split_a_cargar,split: tu parte 342.85 + Deudas 980.00 = 1322.85 UYU,2026-12-31
+c56194ddd357,monto,1619.70,split: tu parte 1619.70 + Deudas 1000.00 = 2619.70 UYU,2026-12-31
+c56194ddd357,monto_uyu,1619.70,split: 1619.70 de 2619.70 UYU,2026-12-31
+c56194ddd357,motivo_resuelto,split_a_cargar,split: tu parte 1619.70 + Deudas 1000.00 = 2619.70 UYU,2026-12-31
+8db20335dedd,mes,2026-12,devolucion en el estado de diciembre; noviembre ya esta cerrado,2026-12-31

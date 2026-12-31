@@ -1,6 +1,6 @@
 {
   "borrados": {
-    "estado_cuenta": 15,
+    "estado_cuenta": 18,
     "mail": 4,
     "manual": 3
   },
@@ -8,10 +8,10 @@
     "1money": 3060,
     "carga_manual": 23,
     "estado_cuenta": 142,
-    "mail": 699,
-    "manual": 131,
+    "mail": 704,
+    "manual": 137,
     "planilla_casa": 1465,
     "splitwise": 56
   },
-  "total": 5576
+  "total": 5587
 }

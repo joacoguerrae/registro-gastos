@@ -321,8 +321,26 @@ fdb352ffb77e,ingreso_a_clasificar,Santander UYU 2026-11-09 200.00 UYU: CREDITO O
 a676c6a665cd,sin_categoria,"Santander USD COMPRA CON TARJETA DEBITO MERPAGO.MELI, MONTEVIDEO TARJ: ### (del extracto, sin aviso por mail)",2026-12-01,1
 6322b2d9d9d0,ingreso_a_clasificar,Santander USD 2026-11-09 0.05 USD: ABONO POR TRASPASO CTA.COMBINADA TRASPASO CON LA CUENTA N. 0 -- Sueldo / Otros ingresos / Devoluciones & cashback / transferencia interna?,2026-12-01,1
 e5d4df0e0db7,formato_nuevo,comunicaciones@itau.com.uy | 'Aviso de consumo aprobado con tarjeta de débito' -> ValueError: aviso Itau: layout desconocido (ni credito ni debito),2026-12-13,1
-a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-29,
-5b5bc5e36f82,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 2049.46: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-29,
-1372804ebc27,sin_categoria,establecimiento 'MONTEVIDEO/MERPAGO*PAGSEGURO VIS3' sin regla,2026-12-31,
-110d404346b3,sin_categoria,establecimiento 'MERCADO PAGO' sin regla,2026-12-31,
-0b9e039807dc,sin_categoria,establecimiento 'Montevideo/BENITO MINIMARKET VIS3' sin regla,2026-12-31,
+08585a449c72,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-10-26 UYU 360.99 DLOUBERRIDES) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+b9f210ca4d87,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-10-26 UYU 340.99 UBER) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+557f4eec08f4,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-10-28 USD 0.44 SEGURO SALDO DEUDOR) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+c49431b7f0e2,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-10-28 UYU 30.73 SEGURO SALDO DEUDOR) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+8aa236f89a86,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-10-30 UYU 1158.55 LA PASIVA CARRA) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+0beb385a728c,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-07 UYU -7160.00 Reintegro DLOUBERRIDES (revierte 934e0d4fedca)) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+934e0d4fedca,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-07 UYU 7160.00 DLOUBERRIDES) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+068e5034790e,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-08 UYU 429.93 DLOUBERRIDES) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+337be97dd361,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-08 UYU -429.93 Reintegro DLOUBERRIDES (revierte 068e5034790e)) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+525bff9992a4,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-08 UYU 429.93 DLOUBERRIDES) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+e36de4c3c9b1,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-08 UYU -429.93 Reintegro DLOUBERRIDES (revierte 068e5034790e)) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+266bcd618e79,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-22 USD 9.45 APPLE.COM/BILL) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+2804653c8895,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-27 USD 1.00 AIRBNB) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+50c1d110a3c6,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-27 USD -1.00 Reintegro AIRBNB (revierte 2804653c8895)) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+82173839a95e,sin_respaldo_estado,Santander Platinum 2026-11: fila del ledger (2026-11-27 USD 0.54 SEGURO SALDO DEUDOR) sin linea correspondiente en el estado de cuenta (posible reversa/duplicado),2026-12-31,1
+140c525044d3,sin_categoria,establecimiento 'MERPAGO*BALMOHKURUGUAY MONTE' sin regla,2026-12-31,1
+d8f8fb3b0b23,tc_estimado,USD 201.01 x tc 40.33 = 8106.73 UYU (corrige Fase 3),2026-12-31,1
+d8f8fb3b0b23,sin_categoria,establecimiento 'JETSMART SANTI' sin regla,2026-12-31,1
+1372804ebc27,sin_categoria,establecimiento 'MONTEVIDEO/MERPAGO*PAGSEGURO VIS3' sin regla,2026-12-31,1
+110d404346b3,sin_categoria,establecimiento 'MERCADO PAGO' sin regla,2026-12-31,1
+0b9e039807dc,sin_categoria,establecimiento 'Montevideo/BENITO MINIMARKET VIS3' sin regla,2026-12-31,1
+a7352197a66f,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 837.68: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-31,
+5b5bc5e36f82,transferencia_a_clasificar,"sale de 'Itaú UYU' (UYU) pero el aviso trae USD 2049.46: cambio de moneda, el debito real en UYU no viene en el mail",2026-12-31,
