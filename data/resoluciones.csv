@@ -1896,3 +1896,12 @@ cd67893b14e5,motivo_resuelto,split_a_cargar,"Deuda otro grupo: reorganizacion en
 020c2ff26944,fecha,2027-01-01,"el giro fue el 31/12 a las 20:33, despues de exportar los extractos que dan los saldos reales del 31/12: se fecha 1/1 para que el saldo estimado y el cierre de enero lo cuenten",2027-01-01
 b7b28bde33ac,monto,1364.76,"Joaco 1/1/2027: la caja Itau USD quedo en 2.099,28 (3.464,04 - 1.364,76)",2027-01-01
 020c2ff26944,motivo_resuelto,transferencia_a_clasificar,"venta de dolares: salieron USD 1.364,76 de Itau USD (b7b28bde33ac), dato de Joaco",2027-01-01
+c0fd11c1bc58,tipo,transferencia,Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01
+c0fd11c1bc58,cuenta,Santander Mastercard,Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01
+c0fd11c1bc58,cuenta_destino,Cuenta Casa,Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01
+c0fd11c1bc58,monto,1954.44,Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01
+c0fd11c1bc58,monto_uyu,1954.44,Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01
+c0fd11c1bc58,categoria,,Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01
+c0fd11c1bc58,ambito,interno,Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01
+c0fd11c1bc58,en_analisis,0,Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01
+c0fd11c1bc58,descripcion,"La Mastercard dada de baja paso su saldo a favor a la Cuenta Casa (1.602 de la cuota anual + 352,44 de IVA devuelto)",Joaco 1/1/2027: el saldo a favor de la Mastercard nos lo pasaron a la cuenta; no es un reintegro de gasto (estaba contado dos veces con la devolucion 452ae715b031),2027-01-01

@@ -2,24 +2,22 @@ mes,concepto,monto
 2026-12,cuenta:Cuenta Casa USD,493.24
 2026-12,cuenta:Cuenta Casa UYU,-7.11
 2026-12,cuenta:Prestamo madre de Lu,-12000.00
-2026-12,cuenta:Santander Mastercard,1602.00
 2026-12,cuenta:Santander Platinum,-38097.99
-2026-12,plata de la casa,-48009.86
+2026-12,plata de la casa,-49611.86
 2026-12,aportes de Lu sin movimiento en la cuenta,0.00
-2026-12,arrastre historico,-109.09
-2026-12,posicion Lu,-17148.50
-2026-12,posicion Joaco,-30970.45
-2026-12,suma de posiciones,-48118.95
+2026-12,arrastre historico,0.00
+2026-12,posicion Lu,-17781.42
+2026-12,posicion Joaco,-31830.44
+2026-12,suma de posiciones,-49611.86
 2026-12,diferencia,0.00
 2027-01,cuenta:Cuenta Casa USD,493.24
 2027-01,cuenta:Cuenta Casa UYU,54992.89
 2027-01,cuenta:Prestamo madre de Lu,-12000.00
-2027-01,cuenta:Santander Mastercard,1602.00
 2027-01,cuenta:Santander Platinum,-44417.99
-2027-01,plata de la casa,670.14
+2027-01,plata de la casa,-931.86
 2027-01,aportes de Lu sin movimiento en la cuenta,0.00
-2027-01,arrastre historico,-109.09
-2027-01,posicion Lu,-19827.84
-2027-01,posicion Joaco,20388.89
-2027-01,suma de posiciones,561.05
+2027-01,arrastre historico,0.00
+2027-01,posicion Lu,-20460.76
+2027-01,posicion Joaco,19528.90
+2027-01,suma de posiciones,-931.86
 2027-01,diferencia,0.00

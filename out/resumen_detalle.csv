@@ -3842,7 +3842,7 @@ f14b50985467,2026-11,2026-11-12,Servicios,BBVA Crédito,BONIF.COMIS.SERVICIO,"BO
 fb49d031909e,2026-11,2026-11-12,Super,Itaú UYU,DISCO NÊ 22 VIS3,DISCO NÊ 22,personal,mail,UYU,80.66,80.66,1.0000,80.66
 7af6c6aaa183,2026-11,2026-11-13,Croqueta,Santander Platinum,SUCAN 26 DE MAR,SUCAN 26 DE MAR,casa,mail,UYU,3755.00,3755.00,0.5761,2163.08
 b402c02344de,2026-11,2026-11-13,Servicios,Itaú UYU,Itau,"Paquete bancario Itau (782,84 + IVA 67,16 - REDIVA 6,10)",personal,manual,UYU,843.90,843.90,1.0000,843.90
-c0fd11c1bc58,2026-11,2026-11-13,Servicios,Cuenta Casa,CREDITO POR DIVERSOS MOTIVOS,CREDITO POR DIVERSOS MOTIVOS,casa,estado_cuenta,UYU,-1954.44,-1954.44,0.5761,-1125.86
+bfb3d3897350,2026-11,2026-11-13,Servicios,Santander Mastercard,DEVOLUCION IVA CUOTA ANUAL,Devolucion del IVA de la cuota anual 1/3 (c59dd92d42b6): vino junto con el saldo a favor que la Mastercard paso a la Cuenta Casa,casa,manual,UYU,-352.44,-352.44,0.5761,-203.02
 de2d5b1288c6,2026-11,2026-11-13,Comer afuera / Delivery,Santander Platinum,DLOPEDIDOSYA P,DLOPEDIDOSYA P,personal,mail,UYU,343.28,343.28,1.0000,343.28
 5c224df96ff2,2026-11,2026-11-14,Comer afuera / Delivery,Santander Platinum,DLOPEDIDOSYA P,DLOPEDIDOSYA P,personal,mail,UYU,15.00,15.00,1.0000,15.00
 667e6be23c38,2026-11,2026-11-14,Comer afuera / Delivery,Santander Platinum,DLOPEDIDOSYA,DLOPEDIDOSYA,personal,mail,UYU,196.82,196.82,1.0000,196.82

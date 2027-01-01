@@ -693,7 +693,7 @@ function renderCasa(){
     const body=ctas.map(r=>tr(NOM[r[0]]||r[0].slice(7),r[1])).join("")
       + tr("= Plata de la casa",val("plata de la casa"),true)
       + (Math.abs(lupend)>=0.005?tr("+ Aportes de Lu cargados en la planilla que todavía no están en la cuenta",lupend):"")
-      + tr("+ Arrastre histórico (semilla de agosto y devoluciones de set–nov)",val("arrastre historico"))
+      + (Math.abs(val("arrastre historico"))>=0.005?tr("+ Arrastre histórico sin repartir",val("arrastre historico")):"")
       + tr(`Suma de posiciones (Lu ${sgn(val("posicion Lu"))} · Vos ${sgn(val("posicion Joaco"))})`,val("suma de posiciones"),true)
       + `<tr class="total"><td>Diferencia</td><td style="text-align:right;color:${ok?'var(--good)':'var(--bad)'}">${ok?'0 ✓':sgn(dif)}</td></tr>`;
     const qc=el("div","card"); qc.appendChild(el("div",null,`<h3>Cuadre con la plata de la casa</h3><div class="sub">${mesLabel(cm)} · la suma de las dos posiciones = lo que hay en las cuentas de la casa menos lo que se debe. Saldos según el ledger: la Cuenta Casa puede diferir del banco por compras que todavía no se debitaron.</div>`));

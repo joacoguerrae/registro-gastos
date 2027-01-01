@@ -241,8 +241,11 @@ def cerrar(mes):
                        + sum(monto_uyu(r) for r in pagos_lu), 2)
 
     # ---------------------------------------------------------- posicion nueva
-    pos_lu = round(pos_lu_prev + aportes_lu - parte_lu, 2)
-    pos_joaco = round(pos_joaco_prev + aportes_joaco - parte_joaco, 2)
+    aj_lu, aj_joaco, aj_notas = ajustes_mes(mes)
+    pos_lu = round(pos_lu_prev + aportes_lu - parte_lu + aj_lu, 2)
+    pos_joaco = round(pos_joaco_prev + aportes_joaco - parte_joaco + aj_joaco, 2)
+    if aj_lu or aj_joaco:
+        notas.append(f"ajuste de posicion Lu {fmt(aj_lu)} / Joaco {fmt(aj_joaco)}")
 
     hoy = dt.date.today().strftime("%Y-%m")
     if mes == hoy:
@@ -294,6 +297,8 @@ def cerrar(mes):
     for r in pagos_lu:
         print(f"  pagado por Lu  {r['fecha']:10s} {fmt(monto_uyu(r)):>12s}  "
               f"{r['cuenta']}  {(r['descripcion'] or r['comercio'])[:50]}")
+    if aj_lu or aj_joaco:
+        print(f"ajuste de posicion: Lu {fmt(aj_lu)} / Joaco {fmt(aj_joaco)}  ({'; '.join(aj_notas)[:90]})")
     print(f"POSICION {mes}: Lu {fmt(pos_lu)} / Joaco {fmt(pos_joaco)}  (positivo = a favor)")
     if notas:
         print("notas: " + "; ".join(notas))
@@ -306,6 +311,21 @@ def cerrar(mes):
 
 
 CONCILIACION = P("out", "conciliacion_casa.csv")
+AJUSTES = P("config", "ajustes_posicion_casa.csv")
+AJUSTES_COLS = ["mes", "ajuste_lu", "ajuste_joaco", "nota"]
+
+
+def ajustes_mes(mes):
+    """Ajustes de posicion decididos por Joaco (config/ajustes_posicion_casa.csv):
+    ej. repartir entre los dos un descuadre historico contra la plata de la casa."""
+    lu = jo = 0.0
+    notas = []
+    for r in leer_csv(AJUSTES, AJUSTES_COLS):
+        if r["mes"] == mes:
+            lu += float(r["ajuste_lu"] or 0)
+            jo += float(r["ajuste_joaco"] or 0)
+            notas.append(r["nota"])
+    return round(lu, 2), round(jo, 2), notas
 PARAMETROS = P("config", "parametros.json")
 
 
@@ -340,6 +360,7 @@ def conciliar_fondo(ledger):
     for r in leer_csv(APORTES_LU, APORTES_COLS) + leer_csv(APORTES_LU_CARGA, APORTES_COLS):
         lu_planilla[r["mes"]] += float(r["monto"] or 0)
 
+    ajustes_acum = 0.0
     filas, saldo = [], defaultdict(float, {k: float(v) for k, v in cfg["base_saldos"].items()})
     lu_aportes = lu_en_cuenta = 0.0
     for mes in meses:
@@ -369,11 +390,14 @@ def conciliar_fondo(ledger):
                         continue
                     saldo[clave(d, r["moneda"])] += v
         lu_aportes += lu_planilla.get(mes, 0.0)
+        aj_lu, aj_jo, _ = ajustes_mes(mes)
+        ajustes_acum = round(ajustes_acum + aj_lu + aj_jo, 2)
         cr = cierres[mes]
         posiciones = round(float(cr["posicion_lu"]) + float(cr["posicion_joaco"]), 2)
         lu_pend = round(lu_aportes - lu_en_cuenta, 2)
         fondo = round(sum(saldo.values()), 2)
-        arrastre = float(cfg["arrastre"])
+        # el arrastre historico deja de existir a medida que se reparte con ajustes
+        arrastre = round(float(cfg["arrastre"]) + ajustes_acum, 2)
         dif = round(posiciones - (fondo + lu_pend + arrastre), 2)
         for k in sorted(saldo):
             if abs(saldo[k]) >= 0.005:
