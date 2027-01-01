@@ -27,6 +27,7 @@ Idempotente: si el mes ya tiene fila en data/cierre_casa.csv la recalcula
 (y avisa si quedan meses posteriores que habria que recerrar).
 """
 import argparse
+from collections import defaultdict
 import csv
 import datetime as dt
 import json
@@ -55,7 +56,7 @@ APORTES_COLS = ["mes", "fecha", "monto", "nota"]
 # movimiento interno, no un aporte (ver handler transferencia_mp).
 # La Santander Mastercard se dio de baja el 27/9/2026 y queda aca a proposito:
 # sacarla cambiaria el calculo de los meses ya cerrados en que se uso.
-from fuentes import CUENTAS_CASA_FIJAS as CUENTAS_CASA, es_cuenta_casa  # + parametros.json > cuentas_casa_desde, por fecha
+from fuentes import CUENTAS_CASA_FIJAS as CUENTAS_CASA, es_cuenta_casa, es_devolucion_casa, cuentas_casa_desde  # + parametros.json > cuentas_casa_desde, por fecha
 # Plata de Lu: un gasto de casa pagado desde aca es aporte de ella, no de Joaco.
 CUENTAS_LU = {"Lu tarjeta", "Lu efectivo"}
 # Aportes de Lu que vienen de la planilla "Carga manual" (leer_carga_manual.py).
@@ -118,9 +119,20 @@ def monto_uyu(r):
 
 
 def gasto_casa_mes(ledger, mes):
-    return [r for r in ledger
-            if r["mes"] == mes and r["tipo"] == "gasto"
-            and r["ambito"] == "casa" and r["en_analisis"] == "1"]
+    """Gastos de la casa del mes. Las devoluciones que entran a una cuenta de la
+    casa (fuentes.es_devolucion_casa) van como gasto NEGATIVO: si no, el banco las
+    tiene y las posiciones no, y el cuadre contra la plata de la casa no cierra."""
+    out = []
+    for r in ledger:
+        if r["mes"] != mes or r["en_analisis"] != "1":
+            continue
+        if r["tipo"] == "gasto" and r["ambito"] == "casa":
+            out.append(r)
+        elif es_devolucion_casa(r):
+            neg = dict(r)
+            neg["monto_uyu"] = fmt(-monto_uyu(r))
+            out.append(neg)
+    return out
 
 
 def cerrar(mes):
@@ -290,6 +302,95 @@ def cerrar(mes):
     print(f"  aporte sugerido proximo mes: Lu {fmt(sug_lu)} / Joaco {fmt(sug_joaco)}")
     print(f"  (coef x promedio - posicion; con eso la posicion tiende a 0 sin "
           "transferencias entre ellos)")
+    conciliar_fondo(ledger)
+
+
+CONCILIACION = P("out", "conciliacion_casa.csv")
+PARAMETROS = P("config", "parametros.json")
+
+
+def conciliar_fondo(ledger):
+    """Cuadre: suma de las posiciones = plata de la casa (Joaco 1/1/2027).
+
+    Plata de la casa = saldo de cada cuenta de la casa (Cuenta Casa en pesos y en
+    dolares, Platinum desde que es de la casa, Mastercard dada de baja, Mercado
+    Pago, prestamo de la madre de Lu), contado desde la base de
+    parametros.json > conciliacion_casa con los movimientos del ledger POR MES
+    (igual que las posiciones), + los aportes de Lu de la planilla que el ledger
+    todavia no ve en la cuenta (entran con el extracto del cierre) + el arrastre
+    historico documentado. La diferencia tiene que dar 0; si no, algo entro o
+    salio de una cuenta de la casa sin pasar por aportes, gastos o retiros.
+    Escribe out/conciliacion_casa.csv (mes, concepto, monto) para todos los
+    cierres posteriores a la base."""
+    with open(PARAMETROS, encoding="utf-8") as f:
+        cfg = json.load(f).get("conciliacion_casa")
+    if not cfg:
+        return
+    base = cfg["base_mes"]
+    desde_fecha = cuentas_casa_desde()
+    cierres = {r["mes"]: r for r in leer_csv(CIERRE, CIERRE_COLS)}
+    meses = sorted(m for m in cierres if m > base)
+    if not meses:
+        return
+
+    def clave(cuenta, moneda):
+        return f"{cuenta} {moneda}" if cuenta == "Cuenta Casa" else cuenta
+
+    lu_planilla = defaultdict(float)
+    for r in leer_csv(APORTES_LU, APORTES_COLS) + leer_csv(APORTES_LU_CARGA, APORTES_COLS):
+        lu_planilla[r["mes"]] += float(r["monto"] or 0)
+
+    filas, saldo = [], defaultdict(float, {k: float(v) for k, v in cfg["base_saldos"].items()})
+    lu_aportes = lu_en_cuenta = 0.0
+    for mes in meses:
+        for r in ledger:
+            if r["mes"] != mes:
+                continue
+            c, d, fecha = r["cuenta"], r["cuenta_destino"], r["fecha"]
+            casa_c = es_cuenta_casa(c, fecha)
+            casa_d = bool(d) and es_cuenta_casa(d, fecha)
+            v = monto_uyu(r)
+            if r["tipo"] == "gasto":
+                if casa_c and r["en_analisis"] == "1":
+                    saldo[clave(c, r["moneda"])] -= v
+            elif r["tipo"] == "ingreso":
+                if casa_c:
+                    saldo[clave(c, r["moneda"])] += v
+                    if r["en_analisis"] == "0" and (r["descripcion"] or "").startswith("Aporte de Lu"):
+                        lu_en_cuenta += v
+            elif r["tipo"] == "transferencia":
+                if casa_c:
+                    saldo[clave(c, r["moneda"])] -= v
+                if casa_d:
+                    # Pagar desde una cuenta personal la deuda de una cuenta que
+                    # RECIEN paso a ser de la casa (el estado de la Platinum previo
+                    # al 28/11) no es plata de la casa.
+                    if not casa_c and d in desde_fecha:
+                        continue
+                    saldo[clave(d, r["moneda"])] += v
+        lu_aportes += lu_planilla.get(mes, 0.0)
+        cr = cierres[mes]
+        posiciones = round(float(cr["posicion_lu"]) + float(cr["posicion_joaco"]), 2)
+        lu_pend = round(lu_aportes - lu_en_cuenta, 2)
+        fondo = round(sum(saldo.values()), 2)
+        arrastre = float(cfg["arrastre"])
+        dif = round(posiciones - (fondo + lu_pend + arrastre), 2)
+        for k in sorted(saldo):
+            if abs(saldo[k]) >= 0.005:
+                filas.append([mes, f"cuenta:{k}", fmt(saldo[k])])
+        filas.append([mes, "plata de la casa", fmt(fondo)])
+        filas.append([mes, "aportes de Lu sin movimiento en la cuenta", fmt(lu_pend)])
+        filas.append([mes, "arrastre historico", fmt(arrastre)])
+        filas.append([mes, "posicion Lu", cr["posicion_lu"]])
+        filas.append([mes, "posicion Joaco", cr["posicion_joaco"]])
+        filas.append([mes, "suma de posiciones", fmt(posiciones)])
+        filas.append([mes, "diferencia", fmt(dif)])
+    escribir_csv(CONCILIACION, ["mes", "concepto", "monto"],
+                 [dict(zip(["mes", "concepto", "monto"], f)) for f in filas])
+    ult = meses[-1]
+    dif = [f for f in filas if f[0] == ult and f[1] == "diferencia"][0][2]
+    print(f"--- cuadre con la plata de la casa ({ult}): diferencia {dif} "
+          f"(detalle en out/conciliacion_casa.csv)")
 
 
 def main():

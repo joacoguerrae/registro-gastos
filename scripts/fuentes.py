@@ -97,6 +97,19 @@ def es_cuenta_casa(cuenta, fecha):
     return bool(desde) and (fecha or "") >= desde
 
 
+def es_devolucion_casa(r):
+    """Ingreso (en analisis) que entra a una cuenta de la casa: una devolucion o
+    extorno de un gasto de la casa (ej. EXTORNO PedidosYa en la Cuenta Casa). Resta
+    del gasto de la casa en el cierre y en el dashboard, asi la plata del banco y
+    las posiciones cierran al peso. Solo desde parametros.json >
+    devoluciones_casa_desde, para no mover los cierres anteriores."""
+    if r["tipo"] != "ingreso" or r["en_analisis"] != "1" or r["ambito"] != "casa":
+        return False
+    with open(P("config", "parametros.json"), encoding="utf-8") as f:
+        desde = json.load(f).get("devoluciones_casa_desde") or "9999-99"
+    return r["mes"] >= desde and es_cuenta_casa(r["cuenta"], r["fecha"])
+
+
 # Marca estado=conciliado de las filas SIN fuente propia (las mail): la escriben
 # los conciliadores en el ledger y `procesar_mails --reprocesar` no la puede
 # reproducir. Guardarla aca es lo que hace que una reconstruccion desde cero

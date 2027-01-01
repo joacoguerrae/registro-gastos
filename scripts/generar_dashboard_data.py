@@ -11,6 +11,8 @@ import os
 import re
 from collections import defaultdict
 
+import fuentes
+
 BASE = os.environ.get("GASTOS_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(BASE, *a)
 
@@ -123,9 +125,10 @@ def coefs(mes):
 
 with open(P("data", "ledger.csv"), encoding="utf-8", newline="") as f:
     for r in csv.DictReader(f):
-        if (r["mes"] >= "2026-07" and r["tipo"] == "gasto"
-                and r["ambito"] == "casa" and r["en_analisis"] == "1"):
-            total = num(r["monto_uyu"])
+        es_gasto = (r["tipo"] == "gasto" and r["ambito"] == "casa" and r["en_analisis"] == "1")
+        es_dev = fuentes.es_devolucion_casa(r)   # devolucion en cuenta de la casa: resta (como cierre_casa)
+        if r["mes"] >= "2026-07" and (es_gasto or es_dev):
+            total = num(r["monto_uyu"]) * (-1 if es_dev else 1)
             c_lu, c_jo = participaciones.get(r["id"]) or coefs(r["mes"])
             cat = r["categoria"] or "(sin categoria)"
             casa[(r["mes"], cat)][0] += total

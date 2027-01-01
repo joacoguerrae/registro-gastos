@@ -1894,3 +1894,5 @@ cd67893b14e5,motivo_resuelto,split_a_cargar,"Deuda otro grupo: reorganizacion en
 5af9c8b048bc,categoria,Viandas,Joaco 1/1/2027: viandas en rubro propio,2027-01-01
 020c2ff26944,mes,2027-01,Joaco 1/1/2027: giro de 55.000 del 31/12 es el aporte de enero,2027-01-01
 020c2ff26944,fecha,2027-01-01,"el giro fue el 31/12 a las 20:33, despues de exportar los extractos que dan los saldos reales del 31/12: se fecha 1/1 para que el saldo estimado y el cierre de enero lo cuenten",2027-01-01
+b7b28bde33ac,monto,1364.76,"Joaco 1/1/2027: la caja Itau USD quedo en 2.099,28 (3.464,04 - 1.364,76)",2027-01-01
+020c2ff26944,motivo_resuelto,transferencia_a_clasificar,"venta de dolares: salieron USD 1.364,76 de Itau USD (b7b28bde33ac), dato de Joaco",2027-01-01

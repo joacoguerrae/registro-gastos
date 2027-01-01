@@ -190,6 +190,11 @@ def armar_data():
     for r in leer_opt(P("config", "presupuesto_casa.csv")):
         presup_casa[r["mes"]][r["categoria"]] = round(presup_casa[r["mes"]].get(r["categoria"], 0) + num(r["presupuesto"]), 2)
 
+    # cuadre posiciones vs plata de la casa (cierre_casa.py -> out/conciliacion_casa.csv)
+    cuadre = defaultdict(list)
+    for r in leer_opt(P("out", "conciliacion_casa.csv")):
+        cuadre[r["mes"]].append([r["concepto"], round(num(r["monto"]), 2)])
+
     # cierre de casa por mes: aportes + posicion
     casa_cierre = {}
     for r in leer_opt(P("data", "cierre_casa.csv")):
@@ -236,7 +241,7 @@ def armar_data():
         "cat_tipo": {c: tipos.get(c, "Variable") for c in cats},
         "personal": personal, "presupuesto": presup,
         "casa": {k: v for k, v in casa.items()}, "casa_cierre": casa_cierre,
-        "presupuesto_casa": presup_casa,
+        "presupuesto_casa": presup_casa, "cuadre_casa": cuadre,
         "saldos": calcular_saldos(ledger), "inversiones": calcular_inversiones(ledger),
         "tc_usd_uyu": json.load(open(P("config", "parametros.json"), encoding="utf-8"))["tc_usd_uyu"],
         "generado": dt.datetime.now().strftime("%d/%m/%Y %H:%M"),
@@ -675,6 +680,24 @@ function renderCasa(){
     pc.appendChild(el("div",null,`<h3>Posición acumulada</h3><div class="sub">Cuenta continua (sin transferencias de ajuste). Positivo = aportaste de más.</div>`));
     const mk=(nom,v)=>`<div style="flex:1"><div style="display:flex;justify-content:space-between;font-size:13px"><span>${nom}</span><b class="tnum" style="color:${v>=0?'var(--good)':'var(--bad)'}">${v>=0?'+':''}${fmt(v)}</b></div><div class="posbar"><div class="mid"></div><div style="position:absolute;top:0;bottom:0;${v>=0?`left:50%;width:${Math.abs(v)/maxp*50}%;background:var(--good)`:`right:50%;width:${Math.abs(v)/maxp*50}%;background:var(--bad)`};opacity:.85"></div></div></div>`;
     pc.appendChild(el("div",null,`<div style="display:flex;gap:24px;flex-wrap:wrap">${mk("Vos (Joaco)",pos.posicion_joaco)}${mk("Lu",pos.posicion_lu)}</div>`)); w.appendChild(pc);
+  }
+
+  // cuadre: la suma de las posiciones tiene que ser la plata de la casa (Joaco 1/1/2027)
+  const cms=Object.keys(D.cuadre_casa||{}).filter(m=>m<=latestSel()).sort();
+  if(cms.length){ const cm=cms[cms.length-1], rows=D.cuadre_casa[cm], val=k=>{const x=rows.find(r=>r[0]===k); return x?x[1]:0;};
+    const NOM={"cuenta:Cuenta Casa UYU":"Cuenta Casa (pesos)","cuenta:Cuenta Casa USD":"Cuenta Casa (dólares, en pesos)","cuenta:Santander Platinum":"Platinum (lo que se debe)","cuenta:Santander Mastercard":"Mastercard dada de baja (saldo a favor)","cuenta:Prestamo madre de Lu":"Préstamo de la madre de Lu","cuenta:Mercado Pago":"Mercado Pago"};
+    const ctas=rows.filter(r=>r[0].startsWith("cuenta:"));
+    const dif=val("diferencia"), ok=Math.abs(dif)<0.005, sgn=v=>(v>0?'+':'')+fmt(v);
+    const tr=(l,v,b)=>`<tr${b?' class="total"':''}><td>${l}</td><td style="text-align:right">${sgn(v)}</td></tr>`;
+    const lupend=val("aportes de Lu sin movimiento en la cuenta");
+    const body=ctas.map(r=>tr(NOM[r[0]]||r[0].slice(7),r[1])).join("")
+      + tr("= Plata de la casa",val("plata de la casa"),true)
+      + (Math.abs(lupend)>=0.005?tr("+ Aportes de Lu cargados en la planilla que todavía no están en la cuenta",lupend):"")
+      + tr("+ Arrastre histórico (semilla de agosto y devoluciones de set–nov)",val("arrastre historico"))
+      + tr(`Suma de posiciones (Lu ${sgn(val("posicion Lu"))} · Vos ${sgn(val("posicion Joaco"))})`,val("suma de posiciones"),true)
+      + `<tr class="total"><td>Diferencia</td><td style="text-align:right;color:${ok?'var(--good)':'var(--bad)'}">${ok?'0 ✓':sgn(dif)}</td></tr>`;
+    const qc=el("div","card"); qc.appendChild(el("div",null,`<h3>Cuadre con la plata de la casa</h3><div class="sub">${mesLabel(cm)} · la suma de las dos posiciones = lo que hay en las cuentas de la casa menos lo que se debe. Saldos según el ledger: la Cuenta Casa puede diferir del banco por compras que todavía no se debitaron.</div>`));
+    qc.appendChild(el("div",null,`<div class="tscroll"><table><tbody>${body}</tbody></table></div>`)); w.appendChild(qc);
   }
 
   const row=el("div","cols");
