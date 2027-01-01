@@ -9,7 +9,7 @@ ANTEL,casa,2102.95,UYU,mensual,8,Cuenta Casa (Proyecto PAS),Servicios,,,alta,"co
 IMM,casa,2252,UYU,bimestral,3,Cuenta Casa (Proyecto PAS),Vivienda,,,alta,"meses pares (jun, ago, oct, dic)"
 BSE seguro del auto,casa,3794,UYU,cuota mensual,9,Santander Platinum,Auto,8,2027-04,alta,10 cuotas; van 2. La de agosto (12/8) volvio a salir 3.794: la baja a ~2.000 por el auto electrico TODAVIA NO se aplico. Revisar en la cuota de setiembre
 ORT (master),personal,28874,UYU,cuota mensual,10,Santander Platinum,Educacion,6,2027-02,alta,"agosto 2026 es la cuota 18/24; despues de agosto quedan 6. La cuota subio de 28.170 a 28.874 (+704) en la de agosto, cobrada el 10"
-Psicologa (Silvana),personal,10800,UYU,mensual,3,Santander UYU,Salud,,,media,arranco en agosto 2026; octubre 2026: 8.100 (Joaco 2/10)
+Psicologa (Silvana),personal,5400,UYU,mensual,3,Itaú UYU,Salud,,,media,"arranco en agosto 2026; octubre 8.100, noviembre 10.800; diciembre 5.400 por transferencia al BROU 75738100001 (Joaco 1/1/2027)"
 Club (via Lu),personal,5560,UYU,mensual,,Santander UYU,Club,,,alta,"la cuota es mensual; Joaco le transfiere a Lu cuando puede, por eso en el ledger aparece salteado"
 Anthropic,personal,100,USD,mensual,5,Itaú Infinite,Suscripciones,,,alta,pasa de la Platinum (ahora tarjeta de la casa) a la Itau Infinite desde la cuota de enero-2027 (Joaco 6/12/2026); Itau no cobra recargo sobre USD
 Tigo (ex Movistar),personal,1847,UYU,mensual,3,Santander UYU,Servicios,,,alta,"split con Agus por Splitwise (grupo Hermanos de Marian, cargado como Tigo). En sep-2026 Splitwise dijo 1.878 y el banco 1.847,21: la parte de Agus va a Deudas con el numero de Splitwise"
