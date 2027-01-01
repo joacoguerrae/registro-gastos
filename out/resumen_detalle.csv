@@ -3609,7 +3609,7 @@ d157a254e156,2026-10,2026-10-02,Super,Santander UYU,MONTEVIDEO/DEVOTO EXPRESS VI
 d4494053ea1c,2026-10,2026-10-02,Super,Santander Platinum,PANADERIA BRAVA,PANADERIA BRAVA,personal,mail,UYU,557.00,557.00,1.0000,557.00
 efb689e3e729,2026-10,2026-10-02,Super,Santander Platinum,,Descuento Panaderia Brava (del estado de octubre),personal,manual,UYU,-139.25,-139.25,1.0000,-139.25
 f4c08b8106ad,2026-10,2026-10-02,Vivienda,Cuenta Casa,INTERNET/Proyecto PAS,IMM (bimestral) via Proyecto PAS,casa,mail,UYU,2284.00,2284.00,0.5699,1301.59
-5408df126831,2026-10,2026-10-03,Comer afuera / Delivery,Cuenta Casa,Brota Viandas,Viandas Joaquin Guerra,casa,mail,UYU,3100.00,3100.00,0.5699,1766.61
+5408df126831,2026-10,2026-10-03,Viandas,Cuenta Casa,Brota Viandas,Viandas Joaquin Guerra,casa,mail,UYU,3100.00,3100.00,0.5699,1766.61
 7a3aa01ac9d1,2026-10,2026-10-03,Comer afuera / Delivery,Cuenta Casa,Cantina,,casa,mail,UYU,300.00,300.00,0.5699,170.96
 97bc8f5b6f2b,2026-10,2026-10-03,Auto,Santander UYU,MONTEVIDEO/AXION LA REDENCION MIVIS3,AXION LA REDENCION MI,personal,mail,UYU,213.44,213.44,1.0000,213.44
 3737601061fa,2026-10,2026-10-04,Super,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa Market VIS3,DLO*PedidosYa Market,casa,mail,UYU,549.09,549.09,0.5699,312.91
@@ -3656,7 +3656,7 @@ bd024f17de2c,2026-10,2026-10-16,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/U
 a93151166629,2026-10,2026-10-17,Super,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa Market VIS3,DLO*PedidosYa Market,casa,mail,UYU,191.16,191.16,0.5699,108.94
 c19d643e7ea8,2026-10,2026-10-17,Super,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,casa,mail,UYU,35.00,35.00,0.5699,19.95
 ddfe670b1c9a,2026-10,2026-10-17,Auto,Itaú Infinite,ANCAP LARRAnAGA SRL MDEO,ANCAP LARRAnAGA SRL MDEO,personal,mail,UYU,96.00,96.00,1.0000,96.00
-5af9c8b048bc,2026-10,2026-10-18,Comer afuera / Delivery,Itaú UYU,DELIVIANDA*HANDY*0PJHVIS3,Deliviandas (viandas),casa,mail,UYU,2962.00,2962.00,0.5699,1687.97
+5af9c8b048bc,2026-10,2026-10-18,Viandas,Itaú UYU,DELIVIANDA*HANDY*0PJHVIS3,Deliviandas (viandas),casa,mail,UYU,2962.00,2962.00,0.5699,1687.97
 d92956173f2a,2026-10,2026-10-18,Super,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa Market VIS3,DLO*PedidosYa Market,casa,mail,UYU,174.10,174.10,0.5699,99.22
 f0f02f323942,2026-10,2026-10-18,Super,Cuenta Casa,MONTEVIDEO/DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,casa,mail,UYU,35.00,35.00,0.5699,19.95
 164357a13602,2026-10,2026-10-19,Otros,Santander USD,TRANSFERENCIA ENVIADA 648270TT55527306 TRF. PLAZA- JOACO ITA,TRANSFERENCIA ENVIADA 648270TT55527306 TRF. PLAZA- JOACO ITAU USD,personal,estado_cuenta,USD,1.90,76.63,1.0000,76.63
@@ -3697,7 +3697,7 @@ e7d22bff115a,2026-10,2026-10-23,Servicios,Santander Platinum,Zurich Santander,"Z
 2864091c7bac,2026-10,2026-10-24,Comer afuera / Delivery,Santander Platinum,DLOPEDIDOSYA,DLOPEDIDOSYA,personal,mail,UYU,232.25,232.25,1.0000,232.25
 4578a71ed7cd,2026-10,2026-10-24,Comer afuera / Delivery,Santander Platinum,DLOPEDIDOSYA P,DLOPEDIDOSYA P,personal,mail,UYU,35.00,35.00,1.0000,35.00
 686de93f2675,2026-10,2026-10-25,Super,Cuenta Casa,MONTEVIDEO/PANADERIA VIEJO MOLINVIS3,PANADERIA VIEJO MOLIN,casa,mail,UYU,556.72,556.72,0.5699,317.26
-cc9ca1f3ce9c,2026-10,2026-10-25,Comer afuera / Delivery,Cuenta Casa,Brota Viandas,viandas,casa,mail,UYU,5700.00,5700.00,0.5699,3248.28
+cc9ca1f3ce9c,2026-10,2026-10-25,Viandas,Cuenta Casa,Brota Viandas,viandas,casa,mail,UYU,5700.00,5700.00,0.5699,3248.28
 08585a449c72,2026-10,2026-10-26,Transporte,Santander Platinum,DLOUBERRIDES,DLOUBERRIDES,personal,mail,UYU,360.99,360.99,1.0000,360.99
 311ea08188b9,2026-10,2026-10-26,Servicios,Itaú Infinite,,SEGURO DE VIDA SOBRE SALDO (estado Visa Itau),personal,manual,UYU,10.64,10.64,1.0000,10.64
 7499a71d68ff,2026-10,2026-10-26,Servicios,Itaú Infinite,,SEGURO DE VIDA SOBRE SALDO (estado Visa Itau),personal,manual,USD,1.06,42.75,1.0000,42.75
@@ -3877,7 +3877,7 @@ ce02df71a377,2026-11,2026-11-20,Viajes,Itaú Infinite,PIBA BAR-PIBA BAR BUENO,PI
 88d793862dca,2026-11,2026-11-21,Salud,Itaú UYU,MERPAGO*KYNOX VIS3,MERPAGO*KYNOX,personal,mail,UYU,1485.00,1485.00,1.0000,1485.00
 8eb42944737a,2026-11,2026-11-21,Transporte,Itaú Infinite,DLO*Cabify2647hp63sDL5 MONTE,DLO*Cabify2647hp63sDL5 MONTE,personal,mail,UYU,15.00,15.00,1.0000,15.00
 a3aaa59339d6,2026-11,2026-11-21,Viajes,Itaú Infinite,FREESHOP WALINCO COLON,FREESHOP WALINCO COLON,personal,mail,USD,16.00,645.28,1.0000,645.28
-bba572dd0e5b,2026-11,2026-11-21,Comer afuera / Delivery,Cuenta Casa,Brota Viandas,joaquin guerra,casa,mail,UYU,5900.00,5900.00,0.5761,3398.72
+bba572dd0e5b,2026-11,2026-11-21,Viandas,Cuenta Casa,Brota Viandas,joaquin guerra,casa,mail,UYU,5900.00,5900.00,0.5761,3398.72
 decdb0cf5af4,2026-11,2026-11-21,Transporte,Itaú Infinite,DLO*Cabify26471lqNSgfs MONTE,DLO*Cabify26471lqNSgfs MONTE,personal,mail,UYU,342.08,342.08,1.0000,342.08
 dfa00f037822,2026-11,2026-11-21,Super,Cuenta Casa,MONTEVIDEO/DEVOTO EXPRESS VIS3,DEVOTO EXPRESS,casa,mail,UYU,88.52,88.52,0.5761,50.99
 0eab2ca4e343,2026-11,2026-11-22,Super,Itaú UYU,DLO*PedidosYa PropinaVIS3,DLO*PedidosYa Propina,personal,mail,UYU,35.00,35.00,1.0000,35.00
@@ -4022,7 +4022,7 @@ ef15bf3ad251,2026-12,2026-12-19,Comer afuera / Delivery,Cuenta Casa,FKDMONTEVIDE
 73577a00bf07,2026-12,2026-12-20,Regalos,Itaú UYU,cuenta 1941044 (Itau),Regalo USD 150 (a la cuenta Itau 1941044): 100 mios y 50 de Lu por Splitwise,personal,mail,UYU,4240.00,4240.00,1.0000,4240.00
 7ee52ed88cb9,2026-12,2026-12-20,Comer afuera / Delivery,Cuenta Casa,Facu Dominguez,lu y joaco,casa,mail,UYU,2474.25,2474.25,0.5761,1425.30
 898be4bb43da,2026-12,2026-12-20,Regalos,Deudas,,Regalo mama 2,split,splitwise,UYU,333.34,333.34,1.0000,333.34
-cfb6e965b3e3,2026-12,2026-12-20,Comer afuera / Delivery,Cuenta Casa,Brota Viandas,joaquin guerra,casa,mail,UYU,5900.00,5900.00,0.5761,3398.72
+cfb6e965b3e3,2026-12,2026-12-20,Viandas,Cuenta Casa,Brota Viandas,joaquin guerra,casa,mail,UYU,5900.00,5900.00,0.5761,3398.72
 d710f94c56fb,2026-12,2026-12-20,Regalos,Santander Platinum,SANDER LIMITADA,SANDER LIMITADA,casa,mail,UYU,854.00,854.00,0.5761,491.95
 d8f8fb3b0b23,2026-12,2026-12-20,Viajes,Itaú Infinite,JETSMART SANTI,JETSMART SANTI,personal,mail,USD,201.01,8106.73,1.0000,8106.73
 d909730b83f6,2026-12,2026-12-20,Comer afuera / Delivery,Cuenta Casa,MONTEVIDEO/HELADERIA DON ANTONIOVIS3,HELADERIA DON ANTONIO,casa,mail,UYU,560.66,560.66,0.5761,322.97

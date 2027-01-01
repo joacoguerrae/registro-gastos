@@ -138,3 +138,5 @@ Series de cuotas vivas a ago-2026: **ORT** cuota 18/24 en agosto → quedan 6 (h
 **Los dos `.xls` de Itau pueden ser la misma cuenta**: en diciembre llegaron dos exports de la caja USD. Antes de cruzar, mirar el `Nro de cuenta` (4174405 pesos, 4174411 dolares) y el saldo final de cada uno.
 
 **`A cobrar` desde una cuenta de la casa tambien es retiro** (desde el 31/12/2026, `cierre_casa.py`): igual que una hermana a `Deudas`, lo que la casa paga por un tercero fuera de Splitwise (la parte de la madre de Joaco del YouTube en la Platinum) se le resta al aporte de Joaco, porque el cobro le entra a el.
+
+**ALERTAS de Joaco al cruzar el extracto de Itau pesos** (desde el 1/1/2027): el **paquete bancario Itau** (`DEBITO PAQUETE` + `IVA PAQUETE`, ~844) deberia ser 0; si aparece, avisarle en el reporte de cierre para que reclame (en noviembre lo devolvieron, en diciembre no). Lo mismo con la **comision de renovacion de la BBVA** (`COM RENOV ANUAL`): se la bonifican, tiene que venir compensada con `BONIF.COMIS.SERVICIO`.

@@ -7,17 +7,18 @@ Suscripciones,Fijo,5
 Salud,Variable,6
 Super,Variable,7
 Comer afuera / Delivery,Variable,8
-Transporte,Variable,9
-Auto,Variable,10
-Casa & hogar,Variable,11
-Compras personales,Variable,12
-Salidas & ocio,Variable,13
-Wanderers,Variable,14
-Croqueta,Variable,15
-Regalos,Variable,16
-Viajes,Variable,17
-La casa invita,Variable,18
-Otros,Variable,19
-Sueldo,Ingreso,20
-Devoluciones & cashback,Ingreso,21
-Otros ingresos,Ingreso,22
+Viandas,Fijo,9
+Transporte,Variable,10
+Auto,Variable,11
+Casa & hogar,Variable,12
+Compras personales,Variable,13
+Salidas & ocio,Variable,14
+Wanderers,Variable,15
+Croqueta,Variable,16
+Regalos,Variable,17
+Viajes,Variable,18
+La casa invita,Variable,19
+Otros,Variable,20
+Sueldo,Ingreso,21
+Devoluciones & cashback,Ingreso,22
+Otros ingresos,Ingreso,23

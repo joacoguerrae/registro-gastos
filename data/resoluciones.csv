@@ -1890,3 +1890,6 @@ cd67893b14e5,motivo_resuelto,split_a_cargar,"Deuda otro grupo: reorganizacion en
 6d61a6659fed,motivo_resuelto,transferencia_a_clasificar,"Joaco 31/12: gasto mio de comer afuera (transferencia a Mercado Pago, no aporte)",2026-12-31
 6d61a6659fed,motivo_resuelto,sin_respaldo_estado,no era aporte a la Cuenta Casa: fue a Mercado Pago,2026-12-31
 9c4fc0c40daf,motivo_resuelto,split_a_cargar,"Amazon de Lu ya dividido: 95f46f1e643f (154,91) + 4e0fe298c89e (40,20 a Deudas)",2026-12-31
+5408df126831,categoria,Viandas,Joaco 1/1/2027: viandas en rubro propio,2027-01-01
+5af9c8b048bc,categoria,Viandas,Joaco 1/1/2027: viandas en rubro propio,2027-01-01
+020c2ff26944,mes,2027-01,Joaco 1/1/2027: giro de 55.000 del 31/12 es el aporte de enero,2027-01-01
